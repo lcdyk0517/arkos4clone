@@ -58,8 +58,17 @@ func ConsoleMatchesKeyword(c *console.ConsoleConfig, normQuery string) bool {
 
 // BrandConsoleCount returns how many consoles belong to a brand.
 func BrandConsoleCount(brand string) int {
+	return BrandConsoleCountForChip(brand, "")
+}
+
+// BrandConsoleCountForChip returns how many consoles of a chip belong to a
+// brand (empty chip counts every console).
+func BrandConsoleCountForChip(brand, chip string) int {
 	count := 0
 	for i := range console.Consoles {
+		if chip != "" && console.ChipOf(&console.Consoles[i]) != chip {
+			continue
+		}
 		for _, entry := range console.Consoles[i].BrandEntries {
 			if entry.Brand == brand {
 				count++
@@ -78,9 +87,18 @@ type ConsoleOption struct {
 
 // BuildBrandOptions returns all console options for a given brand.
 func BuildBrandOptions(brand string) []ConsoleOption {
+	return BuildBrandOptionsForChip(brand, "")
+}
+
+// BuildBrandOptionsForChip returns the console options of a brand that belong
+// to the given chip (empty chip lists every console of the brand).
+func BuildBrandOptionsForChip(brand, chip string) []ConsoleOption {
 	var options []ConsoleOption
 	for i := range console.Consoles {
 		consoleItem := &console.Consoles[i]
+		if chip != "" && console.ChipOf(consoleItem) != chip {
+			continue
+		}
 		for _, entry := range consoleItem.BrandEntries {
 			if entry.Brand == brand {
 				options = append(options, ConsoleOption{
@@ -122,20 +140,66 @@ func PickConsoleOption(lang *i18n.Language, options []ConsoleOption, showBrand b
 	}
 }
 
+// SelectChip chooses the SoC family before the brand/console selection.
+func SelectChip(lang *i18n.Language) (string, error) {
+	ClearScreen()
+	Print("\n")
+	title := lang.Chip.Title
+	if title == "" {
+		title = "Select chip:"
+	}
+	BoxHeader(title)
+	label3326 := lang.Chip.RK3326
+	if label3326 == "" {
+		label3326 = "RK3326"
+	}
+	label3326S := lang.Chip.RK3326S
+	if label3326S == "" {
+		label3326S = "RK3326S"
+	}
+	Printf("  1. %s\n", label3326)
+	Printf("  2. %s\n", label3326S)
+	Printf("  0. %s\n", lang.Common.Exit)
+	Print("\n")
+
+	for {
+		choice, err := ReadIntChoice(lang, lang.Common.SelectNumber)
+		if err != nil {
+			return "", err
+		}
+		switch choice {
+		case 1:
+			return console.ChipRK3326, nil
+		case 2:
+			return console.ChipRK3326S, nil
+		case 0:
+			return "", nil
+		default:
+			Println(ColorWrap(lang.Common.InvalidSelection, StyleRed))
+		}
+	}
+}
+
 // SelectBrand renders the brand selection menu.
-func SelectBrand(lang *i18n.Language) (string, error) {
+func SelectBrand(lang *i18n.Language, chip string) (string, error) {
 	ClearScreen()
 	Print("\n")
 	BoxHeader(lang.Menu2.PleaseSelectBrand)
-	for i, brand := range console.Brands {
-		Printf("  %2d. %-18s (%d)\n", i+1, brand, BrandConsoleCount(brand))
+	var brands []string
+	for _, brand := range console.Brands {
+		if BrandConsoleCountForChip(brand, chip) > 0 {
+			brands = append(brands, brand)
+		}
 	}
-	Printf("  %2d. %s\n", len(console.Brands)+1, ColorWrap(lang.Menu2.SearchOption, StyleCyan))
+	for i, brand := range brands {
+		Printf("  %2d. %-18s (%d)\n", i+1, brand, BrandConsoleCountForChip(brand, chip))
+	}
+	Printf("  %2d. %s\n", len(brands)+1, ColorWrap(lang.Menu2.SearchOption, StyleCyan))
 	Printf("  %2d. %s\n", 0, lang.Common.Exit)
 	Print("\n")
 	Println(ColorWrap(lang.Menu2.SearchHint, StyleCyan))
 
-	searchChoice := len(console.Brands) + 1
+	searchChoice := len(brands) + 1
 	for {
 		choice, err := ReadIntChoice(lang, lang.Common.SelectNumber)
 		if err != nil {
@@ -148,14 +212,14 @@ func SelectBrand(lang *i18n.Language) (string, error) {
 			return searchEntry, nil
 		}
 		if choice > 0 && choice < searchChoice {
-			return console.Brands[choice-1], nil
+			return brands[choice-1], nil
 		}
 		Println(ColorWrap(lang.Common.InvalidSelection, StyleRed))
 	}
 }
 
 // SearchConsoles renders the keyword search UI.
-func SearchConsoles(lang *i18n.Language) (*ConsoleOption, error) {
+func SearchConsoles(lang *i18n.Language, chip string) (*ConsoleOption, error) {
 	for {
 		ClearScreen()
 		Print("\n")
@@ -173,6 +237,9 @@ func SearchConsoles(lang *i18n.Language) (*ConsoleOption, error) {
 		var options []ConsoleOption
 		for i := range console.Consoles {
 			consoleItem := &console.Consoles[i]
+			if console.ChipOf(consoleItem) != chip {
+				continue
+			}
 			if !ConsoleMatchesKeyword(consoleItem, normQuery) {
 				continue
 			}
@@ -205,7 +272,7 @@ func SearchConsoles(lang *i18n.Language) (*ConsoleOption, error) {
 }
 
 // SelectConsole renders the console list for a selected brand.
-func SelectConsole(lang *i18n.Language, brand string) (*ConsoleOption, error) {
+func SelectConsole(lang *i18n.Language, brand, chip string) (*ConsoleOption, error) {
 	ClearScreen()
 	Print("\n")
 	BoxHeader(lang.Menu3.AvailableConsolesFor + brand)
@@ -225,7 +292,7 @@ func SelectConsole(lang *i18n.Language, brand string) (*ConsoleOption, error) {
 		Print("\n")
 	}
 
-	options := BuildBrandOptions(brand)
+	options := BuildBrandOptionsForChip(brand, chip)
 	if len(options) == 0 {
 		Println(ColorWrap(lang.Menu3.NoConsolesFound, StyleRed))
 		WaitEnter(lang.Common.PressEnterToContinue)
@@ -243,9 +310,9 @@ func SelectConsole(lang *i18n.Language, brand string) (*ConsoleOption, error) {
 }
 
 // ShowMenu runs the main brand/search/console selection loop.
-func ShowMenu(lang *i18n.Language) (*ConsoleOption, error) {
+func ShowMenu(lang *i18n.Language, chip string) (*ConsoleOption, error) {
 	for {
-		brand, err := SelectBrand(lang)
+		brand, err := SelectBrand(lang, chip)
 		if err != nil {
 			return nil, err
 		}
@@ -253,13 +320,13 @@ func ShowMenu(lang *i18n.Language) (*ConsoleOption, error) {
 			return nil, nil
 		}
 		if brand == searchEntry {
-			selected, err := SearchConsoles(lang)
+			selected, err := SearchConsoles(lang, chip)
 			if err != nil || selected != nil {
 				return selected, err
 			}
 			continue
 		}
-		selected, err := SelectConsole(lang, brand)
+		selected, err := SelectConsole(lang, brand, chip)
 		if err != nil {
 			return nil, err
 		}

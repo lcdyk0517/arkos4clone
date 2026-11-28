@@ -13,6 +13,11 @@ var Chinese = Language{
 		Back:                 "返回",
 		GoodBye:              "再见！",
 	},
+	Chip: ChipStrings{
+		Title:   "│ 请选择芯片",
+		RK3326:  "RK3326",
+		RK3326S: "RK3326S",
+	},
 	Menu1: Menu1Strings{
 		SelectYourConsole: "DTB Selector - 请选择机型",
 		Welcome:           "\n================ 欢迎使用 ================",
@@ -95,6 +100,7 @@ var Chinese = Language{
 		ApplyOverclock:     "正在将超频参数写入 boot.ini...",
 		OverclockApplied:   "超频参数已成功应用！",
 		UsingDefaults:      "使用默认超频参数 (1296/520/666)。",
+		UsingDefaultsPX30S: "使用默认超频参数 (1296/520/1440)。",
 		DDRCloneDefault:    "克隆机默认",
 		DDROriginalDefault: "original（原版机）默认",
 		OCWarning: "警告：在此模式下出现任何bug请不要提交issues。\n" +

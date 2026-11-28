@@ -5294,3 +5294,81 @@ msgstr "更新失敗"
 
 msgid "LATER"
 msgstr "稍後"
+
+msgid "KERNEL"
+msgstr "核心"
+
+msgid "PIXEL LED"
+msgstr "PIXEL 燈"
+
+msgid "MANUAL"
+msgstr "手動"
+
+msgid "BATTERY BAR"
+msgstr "電量條"
+
+msgid "PIXEL LED MODE"
+msgstr "PIXEL 燈模式"
+
+msgid "RUNNING"
+msgstr "正在執行"
+
+msgid "STARTS AT NEXT BOOT"
+msgstr "下次開機生效"
+
+msgid "SWITCH TO KERNEL"
+msgstr "切換到核心"
+
+msgid "THE SYSTEM RESTARTS AFTERWARDS."
+msgstr "系統随后会重启。"
+
+msgid "SWITCHING KERNEL..."
+msgstr "正在切換核心..."
+
+msgid "COULD NOT SWITCH THE KERNEL"
+msgstr "無法切換核心"
+
+msgid "KERNEL SWITCHED"
+msgstr "核心已切換"
+
+msgid "THIS KERNEL IS ALREADY SELECTED"
+msgstr "已選擇此核心"
+
+msgid "USE KERNEL 4.4"
+msgstr "使用核心 4.4"
+
+msgid "USE KERNEL 5.10 (EXPERIMENTAL)"
+msgstr "使用核心 5.10（實驗性）"
+
+msgid "COMP ALGO"
+msgstr "壓縮演算法"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "SOCKS5"
+msgstr "SOCKS5"
+
+msgid "ONLINE TOOLS"
+msgstr "線上工具"
+
+msgid "VIEW INFO"
+msgstr "查看資訊"
+
+msgid "SD CARD 1"
+msgstr "SD 卡 1"
+
+msgid "SPEED"
+msgstr "速度"
+
+msgid "SD CARD 2"
+msgstr "SD 卡 2"
+
+msgid "DEVICE"
+msgstr "裝置"
+
+msgid "CPU GRADE"
+msgstr "CPU 等級"
+
+msgid "CPU TEMP"
+msgstr "CPU 溫度"

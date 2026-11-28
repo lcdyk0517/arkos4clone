@@ -9,6 +9,7 @@ import (
 	"regexp"
 	"strings"
 
+	"arkos4clone/dtbtools/internal/console"
 	"arkos4clone/dtbtools/internal/i18n"
 	"arkos4clone/dtbtools/internal/ui"
 )
@@ -149,6 +150,20 @@ var ddrFreqOptions510 = []FreqOption{
 	{194}, {328}, {450}, {666}, {786}, {924}, {1032},
 }
 
+// PX30S trains a fixed FSP set in U-Boot: only these four rates exist.
+var ddrFreqOptions3326S = []FreqOption{
+	{192}, {786}, {1056}, {1440},
+}
+
+// PX30S OPPs: CPU tops out at 1512 MHz, GPU gains a 600 MHz OC point.
+var cpuFreqOptions3326S = []FreqOption{
+	{408}, {600}, {816}, {1008}, {1200}, {1248}, {1296}, {1416}, {1512},
+}
+
+var gpuFreqOptions3326S = []FreqOption{
+	{200}, {300}, {400}, {480}, {520}, {600},
+}
+
 // Kernel command line option that selects the RK817 battery gauge of the
 // 5.10 kernel. The standard Rockchip gauge is its default, so it needs no
 // option.
@@ -235,7 +250,7 @@ func SelectFrequency(lang *i18n.Language, label string, options []FreqOption, de
 }
 
 // SelectOverclocking runs the overclocking configuration flow.
-func SelectOverclocking(lang *i18n.Language, kernel string) (*OverclockConfig, error) {
+func SelectOverclocking(lang *i18n.Language, kernel, chip string) (*OverclockConfig, error) {
 	ui.ClearScreen()
 	ui.Println("")
 	ui.BoxHeader(lang.Overclock.OverclockTitle)
@@ -267,16 +282,24 @@ func SelectOverclocking(lang *i18n.Language, kernel string) (*OverclockConfig, e
 		GPU: FreqSelection{MaxFreq: 520, BootFreq: 520},
 		DDR: FreqSelection{MaxFreq: 666, BootFreq: 666},
 	}
+	if chip == console.ChipRK3326S {
+		cfg.DDR = FreqSelection{MaxFreq: 1056, BootFreq: 1056}
+	}
 
 	ddrLabels := map[int]string{666: lang.Overclock.DDRCloneDefault, 786: lang.Overclock.DDROriginalDefault}
 
-	cpuMax, err := SelectFrequency(lang, lang.Overclock.ConfigCPU+" - "+lang.Overclock.MaxFreqLabel, cpuFreqOptions, 1296, nil, 1608)
+	cpuOptions, cpuExtreme := cpuFreqOptions, 1608
+	if chip == console.ChipRK3326S {
+		cpuOptions, cpuExtreme = cpuFreqOptions3326S, 1512
+	}
+
+	cpuMax, err := SelectFrequency(lang, lang.Overclock.ConfigCPU+" - "+lang.Overclock.MaxFreqLabel, cpuOptions, 1296, nil, cpuExtreme)
 	if err != nil {
 		return nil, err
 	}
 	cfg.CPU.MaxFreq = cpuMax
 
-	cpuBoot, err := SelectFrequency(lang, lang.Overclock.ConfigCPU+" - "+lang.Overclock.BootFreqLabel, filterFreqOptions(cpuFreqOptions, cpuMax), 1296, nil, 1608)
+	cpuBoot, err := SelectFrequency(lang, lang.Overclock.ConfigCPU+" - "+lang.Overclock.BootFreqLabel, filterFreqOptions(cpuOptions, cpuMax), 1296, nil, cpuExtreme)
 	if err != nil {
 		return nil, err
 	}
@@ -284,9 +307,18 @@ func SelectOverclocking(lang *i18n.Language, kernel string) (*OverclockConfig, e
 
 	gpuOptions, gpuExtreme := gpuFreqOptions, 650
 	ddrOptions, ddrExtreme := ddrFreqOptions, 1040
+	ddrDefault := 666
 	if kernel == Kernel510 {
 		gpuOptions, gpuExtreme = gpuFreqOptions510, 600
 		ddrOptions, ddrExtreme = ddrFreqOptions510, 1032
+	}
+	if chip == console.ChipRK3326S {
+		/* PX30S keeps the LPDDR4 FSP set trained by U-Boot */
+		gpuOptions, gpuExtreme = gpuFreqOptions3326S, 600
+		ddrOptions = ddrFreqOptions3326S
+		ddrExtreme = 1440
+		ddrDefault = 1056
+		ddrLabels = nil
 	}
 
 	gpuFreq, err := SelectFrequency(lang, lang.Overclock.ConfigGPU, gpuOptions, 520, nil, gpuExtreme)
@@ -298,18 +330,21 @@ func SelectOverclocking(lang *i18n.Language, kernel string) (*OverclockConfig, e
 
 	ui.Println(ui.ColorWrap(lang.Overclock.GPUDDRFreezeTip, ui.StyleBoldRed))
 
-	ddrFreq, err := SelectFrequency(lang, lang.Overclock.ConfigDDR, ddrOptions, 666, ddrLabels, ddrExtreme)
+	ddrFreq, err := SelectFrequency(lang, lang.Overclock.ConfigDDR, ddrOptions, ddrDefault, ddrLabels, ddrExtreme)
 	if err != nil {
 		return nil, err
 	}
 	cfg.DDR.MaxFreq = ddrFreq
 	cfg.DDR.BootFreq = ddrFreq
 
-	voltage, err := SelectVoltage(lang)
-	if err != nil {
-		return nil, err
+	/* PX30S OPP tables already carry the required voltages */
+	if chip != console.ChipRK3326S {
+		voltage, err := SelectVoltage(lang)
+		if err != nil {
+			return nil, err
+		}
+		cfg.Voltage = voltage
 	}
-	cfg.Voltage = voltage
 
 	return cfg, nil
 }
@@ -524,7 +559,8 @@ func CopySelectedConsole(lang *i18n.Language, selected *ui.ConsoleOption, baseDi
 		}
 	}
 
-	ocCfg, err := SelectOverclocking(lang, kernel)
+	chip := console.ChipOf(selected.Config)
+	ocCfg, err := SelectOverclocking(lang, kernel, chip)
 	if err != nil {
 		return fmt.Errorf("failed to select overclocking: %v", err)
 	}
@@ -535,7 +571,11 @@ func CopySelectedConsole(lang *i18n.Language, selected *ui.ConsoleOption, baseDi
 		}
 		ui.Println(ui.ColorWrap(lang.Overclock.OverclockApplied, ui.StyleBoldGreen))
 	} else {
-		ui.Println(ui.ColorWrap(lang.Overclock.UsingDefaults, ui.StyleCyan))
+		defaults := lang.Overclock.UsingDefaults
+		if chip == console.ChipRK3326S && lang.Overclock.UsingDefaultsPX30S != "" {
+			defaults = lang.Overclock.UsingDefaultsPX30S
+		}
+		ui.Println(ui.ColorWrap(defaults, ui.StyleCyan))
 	}
 
 	ui.Println(ui.ColorWrap(lang.Menu3.CopyingExtra, ui.StyleCyan))

@@ -13,6 +13,11 @@ var English = Language{
 		Back:                 "Back",
 		GoodBye:              "Goodbye!",
 	},
+	Chip: ChipStrings{
+		Title:   "│ Select chip",
+		RK3326:  "RK3326",
+		RK3326S: "RK3326S",
+	},
 	Menu1: Menu1Strings{
 		SelectYourConsole: "DTB Selector - Select Your Console",
 		Welcome:           "\n================ Welcome ================",
@@ -96,6 +101,7 @@ var English = Language{
 		ApplyOverclock:     "Applying overclocking parameters to boot.ini...",
 		OverclockApplied:   "Overclocking parameters applied successfully!",
 		UsingDefaults:      "Using default overclocking parameters (1296/520/666).",
+		UsingDefaultsPX30S: "Using default overclocking parameters (1296/520/1440).",
 		DDRCloneDefault:    "Clone default",
 		DDROriginalDefault: "Original default",
 		OCWarning: "WARNING: In this mode, do NOT submit issues for any bugs.\n" +

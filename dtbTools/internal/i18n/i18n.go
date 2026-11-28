@@ -11,6 +11,7 @@ type Language struct {
 	Variant LanguageVariant
 
 	Common    CommonStrings
+	Chip      ChipStrings
 	Menu1     Menu1Strings
 	Menu2     Menu2Strings
 	Menu3     Menu3Strings
@@ -29,6 +30,13 @@ type CommonStrings struct {
 	PressEnterToContinue string
 	GoodBye              string
 	UpdateAvailable      string
+}
+
+// ChipStrings holds the SoC family selection strings.
+type ChipStrings struct {
+	Title   string
+	RK3326  string
+	RK3326S string
 }
 
 // Menu1Strings holds the welcome/intro strings.
@@ -114,6 +122,7 @@ type OverclockStrings struct {
 	ApplyOverclock       string
 	OverclockApplied     string
 	UsingDefaults        string
+	UsingDefaultsPX30S   string
 	DDRCloneDefault      string
 	DDROriginalDefault   string
 	OCWarning            string

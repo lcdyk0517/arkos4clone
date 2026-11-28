@@ -128,7 +128,17 @@ func main() {
 		os.Exit(0)
 	}
 
-	selected, err := ui.ShowMenu(lang)
+	chip, err := ui.SelectChip(lang)
+	if err != nil {
+		fmt.Printf("Error: %v\n", err)
+		return
+	}
+	if chip == "" {
+		ui.Println(ui.ColorWrap(lang.Common.GoodBye, ui.StyleGreen))
+		return
+	}
+
+	selected, err := ui.ShowMenu(lang, chip)
 	if err != nil {
 		fmt.Printf("Error: %v\n", err)
 		return

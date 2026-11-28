@@ -5338,3 +5338,57 @@ msgstr "联机大厅"
 
 msgid "Stop ZeroTier"
 msgstr "停止 ZeroTier"
+
+msgid "KERNEL"
+msgstr "内核"
+
+msgid "PIXEL LED"
+msgstr "PIXEL 灯"
+
+msgid "MANUAL"
+msgstr "手动"
+
+msgid "BATTERY BAR"
+msgstr "电量条"
+
+msgid "PIXEL LED MODE"
+msgstr "PIXEL 灯模式"
+
+msgid "RUNNING"
+msgstr "正在运行"
+
+msgid "STARTS AT NEXT BOOT"
+msgstr "下次启动生效"
+
+msgid "SWITCH TO KERNEL"
+msgstr "切换到内核"
+
+msgid "THE SYSTEM RESTARTS AFTERWARDS."
+msgstr "系统随后会重启。"
+
+msgid "SWITCHING KERNEL..."
+msgstr "正在切换内核..."
+
+msgid "COULD NOT SWITCH THE KERNEL"
+msgstr "无法切换内核"
+
+msgid "KERNEL SWITCHED"
+msgstr "内核已切换"
+
+msgid "THIS KERNEL IS ALREADY SELECTED"
+msgstr "已选择此内核"
+
+msgid "USE KERNEL 4.4"
+msgstr "使用内核 4.4"
+
+msgid "USE KERNEL 5.10 (EXPERIMENTAL)"
+msgstr "使用内核 5.10（实验性）"
+
+msgid "COMP ALGO"
+msgstr "压缩算法"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "SOCKS5"
+msgstr "SOCKS5"

@@ -2,10 +2,25 @@ package console
 
 // ConsoleConfig describes a supported console target.
 type ConsoleConfig struct {
-	RealName     string
+	RealName string
+	// Chip selects the SoC family menu (empty means "rk3326").
+	Chip         string
 	BrandEntries []BrandEntry
 	ExtraSources []string
 	Keywords     []string
+}
+
+const (
+	ChipRK3326  = "rk3326"
+	ChipRK3326S = "rk3326s"
+)
+
+// ChipOf returns the SoC family of a console ("rk3326" when unspecified).
+func ChipOf(c *ConsoleConfig) string {
+	if c == nil || c.Chip == "" {
+		return ChipRK3326
+	}
+	return c.Chip
 }
 
 // BrandEntry maps a brand to a human-readable display name.
@@ -668,6 +683,14 @@ var Consoles = []ConsoleConfig{
 		},
 		ExtraSources: []string{"logo/480P5-3/"},
 	},
+	{
+		RealName: "pixel2s",
+		Chip:     ChipRK3326S,
+		BrandEntries: []BrandEntry{
+			{Brand: "GKD", DisplayName: "GKD Pixel2S"},
+		},
+		ExtraSources: []string{"logo/480P-270/"},
+	},
 }
 
 // Brands lists all available brands in order.
@@ -689,5 +712,6 @@ var Brands = []string{
 	"SoySauce R36s",
 	"Diium(SZDiiER)",
 	"XiFan HandHelds",
+	"GKD",
 	"Other",
 }
