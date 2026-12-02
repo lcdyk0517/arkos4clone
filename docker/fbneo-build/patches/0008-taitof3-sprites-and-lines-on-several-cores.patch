@@ -1,0 +1,458 @@
+taitof3: draw sprites and mix the scanlines on several cores
+
+Most of a frame went into the sprite drawing and the line mixer, on one
+core. A small thread pool (one fewer than the CPUs the process may use,
+at most three, below the emulator's own threads in priority) now runs:
+- the sprites, in bands of 32 rows: each band draws the whole sprite
+  list clipped to its rows, so every pixel gets the same sprites in the
+  same order as before;
+- the lines: scanline_draw first walks the lines as before
+  (read_line_ram and the playfield y positions carry over from line to
+  line) and keeps each line's state, then the lines are mixed, rendered
+  and copied to the draw surface by whichever thread takes them next.
+The calling thread works too, and each band or line is written by one
+thread only, so the output does not depend on the timing. Without
+pthreads everything runs in the calling thread as before. Same output.
+
+--- a/src/burn/drv/taito/taitof3_video.cpp
++++ b/src/burn/drv/taito/taitof3_video.cpp
+@@ -5,6 +5,14 @@
+ #include "taitof3_video.h"
+ #include "taito.h"
+ 
++#if defined(__unix__)
++#include <pthread.h>
++#include <sched.h>
++#include <unistd.h>
++#include <sys/resource.h>
++#define F3_THREADS 1
++#endif
++
+ UINT32 sprite_lag;
+ UINT32 extended_layers;
+ 
+@@ -359,7 +367,97 @@
+ 
+ /*============================================================================*/
+ 
+-static void f3_drawgfx(const f3_tempsprite *sprite)
++#ifdef F3_THREADS
++// Worker threads for the parallel parts of a frame (sprite bands, mixed lines). A job
++// takes work items from a shared counter until none are left and the calling thread
++// runs it too, so the output does not depend on which thread does which item.
++#define F3_MAX_WORKERS 3
++static pthread_t f3_workers[F3_MAX_WORKERS];
++static INT32 f3_num_workers = -1;	// -1: not started
++static pthread_mutex_t f3_lock = PTHREAD_MUTEX_INITIALIZER;
++static pthread_cond_t f3_start = PTHREAD_COND_INITIALIZER;
++static pthread_cond_t f3_done = PTHREAD_COND_INITIALIZER;
++static UINT32 f3_generation;
++static INT32 f3_busy;
++static INT32 f3_quit;
++static void (*f3_job)();
++
++static void *f3_worker(void *)
++{
++	// below the emulator's own threads (audio, video) so they are never kept waiting
++	setpriority(PRIO_PROCESS, 0, 5);
++
++	UINT32 seen = 0;
++	pthread_mutex_lock(&f3_lock);
++	for (;;) {
++		while (f3_generation == seen && !f3_quit)
++			pthread_cond_wait(&f3_start, &f3_lock);
++		if (f3_quit) break;
++		seen = f3_generation;
++		pthread_mutex_unlock(&f3_lock);
++
++		f3_job();
++
++		pthread_mutex_lock(&f3_lock);
++		if (--f3_busy == 0)
++			pthread_cond_signal(&f3_done);
++	}
++	pthread_mutex_unlock(&f3_lock);
++	return NULL;
++}
++
++static void f3_start_workers()
++{
++	cpu_set_t set;
++	INT32 cpus = (sched_getaffinity(0, sizeof(set), &set) == 0) ? CPU_COUNT(&set) : (INT32)sysconf(_SC_NPROCESSORS_ONLN);
++	INT32 n = cpus - 1;
++	if (n > F3_MAX_WORKERS) n = F3_MAX_WORKERS;
++	f3_num_workers = 0;
++	f3_quit = 0;
++	for (INT32 i = 0; i < n; i++) {
++		if (pthread_create(&f3_workers[i], NULL, f3_worker, NULL) != 0) break;
++		f3_num_workers++;
++	}
++}
++
++static void f3_stop_workers()
++{
++	if (f3_num_workers <= 0) { f3_num_workers = -1; return; }
++	pthread_mutex_lock(&f3_lock);
++	f3_quit = 1;
++	pthread_cond_broadcast(&f3_start);
++	pthread_mutex_unlock(&f3_lock);
++	for (INT32 i = 0; i < f3_num_workers; i++)
++		pthread_join(f3_workers[i], NULL);
++	f3_num_workers = -1;
++}
++
++static void f3_run(void (*job)())
++{
++	if (f3_num_workers < 0) f3_start_workers();
++	if (f3_num_workers == 0) { job(); return; }
++
++	pthread_mutex_lock(&f3_lock);
++	f3_job = job;
++	f3_busy = f3_num_workers;
++	f3_generation++;
++	pthread_cond_broadcast(&f3_start);
++	pthread_mutex_unlock(&f3_lock);
++
++	job();
++
++	pthread_mutex_lock(&f3_lock);
++	while (f3_busy > 0)
++		pthread_cond_wait(&f3_done, &f3_lock);
++	pthread_mutex_unlock(&f3_lock);
++}
++#define F3_THREAD_LOCAL __thread
++#else
++static void f3_run(void (*job)()) { job(); }
++#define F3_THREAD_LOCAL
++#endif
++
++static void f3_drawgfx(const f3_tempsprite *sprite, INT32 min_y, INT32 max_y)
+ {
+ 	UINT16 *dest_bmp = sprite_framebuffer[sprite->pri];
+ 	const UINT8 *code_base = TaitoSpritesA + ((sprite->code % TaitoSpriteAModulo) * 0x100);
+@@ -371,11 +469,19 @@
+ 	if (!flipscreen)
+ 		dy8 += 255; // round up in non-flipscreen mode
+ 
++	// rows of this sprite: dy8 >> 8 for y = 0..15, in order
++	{
++		INT32 a = dy8 >> 8, b = (dy8 + 15 * sprite->scale_y) >> 8;
++		if (a > b) { INT32 t = a; a = b; b = t; }
++		if (b < min_y || a > max_y)
++			return;
++	}
++
+ 	for (INT32 y = 0; y < 16; y++)
+ 	{
+ 		const INT32 dy = dy8 >> 8;
+ 		dy8 += sprite->scale_y;
+-		if (dy < clip_min_y || dy > clip_max_y)
++		if (dy < min_y || dy > max_y)
+ 			continue;
+ 
+ 		UINT8 *pri = sprite_pri_bitmap + dy * FB_WIDTH;
+@@ -532,29 +638,50 @@
+ 	m_sprite_end = sprite_ptr;
+ }
+ 
+-static void draw_sprites()
+-{
+-	if (!sprite_trails) {
+-		// Only rows that were drawn are cleared: f3_drawgfx marks every row it draws into in
+-		// sprite_pri_row_usage (bit per group), reset clears everything, and a state carries
+-		// the buffers and the marks together. Clearing all of it was 1.1 MB per frame.
+-		for (INT32 y = 0; y < FB_HEIGHT; y++) {
+-			const UINT8 usage = sprite_pri_row_usage[y];
+-			if (!usage) continue;
+-			memset(sprite_pri_bitmap + y * FB_WIDTH, 0, FB_WIDTH);
+-			for (INT32 i = 0; i < NUM_SPRITEGROUPS; i++) {
+-				if (usage & (1 << i))
+-					memset(sprite_framebuffer[i] + y * FB_WIDTH, 0, FB_WIDTH * sizeof(UINT16));
++// Sprites are drawn in bands of rows, each band by one thread: a pixel depends only on
++// the sprites drawn into it before (list order), so each band is the same as before.
++#define SPRITE_BANDS 8
++static INT32 sprite_next_band;
++
++static void draw_sprite_bands()
++{
++	for (;;) {
++		const INT32 band = __atomic_fetch_add(&sprite_next_band, 1, __ATOMIC_RELAXED);
++		if (band >= SPRITE_BANDS) break;
++		const INT32 y0 = band * (FB_HEIGHT / SPRITE_BANDS);
++		const INT32 y1 = y0 + (FB_HEIGHT / SPRITE_BANDS) - 1;
++
++		if (!sprite_trails) {
++			// Only rows that were drawn are cleared: f3_drawgfx marks every row it draws into
++			// in sprite_pri_row_usage (bit per group), reset clears everything, and a state
++			// carries the buffers and the marks together.
++			for (INT32 y = y0; y <= y1; y++) {
++				const UINT8 usage = sprite_pri_row_usage[y];
++				if (!usage) continue;
++				memset(sprite_pri_bitmap + y * FB_WIDTH, 0, FB_WIDTH);
++				for (INT32 i = 0; i < NUM_SPRITEGROUPS; i++) {
++					if (usage & (1 << i))
++						memset(sprite_framebuffer[i] + y * FB_WIDTH, 0, FB_WIDTH * sizeof(UINT16));
++				}
++				sprite_pri_row_usage[y] = 0;
+ 			}
+-			sprite_pri_row_usage[y] = 0;
+ 		}
+-	}
+ 
+-	for (const f3_tempsprite *spr = m_sprite_end; spr-- != m_spritelist; ) {
+-		f3_drawgfx(spr);
++		const INT32 min_y = (y0 > clip_min_y) ? y0 : clip_min_y;
++		const INT32 max_y = (y1 < clip_max_y) ? y1 : clip_max_y;
++		if (min_y > max_y) continue;
++		for (const f3_tempsprite *spr = m_sprite_end; spr-- != m_spritelist; ) {
++			f3_drawgfx(spr, min_y, max_y);
++		}
+ 	}
+ }
+ 
++static void draw_sprites()
++{
++	sprite_next_band = 0;
++	f3_run(draw_sprite_bands);
++}
++
+ /*============================================================================*/
+ 
+ // line: latched line info from the previous call, modified in place
+@@ -988,6 +1115,107 @@
+ 	f3_layer_inf *inf;
+ };
+ 
++// Mixes and renders one line from its snapshot. Lines are independent: the state that
++// carries over from line to line (read_line_ram, the playfield y positions) is collected
++// first, then the lines are mixed on several cores.
++// copy one rendered line to the draw surface
++static INT32 copy_scanline_start;
++static bool copy_in_lines;
++
++static void copy_line(INT32 line)
++{
++	const UINT32 *src = output_bitmap + (line * 512) + H_START;
++	UINT8 *dst = pBurnDraw + (line - copy_scanline_start) * nBurnPitch;
++
++	if (nBurnBpp == 2) { // 16bpp
++		for (INT32 x = 0; x < nScreenWidth; x++, dst += nBurnBpp)
++		{
++			PutPix(dst, pal16[src[x] & 0xffffff]);
++		}
++	} else if (nBurnBpp == 4) { // 32bpp
++		UINT32 *dst32 = (UINT32*)dst;
++		for (INT32 x = 0; x < nScreenWidth; x++)
++		{
++			dst32[x] = src[x];
++		}
++	} else { // 24bpp
++		for (INT32 x = 0; x < nScreenWidth; x++, dst += nBurnBpp)
++		{
++			PutPix(dst, src[x]);
++		}
++	}
++}
++
++static void mix_render_line(INT32 screen_y, f3_line_inf &line, mix_pix *line_buf, pri_mode *line_pri)
++{
++	for (INT32 x = 0; x < H_TOTAL; x++) {
++		line_buf[x].src_pal = 0;
++		line_buf[x].dst_pal = line.bg_palette;
++		line_buf[x].src_blend = 0x00;
++		line_buf[x].dst_blend = 0xff;
++		line_pri[x].src_prio = 0;
++		line_pri[x].dst_prio = 0;
++		line_pri[x].src_blendmode = 0xff;
++	}
++
++	// sort layers by priority (stable, highest first)
++	layer_ref layers[NUM_SPRITEGROUPS + NUM_PLAYFIELDS + 1] = {
++		{ LAYER_PIVOT,  &line.pivot },
++		{ LAYER_SPRITE, &line.sp[0] }, { LAYER_PF, &line.pf[0] },
++		{ LAYER_SPRITE, &line.sp[3] }, { LAYER_PF, &line.pf[3] },
++		{ LAYER_SPRITE, &line.sp[2] }, { LAYER_PF, &line.pf[2] },
++		{ LAYER_SPRITE, &line.sp[1] }, { LAYER_PF, &line.pf[1] }
++	};
++	const INT32 num_layers = NUM_SPRITEGROUPS + NUM_PLAYFIELDS + 1;
++	for (INT32 i = 1; i < num_layers; i++) {
++		for (INT32 j = i; j > 0 && layers[j - 1].inf->prio < layers[j].inf->prio; j--) {
++			layer_ref t = layers[j]; layers[j] = layers[j - 1]; layers[j - 1] = t;
++		}
++	}
++
++	// draw layers to the line buffer, top to bottom
++	for (INT32 i = 0; i < num_layers; i++) {
++		const f3_layer_inf *gfx = layers[i].inf;
++		switch (layers[i].kind) {
++			case LAYER_PIVOT:
++				if (nBurnLayer & 0x10) draw_layer<LAYER_PIVOT>(gfx, line_buf, line_pri, line);
++				break;
++			case LAYER_SPRITE:
++				if (nSpriteEnable & (1 << gfx->index)) draw_layer<LAYER_SPRITE>(gfx, line_buf, line_pri, line);
++				break;
++			case LAYER_PF:
++				if (nBurnLayer & (1 << gfx->index)) draw_layer<LAYER_PF>(gfx, line_buf, line_pri, line);
++				break;
++		}
++	}
++
++	render_line(output_bitmap + screen_y * 512, line_buf);
++	if (copy_in_lines)
++		copy_line(screen_y);
++}
++
++static f3_line_inf line_snap[256];
++
++static INT32 mix_next_line, mix_end_line;
++
++static void mix_lines_job()
++{
++	static F3_THREAD_LOCAL mix_pix line_buf[H_TOTAL];
++	static F3_THREAD_LOCAL pri_mode line_pri[H_TOTAL];
++	for (;;) {
++		const INT32 y = __atomic_fetch_add(&mix_next_line, 1, __ATOMIC_RELAXED);
++		if (y > mix_end_line) break;
++		mix_render_line(y, line_snap[y], line_buf, line_pri);
++	}
++}
++
++static void mix_render_lines(INT32 first, INT32 last)
++{
++	mix_next_line = first;
++	mix_end_line = last;
++	f3_run(mix_lines_job);
++}
++
+ static void scanline_draw()
+ {
+ 	const UINT16 *control_1 = (const UINT16*)(TaitoF3CtrlRAM + 0x10);
+@@ -1024,9 +1252,6 @@
+ 	}
+ 	line_data.pivot.src_pitch = 512;
+ 
+-	static mix_pix line_buf[H_TOTAL];
+-	static pri_mode line_pri[H_TOTAL];
+-
+ 	for (INT32 screen_y = 0; screen_y != 256; screen_y++)
+ 	{
+ 		const INT32 y = flipscreen ? 255 - screen_y : screen_y;
+@@ -1054,50 +1279,7 @@
+ 		}
+ 
+ 		if (screen_y >= clip_min_y && screen_y <= clip_max_y)
+-		{
+-			for (INT32 x = 0; x < H_TOTAL; x++) {
+-				line_buf[x].src_pal = 0;
+-				line_buf[x].dst_pal = line_data.bg_palette;
+-				line_buf[x].src_blend = 0x00;
+-				line_buf[x].dst_blend = 0xff;
+-				line_pri[x].src_prio = 0;
+-				line_pri[x].dst_prio = 0;
+-				line_pri[x].src_blendmode = 0xff;
+-			}
+-
+-			// sort layers by priority (stable, highest first)
+-			layer_ref layers[NUM_SPRITEGROUPS + NUM_PLAYFIELDS + 1] = {
+-				{ LAYER_PIVOT,  &line_data.pivot },
+-				{ LAYER_SPRITE, &line_data.sp[0] }, { LAYER_PF, &line_data.pf[0] },
+-				{ LAYER_SPRITE, &line_data.sp[3] }, { LAYER_PF, &line_data.pf[3] },
+-				{ LAYER_SPRITE, &line_data.sp[2] }, { LAYER_PF, &line_data.pf[2] },
+-				{ LAYER_SPRITE, &line_data.sp[1] }, { LAYER_PF, &line_data.pf[1] }
+-			};
+-			const INT32 num_layers = NUM_SPRITEGROUPS + NUM_PLAYFIELDS + 1;
+-			for (INT32 i = 1; i < num_layers; i++) {
+-				for (INT32 j = i; j > 0 && layers[j - 1].inf->prio < layers[j].inf->prio; j--) {
+-					layer_ref t = layers[j]; layers[j] = layers[j - 1]; layers[j - 1] = t;
+-				}
+-			}
+-
+-			// draw layers to the line buffer, top to bottom
+-			for (INT32 i = 0; i < num_layers; i++) {
+-				const f3_layer_inf *gfx = layers[i].inf;
+-				switch (layers[i].kind) {
+-					case LAYER_PIVOT:
+-						if (nBurnLayer & 0x10) draw_layer<LAYER_PIVOT>(gfx, line_buf, line_pri, line_data);
+-						break;
+-					case LAYER_SPRITE:
+-						if (nSpriteEnable & (1 << gfx->index)) draw_layer<LAYER_SPRITE>(gfx, line_buf, line_pri, line_data);
+-						break;
+-					case LAYER_PF:
+-						if (nBurnLayer & (1 << gfx->index)) draw_layer<LAYER_PF>(gfx, line_buf, line_pri, line_data);
+-						break;
+-				}
+-			}
+-
+-			render_line(output_bitmap + screen_y * 512, line_buf);
+-		}
++			line_snap[screen_y] = line_data;
+ 
+ 		if (screen_y != 0) {
+ 			for (INT32 i = 0; i < NUM_PLAYFIELDS; i++) {
+@@ -1105,6 +1287,8 @@
+ 			}
+ 		}
+ 	}
++
++	mix_render_lines(clip_min_y < 0 ? 0 : clip_min_y, clip_max_y > 255 ? 255 : clip_max_y);
+ }
+ 
+ /*============================================================================*/
+@@ -1135,6 +1319,9 @@
+ 
+ void TaitoF3VideoExit()
+ {
++#ifdef F3_THREADS
++	f3_stop_workers();
++#endif
+ 	BurnFree (m_spritelist);
+ 
+ 	for (INT32 i = 0; i < NUM_SPRITEGROUPS; i++) {
+@@ -1214,37 +1401,19 @@
+ 	draw_vram_layer();
+ 
+ 	// scanline_draw writes columns H_START..H_START+H_VIS-1 of every line from clip_min_y to
+-	// clip_max_y, and the copy below reads only those unless the screen goes past them
+-	if (nScreenWidth > H_VIS || scanline_start + nScreenHeight > 256)
++	// clip_max_y, and the copy reads only those unless the screen goes past them. Then the
++	// lines are copied to the draw surface as they are mixed.
++	const bool full_copy = nScreenWidth > H_VIS || scanline_start + nScreenHeight > 256;
++	if (full_copy)
+ 		memset (output_bitmap, 0, 512 * 512 * sizeof(UINT32));
+ 
+-	scanline_draw();
++	copy_scanline_start = scanline_start;
++	copy_in_lines = !full_copy && pBurnDraw;
+ 
+-	// copy video to draw surface
+-	{
+-		UINT32 *src = output_bitmap + (scanline_start * 512) + H_START;
+-
+-		for (INT32 y = 0; y < nScreenHeight; y++, src += 512)
+-		{
+-			UINT8 *dst = pBurnDraw + y * nBurnPitch;
++	scanline_draw();
+ 
+-			if (nBurnBpp == 2) { // 16bpp
+-				for (INT32 x = 0; x < nScreenWidth; x++, dst += nBurnBpp)
+-				{
+-					PutPix(dst, pal16[src[x] & 0xffffff]);
+-				}
+-			} else if (nBurnBpp == 4) { // 32bpp
+-				UINT32 *dst32 = (UINT32*)dst;
+-				for (INT32 x = 0; x < nScreenWidth; x++)
+-				{
+-					dst32[x] = src[x];
+-				}
+-			} else { // 24bpp
+-				for (INT32 x = 0; x < nScreenWidth; x++, dst += nBurnBpp)
+-				{
+-					PutPix(dst, src[x]);
+-				}
+-			}
+-		}
++	if (full_copy && pBurnDraw) {
++		for (INT32 y = 0; y < nScreenHeight; y++)
++			copy_line(scanline_start + y);
+ 	}
+ }

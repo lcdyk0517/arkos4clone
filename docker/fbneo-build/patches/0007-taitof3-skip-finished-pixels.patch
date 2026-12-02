@@ -1,0 +1,112 @@
+taitof3: skip finished pixels, fewer checks per pixel in the line mixer
+
+The line mixer (mix_line) now skips a pixel whose destination priority is
+already above the layer's (the layers come highest priority first, so
+nothing below can change it), makes the 8-pixel transparency check once
+per run of 8 drawn pixels instead of for every opaque pixel, and takes
+the mosaic setting as a template argument (the per-pixel mosaic division
+was computed and thrown away for layers without mosaic). render_line
+reuses the previous pixel's colour when its inputs are equal, and the
+sprite buffer clear covers only the rows sprites were drawn on. Same
+output.
+
+--- a/src/burn/drv/taito/taitof3_video.cpp
++++ b/src/burn/drv/taito/taitof3_video.cpp
+@@ -535,10 +535,18 @@
+ static void draw_sprites()
+ {
+ 	if (!sprite_trails) {
+-		memset(sprite_pri_bitmap, 0, FB_WIDTH * FB_HEIGHT);
+-		memset(sprite_pri_row_usage, 0, sizeof(sprite_pri_row_usage));
+-		for (INT32 i = 0; i < NUM_SPRITEGROUPS; i++) {
+-			memset(sprite_framebuffer[i], 0, FB_WIDTH * FB_HEIGHT * sizeof(UINT16));
++		// Only rows that were drawn are cleared: f3_drawgfx marks every row it draws into in
++		// sprite_pri_row_usage (bit per group), reset clears everything, and a state carries
++		// the buffers and the marks together. Clearing all of it was 1.1 MB per frame.
++		for (INT32 y = 0; y < FB_HEIGHT; y++) {
++			const UINT8 usage = sprite_pri_row_usage[y];
++			if (!usage) continue;
++			memset(sprite_pri_bitmap + y * FB_WIDTH, 0, FB_WIDTH);
++			for (INT32 i = 0; i < NUM_SPRITEGROUPS; i++) {
++				if (usage & (1 << i))
++					memset(sprite_framebuffer[i] + y * FB_WIDTH, 0, FB_WIDTH * sizeof(UINT16));
++			}
++			sprite_pri_row_usage[y] = 0;
+ 		}
+ 	}
+ 
+@@ -807,7 +815,10 @@
+ 	return (l.mix_value & 0x2000) && l.blend_mask() != 3;
+ }
+ 
+-template<INT32 KIND>
++// MOSAIC is the layer's x_sample_enable as a template argument: with it a
++// runtime value the compiler computed the mosaic (a division) for every pixel
++// and then selected, also for the usual layers without mosaic.
++template<INT32 KIND, bool MOSAIC>
+ static void mix_line(const f3_layer_inf *gfx, mix_pix *z, pri_mode *pri, const f3_line_inf &line, const clip_plane_inf &range)
+ {
+ 	INT32 y;
+@@ -826,10 +837,14 @@
+ 
+ 	// Runs of 8 transparent source pixels are skipped at once when they are contiguous in the
+ 	// source (no mosaic, no zoom, no wrap). Transparent pixels change nothing below.
+-	const bool can_skip = !gfx->x_sample_enable && (KIND != LAYER_PF || gfx->x_scale == 0x100);
++	const bool can_skip = !MOSAIC && (KIND != LAYER_PF || gfx->x_scale == 0x100);
++
++	// The 8-pixel check is made once per run of 8 drawn pixels, not for every opaque pixel.
++	INT32 next_check = range.l;
+ 
+ 	for (INT32 x = range.l; x < range.r; x++) {
+-		if (can_skip && x + 8 <= range.r) {
++		if (can_skip && x >= next_check && x + 8 <= range.r) {
++			next_check = x + 8;
+ 			if (KIND == LAYER_SPRITE) {
+ 				UINT64 a, b;
+ 				memcpy(&a, src + x, 8);
+@@ -849,10 +864,15 @@
+ 			}
+ 		}
+ 
++		// Finished pixel: the layers come highest priority first and src_prio >= dst_prio, so
++		// with dst_prio above this layer's priority neither case below can take this pixel.
++		if (pri[x].dst_prio > prio)
++			continue;
++
+ 		if (blend_mask == pri[x].src_blendmode)
+ 			continue; // layers cannot blend against the same blend mode
+ 
+-		const INT32 real_x = gfx->x_sample_enable ? mosaic(x, line.x_sample) : x;
++		const INT32 real_x = MOSAIC ? mosaic(x, line.x_sample) : x;
+ 
+ 		INT32 gfx_x;
+ 		if (KIND == LAYER_PF)
+@@ -927,7 +947,10 @@
+ 	clip_plane_inf ranges[MAX_CLIP_RANGES];
+ 	const INT32 count = calc_clip(ranges, line.clip, gfx->mix_value);
+ 	for (INT32 i = 0; i < count; i++) {
+-		mix_line<KIND>(gfx, z, pri, line, ranges[i]);
++		if (gfx->x_sample_enable)
++			mix_line<KIND, true>(gfx, z, pri, line, ranges[i]);
++		else
++			mix_line<KIND, false>(gfx, z, pri, line, ranges[i]);
+ 	}
+ }
+ 
+@@ -935,6 +958,16 @@
+ {
+ 	for (INT32 x = H_START; x < H_START + H_VIS; x++) {
+ 		const mix_pix &mix = z[x];
++
++		// the same inputs as the pixel before (flat areas): the same colour
++		if (x > H_START) {
++			const mix_pix &prev = z[x - 1];
++			if (mix.src_pal == prev.src_pal && mix.dst_pal == prev.dst_pal &&
++				mix.src_blend == prev.src_blend && mix.dst_blend == prev.dst_blend) {
++				dst[x] = dst[x - 1];
++				continue;
++			}
++		}
+ 		const UINT32 s = BURN_ENDIAN_SWAP_INT32(TaitoPalette[mix.src_pal & 0x1fff]);
+ 		const UINT32 d = BURN_ENDIAN_SWAP_INT32(TaitoPalette[mix.dst_pal & 0x1fff]);
+ 

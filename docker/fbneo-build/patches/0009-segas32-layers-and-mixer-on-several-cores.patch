@@ -1,0 +1,795 @@
+segas32: draw the layers and mix the lines on several cores, optional video pipeline
+
+The tilemap layers and the mixer took most of a frame on one core. A small
+thread pool (one fewer than the usable CPUs, at most three, below the
+emulator's threads in priority) now runs:
+- the layer updates (NBG0-3, text, bitmap, background), one task each.
+  The tilemap cache lookup (it reorders a shared list) and the redraw of
+  changed cache pages stay on the calling thread, in layer order, first;
+  a frame looks up at most 16 pages and the cache holds 32, so the same
+  pages are used as before;
+- the mixer, in bands of 8 rows. Each band also converts its rows to
+  pBurnDraw, and the transfer bitmap is no longer cleared when the mixer
+  writes all of it.
+Each layer, band and row is written by one thread only, so the output does
+not depend on the timing. Same output.
+
+Optional (environment variable FBNEO_S32_PIPELINE=1, single-screen games):
+the layers and the mixer of a frame run on the workers while the main
+thread emulates the next frame, and each frame is shown one frame later.
+Everything the drawing reads is copied first (video RAM, palette RAM,
+mixer registers, latched sprite control, the sprite layer); the pictures
+are the same, one frame later.
+
+--- a/src/burn/drv/sega/d_segas32.cpp
++++ b/src/burn/drv/sega/d_segas32.cpp
+@@ -27,6 +27,142 @@
+ #include "burn_gun.h"
+ #include "burn_shift.h"
+ 
++#if defined(__unix__)
++#include <pthread.h>
++#include <sched.h>
++#include <unistd.h>
++#include <sys/resource.h>
++#define S32_THREADS 1
++#endif
++
++#ifdef S32_THREADS
++// Worker threads for the parallel parts of a frame (layer updates, mixer rows). A job takes
++// work items from a shared counter until none are left and the calling thread runs it too,
++// so the output does not depend on which thread does which item.
++#define S32_MAX_WORKERS 3
++static pthread_t s32_workers[S32_MAX_WORKERS];
++static INT32 s32_num_workers = -1;	// -1: not started
++static pthread_mutex_t s32_lock = PTHREAD_MUTEX_INITIALIZER;
++static pthread_cond_t s32_start = PTHREAD_COND_INITIALIZER;
++static pthread_cond_t s32_done = PTHREAD_COND_INITIALIZER;
++static UINT32 s32_generation;
++static INT32 s32_busy;
++static INT32 s32_quit;
++static void (*s32_job)();
++
++static void *s32_worker(void *)
++{
++	// below the emulator's own threads (audio, video) so they are never kept waiting
++	setpriority(PRIO_PROCESS, 0, 5);
++
++	UINT32 seen = 0;
++	pthread_mutex_lock(&s32_lock);
++	for (;;) {
++		while (s32_generation == seen && !s32_quit)
++			pthread_cond_wait(&s32_start, &s32_lock);
++		if (s32_quit) break;
++		seen = s32_generation;
++		pthread_mutex_unlock(&s32_lock);
++
++		s32_job();
++
++		pthread_mutex_lock(&s32_lock);
++		if (--s32_busy == 0)
++			pthread_cond_signal(&s32_done);
++	}
++	pthread_mutex_unlock(&s32_lock);
++	return NULL;
++}
++
++static void s32_start_workers()
++{
++	cpu_set_t set;
++	INT32 cpus = (sched_getaffinity(0, sizeof(set), &set) == 0) ? CPU_COUNT(&set) : (INT32)sysconf(_SC_NPROCESSORS_ONLN);
++	INT32 n = cpus - 1;
++	if (n > S32_MAX_WORKERS) n = S32_MAX_WORKERS;
++	s32_num_workers = 0;
++	s32_quit = 0;
++	for (INT32 i = 0; i < n; i++) {
++		if (pthread_create(&s32_workers[i], NULL, s32_worker, NULL) != 0) break;
++		s32_num_workers++;
++	}
++}
++
++static void s32_stop_workers()
++{
++	if (s32_num_workers <= 0) { s32_num_workers = -1; return; }
++	pthread_mutex_lock(&s32_lock);
++	s32_quit = 1;
++	pthread_cond_broadcast(&s32_start);
++	pthread_mutex_unlock(&s32_lock);
++	for (INT32 i = 0; i < s32_num_workers; i++)
++		pthread_join(s32_workers[i], NULL);
++	s32_num_workers = -1;
++}
++
++static void s32_run(void (*job)())
++{
++	if (s32_num_workers < 0) s32_start_workers();
++	if (s32_num_workers == 0) { job(); return; }
++
++	pthread_mutex_lock(&s32_lock);
++	s32_job = job;
++	s32_busy = s32_num_workers;
++	s32_generation++;
++	pthread_cond_broadcast(&s32_start);
++	pthread_mutex_unlock(&s32_lock);
++
++	job();
++
++	pthread_mutex_lock(&s32_lock);
++	while (s32_busy > 0)
++		pthread_cond_wait(&s32_done, &s32_lock);
++	pthread_mutex_unlock(&s32_lock);
++}
++// Starts a job on the workers only and returns; s32_wait() waits for it. The calling
++// thread does not take part, it goes on with the emulation.
++static void s32_run_async(void (*job)())
++{
++	if (s32_num_workers < 0) s32_start_workers();
++	if (s32_num_workers == 0) { job(); return; }
++
++	pthread_mutex_lock(&s32_lock);
++	s32_job = job;
++	s32_busy = s32_num_workers;
++	s32_generation++;
++	pthread_cond_broadcast(&s32_start);
++	pthread_mutex_unlock(&s32_lock);
++}
++
++static void s32_wait()
++{
++	if (s32_num_workers <= 0) return;
++
++	pthread_mutex_lock(&s32_lock);
++	while (s32_busy > 0)
++		pthread_cond_wait(&s32_done, &s32_lock);
++	pthread_mutex_unlock(&s32_lock);
++}
++#else
++static void s32_run(void (*job)()) { job(); }
++static void s32_run_async(void (*job)()) { job(); }
++static void s32_wait() { }
++#endif
++
++// What the layers and the mixer read: the live state, or with the video pipeline a copy
++// taken at the end of the frame (the next frame's emulation changes the live state while
++// the workers draw).
++static UINT16 *vid_ram;				// video RAM
++static UINT16 *vid_palram;			// palette RAM of screen 0
++static UINT16 (*vid_mixer)[0x40];	// mixer registers
++static UINT8 *vid_sprctl;			// latched sprite control
++static INT32 vid_fake_wide;
++static UINT16 *vid_sprites;			// sprite layer bitmap, NULL: the live one
++static INT32 vid_sprites_pitch;
++
++static void pipe_flush();	// video pipeline, below DrvDraw's helpers
++static void pipe_exit();
++
+ static UINT8 *AllMem;
+ static UINT8 *AllRam;
+ static UINT8 *RamEnd;
+@@ -2017,6 +2153,8 @@
+ 
+ static INT32 DrvDoReset()
+ {
++	pipe_flush();
++
+ 	memset (AllRam, 0, RamEnd - AllRam);
+ 
+ 	v60Open(0);
+@@ -2630,6 +2768,10 @@
+ 
+ static INT32 DrvExit()
+ {
++	pipe_exit();
++#ifdef S32_THREADS
++	s32_stop_workers();
++#endif
+ 	GenericTilesExit();
+ 	if (has_gun) {
+ 		BurnGunExit();
+@@ -2704,7 +2846,7 @@
+ 
+ static INT32 compute_clipping_extents(INT32 enable, INT32 clipout, INT32 clipmask, const clip_struct &cliprect, extents_list *list)
+ {
+-	UINT16 *m_videoram = (UINT16*)DrvVidRAM;
++	UINT16 *m_videoram = vid_ram;
+ 
+ 	INT32 flip = (BURN_ENDIAN_SWAP_INT16(m_videoram[0x1ff00/2]) >> 9) & 1;
+ 	clip_struct tempclip;
+@@ -2975,7 +3117,7 @@
+ 
+ static void compute_tilemap_flips(INT32 bgnum, INT32 &flipx, INT32 &flipy)
+ {
+-	UINT16 *ram = (UINT16*)DrvVidRAM;
++	UINT16 *ram = vid_ram;
+ 
+ 	// determine flip bits
+ 	INT32 global_flip    = (BURN_ENDIAN_SWAP_INT16(ram[0x1ff00 / 2]) >> 9) & 1;
+@@ -3013,9 +3155,16 @@
+ }
+ 
+ 
+-static void update_tilemap_zoom(clip_struct cliprect, UINT16 *ram, INT32 destbmp, INT32 bgnum)
++// Looks up the four cached tilemap pages of one NBG layer and redraws those that changed.
++// The lookup reorders the shared cache list and the redraw uses the global tilemap_cache
++// (read by the tile callback), so this runs on one thread, in layer order, before the
++// layers are drawn. A frame looks up at most 16 pages and the cache holds 32, so no page
++// looked up earlier in the frame can be evicted by a later lookup.
++static INT32 layer_tilemaps[4][4];
++
++static void update_tilemap_cache(INT32 bgnum)
+ {
+-	INT32 tilemaps[4];
++	INT32 *tilemaps = layer_tilemaps[bgnum];
+ 
+ 	get_tilemaps(bgnum, tilemaps);
+ 
+@@ -3027,6 +3176,12 @@
+ 			GenericTilemapDraw(tilemap_cache->tmap, 32 + tilemap_cache->tmap, 0);
+ 		}
+ 	}
++}
++
++static void update_tilemap_zoom(clip_struct cliprect, UINT16 *ram, INT32 destbmp, INT32 bgnum)
++{
++	const INT32 *tilemaps = layer_tilemaps[bgnum];	// looked up in update_tilemap_cache()
++
+ 
+ 	INT32 opaque = 0;
+ 	INT32 flipx, flipy;
+@@ -3136,17 +3291,8 @@
+ 
+ static void update_tilemap_rowscroll(clip_struct cliprect, UINT16 *m_videoram, INT32 destbmp, INT32 bgnum)
+ {
+-	INT32 tilemaps[4];
+-	get_tilemaps(bgnum, tilemaps);
++	const INT32 *tilemaps = layer_tilemaps[bgnum];	// looked up in update_tilemap_cache()
+ 
+-	for (INT32 i = 0; i < 4; i++) {
+-		tilemap_cache = &tmap_cache[tilemaps[i]];
+-
+-		if (tilemap_cache->dirty) {
+-			tilemap_cache->dirty = 0;
+-			GenericTilemapDraw(tilemap_cache->tmap, 32 + tilemap_cache->tmap, 0);
+-		}
+-	}
+ 
+ 	INT32 opaque = (opaquey_hack) ? ((BURN_ENDIAN_SWAP_INT16(m_videoram[0x1ff8e/2]) >> (8 + bgnum)) & 1) : 0;
+ 	INT32 flipx, flipy;
+@@ -3278,7 +3424,7 @@
+ 	// sonic and dbzvrvs boot up in 416px mode to display a disclaimer, then
+ 	// switch to 320px for the game.  If we move the text over 45px, it will
+ 	// look perfect and avoid having to switch modes. -dink
+-	INT32 wide_offs = (fake_wide_screen) ? 5 : 0; // "disclaimer" text offset (5*8)+5
++	INT32 wide_offs = (vid_fake_wide) ? 5 : 0; // "disclaimer" text offset (5*8)+5
+ 	/* loop over tiles */
+ 	for (INT32 y = starty; y <= endy; y++)
+ 		for (INT32 x = startx; x <= endx; x++)
+@@ -3290,7 +3436,7 @@
+ 			/* non-flipped case */
+ 			if (!flip)
+ 			{
+-				UINT16 *dst = BurnBitmapGetPosition(destbmp+5, (x > 1) ? ((x * 8) - (wide_offs * fake_wide_screen)) : (x * 8), y * 8);
++				UINT16 *dst = BurnBitmapGetPosition(destbmp+5, (x > 1) ? ((x * 8) - (wide_offs * vid_fake_wide)) : (x * 8), y * 8);
+ 
+ 				/* loop over rows */
+ 				for (INT32 iy = 0; iy < 8; iy++)
+@@ -3349,7 +3495,7 @@
+ 			{
+ 				INT32 effdstx = (cliprect.nMaxx) - x * 8;
+ 				INT32 effdsty = (cliprect.nMaxy) - y * 8;
+-				UINT16 *dst = BurnBitmapGetPosition(destbmp+5, (x > 1) ? ((effdstx) + (wide_offs * fake_wide_screen)) : effdstx, effdsty);
++				UINT16 *dst = BurnBitmapGetPosition(destbmp+5, (x > 1) ? ((effdstx) + (wide_offs * vid_fake_wide)) : effdstx, effdsty);
+ 
+ 				/* loop over rows */
+ 				for (INT32 iy = 0; iy < 8; iy++)
+@@ -3407,7 +3553,7 @@
+ 
+ static void update_background(clip_struct cliprect, UINT16 *ram, INT32 destbmp)
+ {
+-	UINT16 *m_videoram = (UINT16*)DrvVidRAM;
++	UINT16 *m_videoram = vid_ram;
+ 
+ 	// determine if we're flipped
+ 	bool flip = BIT(BURN_ENDIAN_SWAP_INT16(m_videoram[0x1ff00 / 2]), 9);
+@@ -3526,7 +3672,31 @@
+ 	}
+ }
+ 
+-static UINT8 update_tilemaps(clip_struct cliprect)
++// The layers write only their own bitmap and transparent_check rows (the background also its
++// line arrays), so they can be updated at the same time.
++static clip_struct layer_job_clip;
++static INT32 layer_jobs[8], layer_job_count, layer_job_next, layer_jobs_left;
++
++static void update_layers_job()
++{
++	UINT16 *ram = vid_ram;
++	for (;;) {
++		const INT32 i = __atomic_fetch_add(&layer_job_next, 1, __ATOMIC_RELAXED);
++		if (i >= layer_job_count) break;
++		switch (layer_jobs[i]) {
++			case MIXER_LAYER_NBG0: update_tilemap_zoom(layer_job_clip, ram, MIXER_LAYER_NBG0, 0); break;
++			case MIXER_LAYER_NBG1: update_tilemap_zoom(layer_job_clip, ram, MIXER_LAYER_NBG1, 1); break;
++			case MIXER_LAYER_NBG2: update_tilemap_rowscroll(layer_job_clip, ram, MIXER_LAYER_NBG2, 2); break;
++			case MIXER_LAYER_NBG3: update_tilemap_rowscroll(layer_job_clip, ram, MIXER_LAYER_NBG3, 3); break;
++			case MIXER_LAYER_TEXT: update_tilemap_text(layer_job_clip, ram, MIXER_LAYER_TEXT); break;
++			case MIXER_LAYER_BITMAP: update_bitmap(layer_job_clip, ram, MIXER_LAYER_BITMAP); break;
++			case MIXER_LAYER_BACKGROUND: update_background(layer_job_clip, ram, MIXER_LAYER_BACKGROUND); break;
++		}
++		__atomic_fetch_sub(&layer_jobs_left, 1, __ATOMIC_RELEASE);
++	}
++}
++
++static UINT8 update_tilemaps(clip_struct cliprect, INT32 run_layers = 1)
+ {
+ 	UINT16 *ram = (UINT16*)DrvVidRAM;
+ 
+@@ -3537,13 +3707,25 @@
+ 	INT32 enablet = !(BURN_ENDIAN_SWAP_INT16(ram[0x1ff02/2]) & 0x0010) && !(BURN_ENDIAN_SWAP_INT16(ram[0x1ff8e/2]) & 0x0001);
+ 	INT32 enableb = !(BURN_ENDIAN_SWAP_INT16(ram[0x1ff02/2]) & 0x0020) && !(BURN_ENDIAN_SWAP_INT16(ram[0x1ff8e/2]) & 0x0020);
+ 
+-	if (enable0) update_tilemap_zoom(cliprect, ram, 		MIXER_LAYER_NBG0, 0);		// MIXER_LAYER_NBG0
+-	if (enable1) update_tilemap_zoom(cliprect, ram, 		MIXER_LAYER_NBG1, 1);		// MIXER_LAYER_NBG1
+-	if (enable2) update_tilemap_rowscroll(cliprect, ram,	MIXER_LAYER_NBG2, 2);		// MIXER_LAYER_NBG2
+-	if (enable3) update_tilemap_rowscroll(cliprect, ram,	MIXER_LAYER_NBG3, 3);		// MIXER_LAYER_NBG3
+-	if (enablet) update_tilemap_text(cliprect, ram, 		MIXER_LAYER_TEXT);			// MIXER_LAYER_TEXT
+-	if (enableb) update_bitmap(cliprect, ram, 				MIXER_LAYER_BITMAP);		// MIXER_LAYER_BITMAP
+-	update_background(cliprect, ram, 						MIXER_LAYER_BACKGROUND);	// MIXER_LAYER_BACKGROUND
++	// the cached tilemap pages first (one thread), then each layer into its own bitmap
++	if (enable0) update_tilemap_cache(0);
++	if (enable1) update_tilemap_cache(1);
++	if (enable2) update_tilemap_cache(2);
++	if (enable3) update_tilemap_cache(3);
++
++	layer_job_clip = cliprect;
++	layer_job_count = 0;
++	if (enable0) layer_jobs[layer_job_count++] = MIXER_LAYER_NBG0;
++	if (enable1) layer_jobs[layer_job_count++] = MIXER_LAYER_NBG1;
++	if (enable2) layer_jobs[layer_job_count++] = MIXER_LAYER_NBG2;
++	if (enable3) layer_jobs[layer_job_count++] = MIXER_LAYER_NBG3;
++	if (enablet) layer_jobs[layer_job_count++] = MIXER_LAYER_TEXT;
++	if (enableb) layer_jobs[layer_job_count++] = MIXER_LAYER_BITMAP;
++	layer_jobs[layer_job_count++] = MIXER_LAYER_BACKGROUND;
++	layer_job_next = 0;
++	layer_jobs_left = layer_job_count;
++	if (run_layers)
++		s32_run(update_layers_job);
+ 
+ 	return (enablet << 0) | (enable0 << 1) | (enable1 << 2) | (enable2 << 3) | (enable3 << 4) | (enableb << 5);
+ }
+@@ -3951,7 +4133,7 @@
+ 
+ static inline UINT8 compute_color_offsets(INT32 which, INT32 layerbit, INT32 layerflag)
+ {
+-	INT32 mode = ((mixer_control[which][0x3e/2] & 0x8000) >> 14) | (layerbit & 1);
++	INT32 mode = ((vid_mixer[which][0x3e/2] & 0x8000) >> 14) | (layerbit & 1);
+ 
+ 	switch (mode)
+ 	{
+@@ -3995,14 +4177,17 @@
+ 	// layer disable
+ 	if (layer < 7 && ~nSpriteEnable & (1 << layer)) return (layer == MIXER_LAYER_SPRITES) ? solid_ffff : solid_0000;
+ 
++	if (layer == MIXER_LAYER_SPRITES && vid_sprites)
++		return vid_sprites + scanline * vid_sprites_pitch;
++
+ 	return BurnBitmapGetPosition(5 + layer, 0, scanline);
+ }
+ 
+-static void mix_all_layers(INT32 which, INT32 xoffs, const clip_struct cliprect, UINT8 enablemask)
++static void mix_all_layers_rows(INT32 which, INT32 xoffs, const clip_struct cliprect, UINT8 enablemask, INT32 row_first, INT32 row_last)
+ {
+-	UINT16 *m_paletteram = (UINT16*)DrvPalRAM[which];
+-	INT32 blendenable = mixer_control[which][0x4e/2] & 0x0800;
+-	INT32 blendfactor = (mixer_control[which][0x4e/2] >> 8) & 7;
++	UINT16 *m_paletteram = which ? (UINT16*)DrvPalRAM[1] : vid_palram;
++	INT32 blendenable = vid_mixer[which][0x4e/2] & 0x0800;
++	INT32 blendfactor = (vid_mixer[which][0x4e/2] >> 8) & 7;
+ 	struct mixer_layer_info
+ 	{
+ 		UINT16      palbase;            /* palette base from control reg */
+@@ -4024,19 +4209,19 @@
+ 
+ 	/* extract the RGB offsets */
+ 	INT32 rgboffs[3][3];
+-	rgboffs[0][0] = (INT8)(mixer_control[which][0x40/2] << 2) >> 2;
+-	rgboffs[0][1] = (INT8)(mixer_control[which][0x42/2] << 2) >> 2;
+-	rgboffs[0][2] = (INT8)(mixer_control[which][0x44/2] << 2) >> 2;
+-	rgboffs[1][0] = (INT8)(mixer_control[which][0x46/2] << 2) >> 2;
+-	rgboffs[1][1] = (INT8)(mixer_control[which][0x48/2] << 2) >> 2;
+-	rgboffs[1][2] = (INT8)(mixer_control[which][0x4a/2] << 2) >> 2;
++	rgboffs[0][0] = (INT8)(vid_mixer[which][0x40/2] << 2) >> 2;
++	rgboffs[0][1] = (INT8)(vid_mixer[which][0x42/2] << 2) >> 2;
++	rgboffs[0][2] = (INT8)(vid_mixer[which][0x44/2] << 2) >> 2;
++	rgboffs[1][0] = (INT8)(vid_mixer[which][0x46/2] << 2) >> 2;
++	rgboffs[1][1] = (INT8)(vid_mixer[which][0x48/2] << 2) >> 2;
++	rgboffs[1][2] = (INT8)(vid_mixer[which][0x4a/2] << 2) >> 2;
+ 	rgboffs[2][0] = 0;
+ 	rgboffs[2][1] = 0;
+ 	rgboffs[2][2] = 0;
+ 
+ 	/* determine the sprite grouping parameters first */
+ 	UINT8 sprgroup_shift, sprgroup_mask, sprgroup_or;
+-	switch (mixer_control[which][0x4c/2] & 0x0f)
++	switch (vid_mixer[which][0x4c/2] & 0x0f)
+ 	{
+ 		default:
+ 		case 0x0:   sprgroup_shift = 14;    sprgroup_mask = 0x00;   sprgroup_or = 0x01; break;
+@@ -4059,7 +4244,7 @@
+ 		case 0xe:   sprgroup_shift = 11;    sprgroup_mask = 0x07;   sprgroup_or = 0x00; break;
+ 		case 0xf:   sprgroup_shift = 10;    sprgroup_mask = 0x0f;   sprgroup_or = 0x00; break;
+ 	}
+-	INT32 sprshadowmask = (mixer_control[which][0x4c/2] & 0x04) ? 0x8000 : 0x0000;
++	INT32 sprshadowmask = (vid_mixer[which][0x4c/2] & 0x04) ? 0x8000 : 0x0000;
+ 	INT32 sprpixmask = ((1 << sprgroup_shift) - 1) & 0x3fff;
+ 	INT32 sprshadow = 0x7ffe & sprpixmask;
+ 
+@@ -4067,16 +4252,16 @@
+ 	INT32 numlayers = 0;
+ 	for (INT32 laynum = MIXER_LAYER_TEXT; laynum <= MIXER_LAYER_BITMAP; laynum++)
+ 	{
+-		INT32 priority = mixer_control[which][0x20/2 + laynum] & 0x0f;
++		INT32 priority = vid_mixer[which][0x20/2 + laynum] & 0x0f;
+ 		if ((enablemask & (1 << laynum)) && priority != 0)
+ 		{
+ 			layersort[numlayers].index = laynum;
+ 			layersort[numlayers].effpri = (priority << 3) | (6 - laynum);
+-			layersort[numlayers].palbase = (mixer_control[which][0x20/2 + laynum] & 0x00f0) << 6;
+-			layersort[numlayers].mixshift = (mixer_control[which][0x20/2 + laynum] >> 8) & 3;
+-			layersort[numlayers].blendmask = blendenable ? ((mixer_control[which][0x30/2 + laynum] >> 6) & 0xff) : 0;
+-			layersort[numlayers].sprblendmask = compute_sprite_blend(mixer_control[which][0x30/2 + laynum] & 0x3f);
+-			layersort[numlayers].coloroffs = compute_color_offsets(which, (mixer_control[which][0x3e/2] >> laynum) & 1, (mixer_control[which][0x30/2 + laynum] >> 14) & 1);
++			layersort[numlayers].palbase = (vid_mixer[which][0x20/2 + laynum] & 0x00f0) << 6;
++			layersort[numlayers].mixshift = (vid_mixer[which][0x20/2 + laynum] >> 8) & 3;
++			layersort[numlayers].blendmask = blendenable ? ((vid_mixer[which][0x30/2 + laynum] >> 6) & 0xff) : 0;
++			layersort[numlayers].sprblendmask = compute_sprite_blend(vid_mixer[which][0x30/2 + laynum] & 0x3f);
++			layersort[numlayers].coloroffs = compute_color_offsets(which, (vid_mixer[which][0x3e/2] >> laynum) & 1, (vid_mixer[which][0x30/2 + laynum] >> 14) & 1);
+ 			numlayers++;
+ 		}
+ 	}
+@@ -4084,11 +4269,11 @@
+ 	/* extract info about the BACKGROUND layer */
+ 	layersort[numlayers].index = MIXER_LAYER_BACKGROUND;
+ 	layersort[numlayers].effpri = (1 << 3) | 0;
+-	layersort[numlayers].palbase = (mixer_control[which][0x2c/2] & 0x00f0) << 6;
+-	layersort[numlayers].mixshift = (mixer_control[which][0x2c/2] >> 8) & 3;
++	layersort[numlayers].palbase = (vid_mixer[which][0x2c/2] & 0x00f0) << 6;
++	layersort[numlayers].mixshift = (vid_mixer[which][0x2c/2] >> 8) & 3;
+ 	layersort[numlayers].blendmask = 0;
+ 	layersort[numlayers].sprblendmask = 0;
+-	layersort[numlayers].coloroffs = compute_color_offsets(which, (mixer_control[which][0x3e/2] >> 8) & 1, (mixer_control[which][0x3e/2] >> 14) & 1);
++	layersort[numlayers].coloroffs = compute_color_offsets(which, (vid_mixer[which][0x3e/2] >> 8) & 1, (vid_mixer[which][0x3e/2] >> 14) & 1);
+ 	numlayers++;
+ 
+ 	/* now bubble sort the list by effective priority */
+@@ -4105,7 +4290,7 @@
+ 	for (INT32 groupnum = 0; groupnum <= sprgroup_mask; groupnum++)
+ 	{
+ 		INT32 effgroup = sprgroup_or | groupnum;
+-		INT32 priority = mixer_control[which][0x00/2 + effgroup] & 0x0f;
++		INT32 priority = vid_mixer[which][0x00/2 + effgroup] & 0x0f;
+ 		INT32 effpri = (priority << 3) | 7;
+ 		INT32 sprindex = numlayers;
+ 		INT32 dstnum = 0;
+@@ -4121,20 +4306,20 @@
+ 		/* build the sprite entry */
+ 		layerorder[groupnum][sprindex].index = MIXER_LAYER_SPRITES;
+ 		layerorder[groupnum][sprindex].effpri = effpri;
+-		if ((mixer_control[which][0x4c/2] & 3) != 3)
+-			layerorder[groupnum][sprindex].palbase = (mixer_control[which][0x00/2 + effgroup] & 0x00f0) << 6;
++		if ((vid_mixer[which][0x4c/2] & 3) != 3)
++			layerorder[groupnum][sprindex].palbase = (vid_mixer[which][0x00/2 + effgroup] & 0x00f0) << 6;
+ 		else
+-			layerorder[groupnum][sprindex].palbase = (mixer_control[which][0x4c/2] & 0x00f0) << 6;
+-		layerorder[groupnum][sprindex].mixshift = (mixer_control[which][0x00/2 + effgroup] >> 8) & 3;
++			layerorder[groupnum][sprindex].palbase = (vid_mixer[which][0x4c/2] & 0x00f0) << 6;
++		layerorder[groupnum][sprindex].mixshift = (vid_mixer[which][0x00/2 + effgroup] >> 8) & 3;
+ 		layerorder[groupnum][sprindex].blendmask = 0;
+ 		layerorder[groupnum][sprindex].sprblendmask = 0;
+-		layerorder[groupnum][sprindex].coloroffs = compute_color_offsets(which, (mixer_control[which][0x3e/2] >> 6) & 1, (mixer_control[which][0x4c/2] >> 15) & 1);
++		layerorder[groupnum][sprindex].coloroffs = compute_color_offsets(which, (vid_mixer[which][0x3e/2] >> 6) & 1, (vid_mixer[which][0x4c/2] >> 15) & 1);
+ 	}
+ 
+ 	/* based on the sprite controller flip bits, the data is scanned to us in different */
+ 	/* directions; account for this */
+ 	INT32 sprx_start, sprdx;
+-	if (sprite_control_latched[0x04/2] & 1)
++	if (vid_sprctl[0x04/2] & 1)
+ 	{
+ 		sprx_start = cliprect.nMaxx;
+ 		sprdx = -1;
+@@ -4146,19 +4331,19 @@
+ 	}
+ 
+ 	INT32 spry, sprdy;
+-	if (sprite_control_latched[0x04/2] & 2)
++	if (vid_sprctl[0x04/2] & 2)
+ 	{
+-		spry = cliprect.nMaxy;
++		spry = cliprect.nMaxy - (row_first - cliprect.nMiny);
+ 		sprdy = -1;
+ 	}
+ 	else
+ 	{
+-		spry = cliprect.nMiny;
++		spry = row_first;
+ 		sprdy = 1;
+ 	}
+ 
+-	/* loop over rows */
+-	for (INT32 y = cliprect.nMiny; y <= cliprect.nMaxy; y++, spry += sprdy)
++	/* loop over rows (row_first..row_last of the clip; spry as if the loop began at nMiny) */
++	for (INT32 y = row_first; y <= row_last; y++, spry += sprdy)
+ 	{
+ 		UINT16 *dest = pTransDraw + (y * nScreenWidth) + xoffs;
+ 		UINT16 *layerbase[8];
+@@ -4338,22 +4523,103 @@
+ //	}
+ }
+ 
+-static void draw_screen(INT32 which)
++// The mixer rows are independent: each writes only its own line of pTransDraw. They are
++// mixed in bands of 8 rows by whichever thread takes the band next.
++#define MIX_BAND_ROWS 8
++static INT32 mix_job_which, mix_job_xoffs, mix_job_next;
++static UINT8 mix_job_enablemask;
++static clip_struct mix_job_clip;
++static INT32 mix_job_copy;	// also convert each band to pBurnDraw (instead of BurnTransferCopy)
++
++// BurnTransferCopy for rows first..last; DrvDraw sets pBurnDrvPalette as BurnTransferCopy would
++static void copy_rows(INT32 first, INT32 last)
+ {
++	const UINT16 *src = pTransDraw + first * nScreenWidth;
++	UINT8 *dst = pBurnDraw + first * nBurnPitch;
++
++	for (INT32 y = first; y <= last; y++, src += nScreenWidth, dst += nBurnPitch) {
++		switch (nBurnBpp) {
++			case 2:
++				for (INT32 x = 0; x < nScreenWidth; x++) ((UINT16*)dst)[x] = DrvPalette[src[x]];
++				break;
++			case 3:
++				for (INT32 x = 0; x < nScreenWidth; x++) {
++					UINT32 c = DrvPalette[src[x]];
++					dst[x * 3 + 0] = c & 0xff;
++					dst[x * 3 + 1] = (c >> 8) & 0xff;
++					dst[x * 3 + 2] = c >> 16;
++				}
++				break;
++			case 4:
++				for (INT32 x = 0; x < nScreenWidth; x++) ((UINT32*)dst)[x] = DrvPalette[src[x]];
++				break;
++		}
++	}
++}
++
++static void mix_rows_job()
++{
++	for (;;) {
++		const INT32 band = __atomic_fetch_add(&mix_job_next, 1, __ATOMIC_RELAXED);
++		const INT32 first = mix_job_clip.nMiny + band * MIX_BAND_ROWS;
++		if (first > mix_job_clip.nMaxy) break;
++		INT32 last = first + MIX_BAND_ROWS - 1;
++		if (last > mix_job_clip.nMaxy) last = mix_job_clip.nMaxy;
++		mix_all_layers_rows(mix_job_which, mix_job_xoffs, mix_job_clip, mix_job_enablemask, first, last);
++		if (mix_job_copy)
++			copy_rows(first, last);
++	}
++}
++
++static void mix_all_layers(INT32 which, INT32 xoffs, const clip_struct cliprect, UINT8 enablemask)
++{
++	mix_job_which = which;
++	mix_job_xoffs = xoffs;
++	mix_job_clip = cliprect;
++	mix_job_enablemask = enablemask;
++	mix_job_next = 0;
++	s32_run(mix_rows_job);
++}
++
++// Returns 1 when the rows were also copied to pBurnDraw (copy_to_draw, single screen only).
++static void vid_use_live()
++{
++	vid_ram = (UINT16*)DrvVidRAM;
++	vid_palram = (UINT16*)DrvPalRAM[0];
++	vid_mixer = mixer_control;
++	vid_sprctl = sprite_control_latched;
++	vid_fake_wide = fake_wide_screen;
++	vid_sprites = NULL;
++}
++
++static INT32 draw_screen(INT32 which, INT32 copy_to_draw = 0)
++{
++	vid_use_live();
++
+ 	clip_struct cliprect;
+ 	cliprect.nMinx = 0;
+ 	cliprect.nMaxx = (nScreenWidth >= 640 ? nScreenWidth/2 : nScreenWidth) - 1; // on dual-screen, we are only supposed to draw one side
+ 	cliprect.nMiny = 0;
+ 	cliprect.nMaxy = nScreenHeight - 1;
+ 
+-	BurnTransferClear(0);
+-
+ 	if (!system32_displayenable[which]) {
+-		return;
++		BurnTransferClear(0);
++		return 0;
+ 	}
+ 
++	// The mixer writes every pixel of the clip, so the clear is needed only when the clip
++	// does not cover the whole transfer bitmap (one half of the dual screen).
++	const INT32 full = (nScreenWidth < 640);
++	if (!full)
++		BurnTransferClear(0);
++
+ 	UINT16 enablemask = update_tilemaps(cliprect);
++	mix_job_copy = copy_to_draw && full && pBurnDraw;
+ 	mix_all_layers(which, 0, cliprect, enablemask);
++
++	const INT32 copied = mix_job_copy;
++	mix_job_copy = 0;
++	return copied;
+ }
+ 
+ static INT32 SingleScreenModeChangeCheck()
+@@ -4386,6 +4652,116 @@
+ 	return 0;
+ }
+ 
++/* Video pipeline (single screen): the layers and the mixer for a frame run on the worker
++   threads while the main thread emulates the next frame, and DrvDraw shows the frame drawn
++   one call earlier. The pictures are the same, each one frame later. Everything the
++   drawing reads is copied first (video RAM, palette RAM, mixer registers, latched sprite
++   control, the sprite layer); the tilemap cache is updated here on the main thread, and
++   the emulation only marks its pages dirty, which the drawing does not read. Off unless
++   the environment variable FBNEO_S32_PIPELINE is 1. */
++static INT32 pipe_enabled = -1;		// -1: not read yet
++static INT32 pipe_pending;			// a frame is being drawn by the workers
++static INT32 pipe_vflip;			// that frame's flip
++static clip_struct pipe_clip;
++static UINT8 pipe_enablemask, pipe_display;
++static UINT16 *pipe_ram, *pipe_pal, *pipe_spr;
++static UINT16 pipe_mixer[2][0x40];
++static UINT8 pipe_sprctl[8];
++static INT32 pipe_spr_size;
++
++static void pipe_flush()
++{
++	if (pipe_pending) {
++		s32_wait();
++		pipe_pending = 0;
++	}
++}
++
++static void pipe_exit()
++{
++	pipe_flush();
++	BurnFree(pipe_ram);
++	BurnFree(pipe_pal);
++	BurnFree(pipe_spr);
++	pipe_spr_size = 0;
++	pipe_enabled = -1;
++}
++
++static void pipe_frame_job()
++{
++	if (!pipe_display) {
++		if (__atomic_fetch_add(&mix_job_next, 1, __ATOMIC_RELAXED) == 0)
++			BurnTransferClear(0);	// one worker only
++		return;
++	}
++
++	update_layers_job();
++	while (__atomic_load_n(&layer_jobs_left, __ATOMIC_ACQUIRE) > 0)
++		sched_yield();
++
++	mix_rows_job();
++}
++
++static INT32 pipe_draw()
++{
++	// show the frame drawn since the last call (black on the first one)
++	pipe_flush();
++	if (pipe_vflip) {
++		BurnTransferFlip(0, 1);
++	}
++	BurnTransferCopy(DrvPalette);
++
++	// copy what the drawing reads
++	clip_struct *sclip = BurnBitmapClipDims(MIXER_LAYER_SPRITES+5);
++	UINT16 *spr0 = BurnBitmapGetPosition(MIXER_LAYER_SPRITES+5, 0, 0);
++	const INT32 pitch = BurnBitmapGetPosition(MIXER_LAYER_SPRITES+5, 0, 1) - spr0;
++	const INT32 spr_size = pitch * sclip->nMaxy;	// nMaxx/nMaxy are the bitmap's width and height
++	if (pipe_ram == NULL) {
++		pipe_ram = (UINT16*)BurnMalloc(0x20000);
++		pipe_pal = (UINT16*)BurnMalloc(0x8000);
++	}
++	if (spr_size != pipe_spr_size) {
++		BurnFree(pipe_spr);
++		pipe_spr = (UINT16*)BurnMalloc(spr_size * sizeof(UINT16));
++		pipe_spr_size = spr_size;
++	}
++	memcpy(pipe_ram, DrvVidRAM, 0x20000);
++	memcpy(pipe_pal, DrvPalRAM[0], 0x8000);
++	memcpy(pipe_mixer, mixer_control, sizeof(pipe_mixer));
++	memcpy(pipe_sprctl, sprite_control_latched, sizeof(pipe_sprctl));
++	memcpy(pipe_spr, spr0, spr_size * sizeof(UINT16));
++
++	vid_use_live();				// the tilemap cache below reads the live video RAM
++	pipe_clip.nMinx = 0;
++	pipe_clip.nMaxx = nScreenWidth - 1;
++	pipe_clip.nMiny = 0;
++	pipe_clip.nMaxy = nScreenHeight - 1;
++	pipe_display = system32_displayenable[0];
++	pipe_vflip = screen_vflip;
++	if (pipe_display) {
++		pipe_enablemask = update_tilemaps(pipe_clip, 0);	// cache here, layers in the job
++	}
++
++	vid_ram = pipe_ram;
++	vid_palram = pipe_pal;
++	vid_mixer = pipe_mixer;
++	vid_sprctl = pipe_sprctl;
++	vid_sprites = pipe_spr;
++	vid_sprites_pitch = pitch;
++	// vid_fake_wide stays: it was read from the live state at this point
++
++	mix_job_which = 0;
++	mix_job_xoffs = 0;
++	mix_job_clip = pipe_clip;
++	mix_job_enablemask = pipe_enablemask;
++	mix_job_copy = 0;
++	mix_job_next = 0;
++
++	pipe_pending = 1;
++	s32_run_async(pipe_frame_job);
++	return 0;
++}
++
+ static INT32 DrvDraw()
+ {
+ 	if (DrvRecalc) {
+@@ -4396,17 +4772,30 @@
+ 	}
+ 
+ 	if (SingleScreenModeChangeCheck()) {
++		pipe_flush();
+ 		return 1; // if mode changed, don't draw this time around
+ 	}
+ 
+-	draw_screen(0);
++	if (pipe_enabled < 0) {
++		const char *e = getenv("FBNEO_S32_PIPELINE");
++		pipe_enabled = (e != NULL && e[0] == '1');
++	}
++	if (pipe_enabled && nScreenWidth < 640 && !(is_slipstrm || is_radr)) {
++		return pipe_draw();
++	}
++	pipe_flush();
++
++	// without a flip, the mixer bands copy their rows to pBurnDraw themselves
++	if (draw_screen(0, !screen_vflip)) {
++		pBurnDrvPalette = DrvPalette;
++	} else {
++		if (screen_vflip) {
++			BurnTransferFlip(0, 1);
++		}
+ 
+-	if (screen_vflip) {
+-		BurnTransferFlip(0, 1);
++		BurnTransferCopy(DrvPalette);
+ 	}
+ 
+-	BurnTransferCopy(DrvPalette);
+-
+ 	if (is_slipstrm || is_radr) {
+ 		BurnShiftRenderDoubleSize();
+ 	}
+@@ -4679,6 +5068,8 @@
+ 
+ static INT32 DrvScan(INT32 nAction, INT32 *pnMin)
+ {
++	pipe_flush();
++
+ 	struct BurnArea ba;
+ 
+ 	if (pnMin != NULL) {
