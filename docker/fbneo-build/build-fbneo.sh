@@ -32,6 +32,12 @@
 # Returns 43.4 -> 60.7, Light Bringer 45.8 -> 59.2, Puzzle Bobble 3 46.6 ->
 # 59.4, Gunlock 41.9 -> 54.8, Cleopatra Fortune 41.2 -> 52.1; frames 600 and
 # 3000 identical in the same ten games.
+# patches/0009 (Sega System 32 layers and mixer on several cores), attract
+# mode, uncapped, threaded video: Spider-Man 43.4 -> 58.1, SegaSonic 46.4
+# -> 63.1, Golden Axe 2 36.3 -> 48.6, Rad Mobile 33.5 -> 44.4; frames 600
+# and 3000 identical. With its optional one-frame video pipeline
+# (FBNEO_S32_PIPELINE=1) Spider-Man 57.8 -> 71.2, 60 fps in play; the same
+# pictures one frame later.
 # patches/0005 (Sega System 32 mixer), attract mode, uncapped: Spider-Man 39.3
 # -> 41.8, Golden Axe 2 36.3 -> 36.3, Rad Mobile 32.4 -> 33.4; frames 600 and
 # 3000 identical.
