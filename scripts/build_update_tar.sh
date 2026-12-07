@@ -392,6 +392,8 @@ if [[ -f /etc/systemd/system/rk817-calibrationd.service ]]; then
   rm -f /etc/systemd/system/rk817-calibrationd.service /usr/local/sbin/rk817-calibrationd \
     /var/lib/rk817_battery_calib && log "Removed: rk817-calibrationd" || true
 fi
+# batteryplus reads /etc/batteryplus/batteryplus.conf; earlier updates put it in /etc
+rm -f /etc/batteryplus.conf 2>/dev/null && log "Removed: /etc/batteryplus.conf" || true
 chmod 777 /lib/systemd/system/mpv.service 2>/dev/null && log "Fixed: mpv.service chmod 777" || true
 
 # Remove legacy SD switch scripts (replaced by ES ROMS SD CARD setting)
