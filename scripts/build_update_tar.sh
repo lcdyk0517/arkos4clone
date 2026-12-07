@@ -386,6 +386,12 @@ fi
 log "=== Step 7: Cleanup old files ==="
 rm -f /etc/systemd/system/batt_led.service 2>/dev/null && log "Removed: batt_led.service" || true
 rm -f /etc/systemd/system/ddtbcheck.service 2>/dev/null && log "Removed: ddtbcheck.service" || true
+# rk817-calibrationd served the 5.10 kernel's ArkOS4Clone battery gauge, which is gone
+if [[ -f /etc/systemd/system/rk817-calibrationd.service ]]; then
+  svc_stop_disable rk817-calibrationd.service
+  rm -f /etc/systemd/system/rk817-calibrationd.service /usr/local/sbin/rk817-calibrationd \
+    /var/lib/rk817_battery_calib && log "Removed: rk817-calibrationd" || true
+fi
 chmod 777 /lib/systemd/system/mpv.service 2>/dev/null && log "Fixed: mpv.service chmod 777" || true
 
 # Remove legacy SD switch scripts (replaced by ES ROMS SD CARD setting)

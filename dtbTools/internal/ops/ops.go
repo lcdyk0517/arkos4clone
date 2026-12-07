@@ -164,11 +164,6 @@ var gpuFreqOptions3326S = []FreqOption{
 	{200}, {300}, {400}, {480}, {520}, {600},
 }
 
-// Kernel command line option that selects the RK817 battery gauge of the
-// 5.10 kernel. The standard Rockchip gauge is its default, so it needs no
-// option.
-const gaugeBootArg = "rk817_gauge"
-
 // SelectKernel asks the user which kernel to boot.
 func SelectKernel(lang *i18n.Language) (string, error) {
 	ui.ClearScreen()
@@ -193,7 +188,8 @@ func SelectKernel(lang *i18n.Language) (string, error) {
 	}
 }
 
-// SelectBatteryVersion asks the user which battery driver to use.
+// SelectBatteryVersion asks the user which battery driver of the 4.4 kernel
+// to use.
 func SelectBatteryVersion(lang *i18n.Language) (string, error) {
 	ui.ClearScreen()
 	ui.Println("")
@@ -401,41 +397,6 @@ func SelectVoltage(lang *i18n.Language) (bool, error) {
 	return true, nil
 }
 
-// ApplyBatteryVersionToBootIni selects the battery gauge of the 5.10 kernel
-// on the kernel command line: "arkos4clone_fix" adds rk817_gauge=arkos4clone,
-// anything else removes the option so the kernel uses its default (Rockchip)
-// gauge. The option goes before the frequency options, which
-// ApplyOverclockingToBootIni expects at the end of bootargs.
-func ApplyBatteryVersionToBootIni(baseDir, version string) error {
-	bootIni := filepath.Join(baseDir, "boot.ini")
-	data, err := os.ReadFile(bootIni)
-	if err != nil {
-		return err
-	}
-
-	bootargs := regexp.MustCompile(`setenv\s+bootargs\s+"[^"]*"`)
-	loc := bootargs.FindIndex(data)
-	if loc == nil {
-		return fmt.Errorf("no bootargs line in %s", bootIni)
-	}
-	line := string(data[loc[0]:loc[1]])
-	line = regexp.MustCompile(`\s+`+gaugeBootArg+`=\S*`).ReplaceAllLiteralString(line, "")
-	line = strings.TrimSuffix(line, `"`)
-	if version == "arkos4clone_fix" {
-		arg := " " + gaugeBootArg + "=arkos4clone"
-		freqs := regexp.MustCompile(`(?:\s+(?:max_cpufreq|boot_cpufreq|max_gpufreq|boot_gpufreq|max_ddrfreq|boot_ddrfreq)=\d+)+$`)
-		if f := freqs.FindStringIndex(line); f != nil {
-			line = line[:f[0]] + arg + line[f[0]:]
-		} else {
-			line += arg
-		}
-	}
-	line += `"`
-
-	content := string(data[:loc[0]]) + line + string(data[loc[1]:])
-	return os.WriteFile(bootIni, []byte(content), 0644)
-}
-
 // ApplyOverclockingToBootIni writes overclocking parameters into boot.ini.
 func ApplyOverclockingToBootIni(baseDir string, oc *OverclockConfig, kernel string) error {
 	bootIni := filepath.Join(baseDir, "boot.ini")
@@ -535,15 +496,14 @@ func CopySelectedConsole(lang *i18n.Language, selected *ui.ConsoleOption, baseDi
 		return fmt.Errorf("failed to copy console: %v", err)
 	}
 
-	batteryVersion, err := SelectBatteryVersion(lang)
-	if err != nil {
-		return fmt.Errorf("failed to select battery version: %v", err)
-	}
 	// The 4.4 kernel has one Image per battery driver; the 5.10 kernel has
-	// both drivers and picks one on the command line.
-	imageDir := batteryVersion
-	if kernel == Kernel510 {
-		imageDir = Kernel510
+	// only the Rockchip one.
+	imageDir := Kernel510
+	if kernel != Kernel510 {
+		imageDir, err = SelectBatteryVersion(lang)
+		if err != nil {
+			return fmt.Errorf("failed to select battery version: %v", err)
+		}
 	}
 	kernelSrc := filepath.Join(baseDir, "consoles", "kernel", imageDir, "Image")
 	if _, err := os.Stat(kernelSrc); err != nil {
@@ -552,11 +512,6 @@ func CopySelectedConsole(lang *i18n.Language, selected *ui.ConsoleOption, baseDi
 	ui.Printf(lang.Menu3.CopyingFmt, "kernel/"+imageDir+"/Image")
 	if err := CopyFile(kernelSrc, filepath.Join(baseDir, "Image")); err != nil {
 		return fmt.Errorf("failed to copy kernel Image: %v", err)
-	}
-	if kernel == Kernel510 {
-		if err := ApplyBatteryVersionToBootIni(baseDir, batteryVersion); err != nil {
-			return fmt.Errorf("failed to apply battery version: %v", err)
-		}
 	}
 
 	chip := console.ChipOf(selected.Config)

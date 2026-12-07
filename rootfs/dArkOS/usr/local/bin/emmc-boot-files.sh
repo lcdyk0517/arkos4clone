@@ -10,8 +10,6 @@ C="$B/consoles"
 k=; [ "$KERNEL" = 5.10 ] && k=5.10/
 dtb=$(ls "$C/$CONSOLE/$k"*.dtb)
 sed -e 's|mmc 1:1|mmc 0:1|' -e 's|/dev/mmcblk0p|/dev/mmcblk2p|' "$C/$CONSOLE/boot.ini" > "$B/boot.ini"
-# keep the battery gauge chosen in dtb_selector (5.10: on the command line)
-[ -z "$GAUGE" ] || sed -E -i "s/^(setenv bootargs \"[^\"]*)\"/\1 $GAUGE\"/" "$B/boot.ini"
 # keep the overclock chosen in dtb_selector
 [ -z "$OC" ] || sed -E -i -e 's/ (max|boot)_(cpu|gpu|ddr)freq=[0-9]+//g' \
   -e "s/^(setenv bootargs \"[^\"]*)\"/\1 $OC\"/" "$B/boot.ini"
