@@ -40,13 +40,50 @@ done
 # Key settings: Renderer 14 (Vulkan). Auto (-1) is what makes it exit before the
 # GS comes up, i.e. the "flash quit". OpenPauseMenu/QuitApplication are written
 # here because ARMSX2 restores its keyboard defaults on exit.
+TEMPLATE=/opt/armsx2/PCSX2.ini.template
+if [ ! -f "$INI" ] || ! grep -q '^SettingsVersion' "$INI" 2>/dev/null; then
+  cp -f "$TEMPLATE" "$INI"
+fi
+
+put_ini() {
+  section=$1 key=$2 value=$3
+  if grep -q "^$key[[:space:]]*=" "$INI"; then
+    sed -i -E "s|^$key[[:space:]]*=.*|$key = $value|" "$INI"
+  elif grep -q "^\[$section\]" "$INI"; then
+    awk -v s="[$section]" -v l="$key = $value" '{ print } $0 == s { print l }' "$INI" > "$INI.tmp" && mv "$INI.tmp" "$INI"
+  else
+    printf '\n[%s]\n%s = %s\n' "$section" "$key" "$value" >> "$INI"
+  fi
+}
+
+apply_performance() {
+  # Performance-first profile for RK3326: Vulkan, native resolution, no vsync,
+  # EE 3, fast CDVD, threaded VU1; one frame of accuracy traded for speed.
+  put_ini EmuCore/GS Renderer 14
+  put_ini EmuCore/GS Vsync false
+  put_ini EmuCore/GS VsyncEnable false
+  put_ini EmuCore/GS Upscaler 0
+  put_ini EmuCore/GS upscale_multiplier 1
+  put_ini EmuCore/GS PrecompilePipelines true
+  put_ini EmuCore/GS SkipDuplicateFrames true
+  put_ini EmuCore/GS extrathreads 3
+  put_ini EmuCore/GS texture_preloading 2
+  put_ini EmuCore/Speedhacks EECycleRate 3
+  put_ini EmuCore/Speedhacks fastCDVD true
+  put_ini EmuCore/Speedhacks vuThread true
+  put_ini EmuCore/Speedhacks WaitLoop true
+  put_ini EmuCore/Speedhacks IntcStat true
+  put_ini EmuCore EnableCheats false
+  put_ini EmuCore EnableThreadPinning false
+  put_ini EmuCore EnablePrimeCorePlacement true
+}
+
 repair_ini() {
-  [ -f "$INI" ] || return 0
-
+  [ -f "$INI" ] || return 1
   grep -q '^SettingsVersion' "$INI" || return 1
-  sed -i -E 's|^Renderer = .*|Renderer = 14|' "$INI"
+  put_ini EmuCore/GS Renderer 14
   [ -n "$BIOS_DIR" ] && sed -i "s|^Bios = .*|Bios = $BIOS_DIR|" "$INI"
-
+  apply_performance
   sed -i -E '/^(OpenPauseMenu|QuitApplication)[[:space:]]*=/d' "$INI"
   if grep -q '^\[Hotkeys\]' "$INI"; then
     awk -v a="OpenPauseMenu = SDL-0/Back & SDL-0/FaceWest" \
@@ -57,10 +94,9 @@ repair_ini() {
   fi
 }
 
-# A missing/incomplete INI is rebuilt by ARMSX2 itself with our defaults, then
-# repaired on the following start.
 if ! repair_ini; then
-  rm -f "$INI"
+  cp -f "$TEMPLATE" "$INI"
+  repair_ini || true
 fi
 
 # A single-track .cue defeats ARMSX2's CDVD open; use the .bin it names.
