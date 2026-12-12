@@ -1,11 +1,11 @@
 # Software Information
-display_name = "Arcade (FinalBurn Neo Plus)"
-authors = "Team FBNeo"
-supported_extensions = "zip|7z|cue|ccd|dat"
-corename = "FinalBurn Neo Plus"
+display_name = "HBNeo"
+authors = "Team FBNeo + HBMame drivers"
+supported_extensions = "zip|7z|cue|ccd"
+corename = "hbneo"
 license = "Non-commercial"
 permissions = ""
-display_version = "v1.2.0"
+display_version = "v1.0.0.03"
 categories = "Emulator"
 
 # Hardware Information
