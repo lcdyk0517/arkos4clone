@@ -8,6 +8,23 @@ DATA=/roms/ps2/armsx2
 APP=/opt/armsx2/bin/armsx2-sdl
 [ -x "$APP" ] || { echo "PS2: missing $APP"; sleep 5; exit 1; }
 
+# Ensure zram swap is up before the emulator (the 3326 has 1 GB RAM).
+# ArkOS normally sets it up at boot from /etc/zram.conf; krkr2's launcher
+# re-checks it, and so do we, falling back to a 512M lz4 zram.
+ensure_zram() {
+  grep -q -E "zram0|swapfile" /proc/swaps 2>/dev/null && return 0
+  if [ -x /usr/local/bin/zram-setup.sh ]; then
+    sudo /usr/local/bin/zram-setup.sh start >/dev/null 2>&1 || true
+  fi
+  if ! grep -q zram0 /proc/swaps 2>/dev/null && sudo modprobe zram 2>/dev/null; then
+    echo lz4 | sudo tee /sys/block/zram0/comp_algorithm >/dev/null 2>&1 || true
+    echo 512M | sudo tee /sys/block/zram0/disksize >/dev/null 2>&1 || true
+    sudo mkswap /dev/zram0 >/dev/null 2>&1
+    sudo swapon /dev/zram0 -p 100 2>/dev/null || true
+  fi
+}
+ensure_zram
+
 mkdir -p "$DATA"/{memcards,sstates,snaps,cache,textures,cheats,patches,logs,inputprofiles} \
          "$DATA/.config/ARMSX2/inis" "$DATA/.local/share"
 

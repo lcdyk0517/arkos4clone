@@ -37,6 +37,29 @@ for f in "${defaults}"/*.ini; do
   [ -f "${user_dir}/Config/$(basename "${f}")" ] || cp "${f}" "${user_dir}/Config/"
 done
 
+# Follow the ES language for the OSD menu (LoadLanguage reads LANG first).
+if grep -q '<string name="Language" value="zh-CN" />' /home/ark/.emulationstation/es_settings.cfg 2>/dev/null; then
+  export LANG=zh_CN.UTF-8 LC_ALL=zh_CN.UTF-8
+else
+  export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
+fi
+# Ensure zram swap is up before the emulator (the 3326 has 1 GB RAM).
+# ArkOS normally sets it up at boot from /etc/zram.conf; krkr2's launcher
+# re-checks it, and so do we, falling back to a 512M lz4 zram.
+ensure_zram() {
+  grep -q -E "zram0|swapfile" /proc/swaps 2>/dev/null && return 0
+  if [ -x /usr/local/bin/zram-setup.sh ]; then
+    sudo /usr/local/bin/zram-setup.sh start >/dev/null 2>&1 || true
+  fi
+  if ! grep -q zram0 /proc/swaps 2>/dev/null && sudo modprobe zram 2>/dev/null; then
+    echo lz4 | sudo tee /sys/block/zram0/comp_algorithm >/dev/null 2>&1 || true
+    echo 512M | sudo tee /sys/block/zram0/disksize >/dev/null 2>&1 || true
+    sudo mkswap /dev/zram0 >/dev/null 2>&1
+    sudo swapon /dev/zram0 -p 100 2>/dev/null || true
+  fi
+}
+ensure_zram
+
 export XDG_RUNTIME_DIR=/run/user/1000
 # Dolphin's SDL input backend reads this mapping; exit is Start+Select.
 export SDL_GAMECONTROLLERCONFIG="190000004b4800000011000000010000,GO-Super Gamepad,x:b2,a:b1,b:b0,y:b3,back:b12,start:b13,dpleft:b10,dpdown:b9,dpright:b11,dpup:b8,leftshoulder:b4,lefttrigger:b6,rightshoulder:b5,righttrigger:b7,leftstick:b14,rightstick:b15,leftx:a0,lefty:a1,rightx:a2,righty:a3,platform:Linux,"
