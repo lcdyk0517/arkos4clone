@@ -1251,7 +1251,7 @@
             </emulator>
             <emulator name="retroarch">
                 <cores>
-                    <core>armn64</core>
+                    <core>arq_n64</core>
                     <core>km_ludicrousn64_2k22_xtreme_amped</core>
                     <core>parallel_n64</core>
                     <core>mupen64plus_next</core>
@@ -1282,7 +1282,7 @@
             </emulator>
             <emulator name="retroarch">
                 <cores>
-                    <core>armn64</core>
+                    <core>arq_n64</core>
                     <core>km_ludicrousn64_2k22_xtreme_amped</core>
                     <core>parallel_n64</core>
                     <core>mupen64plus_next</core>
@@ -1410,7 +1410,7 @@
         <emulators>
             <emulator name="retroarch">
                 <cores>
-                    <core>armgba</core>
+                    <core>arq_gba</core>
                     <core>gpsp_ezode_mod</core>
                     <core>mgba_rumble</core>
                     <core>mgba</core>
@@ -1421,7 +1421,7 @@
             </emulator>
             <emulator name="retroarch32">
                 <cores>
-                    <core>armgba</core>
+                    <core>arq_gba</core>
                     <core>gpsp_ezode_mod</core>
                     <core>gpsp</core>
                 </cores>
@@ -1689,6 +1689,7 @@
             </emulator>
             <emulator name="retroarch">
                 <cores>
+                    <core>arq_sat</core>
                     <core>yabause</core>
                     <core>yabasanshiro</core>
                 </cores>
@@ -1979,6 +1980,8 @@
             </emulator>
             <emulator name="retroarch">
                 <cores>
+                    <core>arq_psx</core>
+                    <core>arq_psx_archives</core>
                     <core>pcsx_rearmed_neon</core>
                     <core>duckstation</core>
                     <core>swanstation</core>
@@ -4051,7 +4054,7 @@
             </emulator>
             <emulator name="retroarch">
                 <cores>
-                    <core>armn64</core>
+                    <core>arq_n64</core>
                     <core>km_ludicrousn64_2k22_xtreme_amped</core>
                     <core>parallel_n64</core>
                     <core>mupen64plus_next</core>
@@ -4082,7 +4085,7 @@
             </emulator>
             <emulator name="retroarch">
                 <cores>
-                    <core>armn64</core>
+                    <core>arq_n64</core>
                     <core>km_ludicrousn64_2k22_xtreme_amped</core>
                     <core>parallel_n64</core>
                     <core>mupen64plus_next</core>
@@ -4210,7 +4213,7 @@
         <emulators>
             <emulator name="retroarch">
                 <cores>
-                    <core>armgba</core>
+                    <core>arq_gba</core>
                     <core>gpsp_ezode_mod</core>
                     <core>mgba_rumble</core>
                     <core>mgba</core>
@@ -4221,7 +4224,7 @@
             </emulator>
             <emulator name="retroarch32">
                 <cores>
-                    <core>armgba</core>
+                    <core>arq_gba</core>
                     <core>gpsp_ezode_mod</core>
                     <core>gpsp</core>
                 </cores>
