@@ -6,7 +6,9 @@
 # https://github.com/AmberELEC/AmberELEC/blob/dev/packages/games/libretro/freej2me/freej2me.sh #
 ################################################################################################
 
-directory="$(dirname "$3" | cut -d "/" -f2)"
+rom="$3"
+[ -z "$rom" ] && rom="$2"
+directory="$(dirname "$rom" | cut -d "/" -f2)"
 
 if [ ! -f "/${directory}/bios/freej2me-lr.jar" ]; then
   cp -f /usr/local/bin/freej2me_files/freej2me-lr.jar /${directory}/bios/.
@@ -76,6 +78,8 @@ fi
 if  [[ $1 == "freej2me-sa" ]]; then
   sdl_controllerconfig="190000004b4800000011000000010000,GO-Super Gamepad,x:b2,a:b1,b:b0,y:b3,back:b12,start:b13,dpleft:b10,dpdown:b9,dpright:b11,dpup:b8,leftshoulder:b4,lefttrigger:b6,rightshoulder:b5,righttrigger:b7,leftstick:b14,rightstick:b15,leftx:a0,lefty:a1,rightx:a2,righty:a3,platform:Linux,"
   SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig" /opt/freej2mesa/run.sh "$3"
+elif [ "$1" = "phoneme" ]; then
+  exec /opt/phoneME/launch.sh "$rom"
 else
   if [[ ! -z "$(tr -d '\0' < /proc/device-tree/compatible | grep rk3326)" ]] && [[ $(tty) != *"pts"* ]]; then
     cp /home/ark/.asoundrcbak /home/ark/.asoundrc

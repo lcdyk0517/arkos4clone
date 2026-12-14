@@ -1,0 +1,9 @@
+OpenCORE AMR 0.1.6, unmodified upstream release, Apache License 2.0.
+Project: https://sourceforge.net/projects/opencore-amr/
+Source: https://downloads.sourceforge.net/project/opencore-amr/opencore-amr/opencore-amr-0.1.6.tar.gz
+SHA256: 483eb4061088e2b34b358e47540b5d495a96cd468e361050fae615b1809dc4a1
+
+The release is extracted under opencore-amr-0.1.6/ so offline builds do not
+need network access. scripts/build-amr.sh builds only the portable C AMR-NB
+decoder, with --disable-amrnb-encoder and static linking into phoneme-sdl.
+No AMR-WB decoder, encoder or shared AMR library is included in the runtime.

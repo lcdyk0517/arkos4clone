@@ -1,0 +1,8 @@
+{
+  "package": "org.phoneme.trimui",
+  "label": "java模拟器",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "Java 游戏启动器，支持独立存档、按键配置与中文显示"
+}

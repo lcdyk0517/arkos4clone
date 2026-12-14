@@ -36,4 +36,20 @@ echo "启动游戏: $GAME_PATH"
 echo "分辨率: ${WIDTH}x${HEIGHT}"
 
 # 启动游戏
-java -jar freej2me-sdl.jar "$GAME_PATH" "$WIDTH" "$HEIGHT" 100
+# FreeJ2ME 的 jar:file: URI 不处理空格/括号等字符，先复制到安全文件名
+GAME_RUN="$GAME_PATH"
+case "$GAME_PATH" in
+  *[!A-Za-z0-9._/-]*)
+    safe=$(printf '%s' "$(basename "$GAME_PATH")" | tr -c 'A-Za-z0-9._-' '_')
+    tmpdir=/dev/shm
+    [ -d "$tmpdir" ] && [ -w "$tmpdir" ] || tmpdir=/tmp
+    tmp="$tmpdir/freej2me-$safe"
+    if cp -f "$GAME_PATH" "$tmp"; then
+        GAME_RUN="$tmp"
+        echo "临时副本: $GAME_RUN"
+    else
+        echo "临时复制失败，仍尝试原路径"
+    fi
+    ;;
+esac
+java -jar freej2me-sdl.jar "$GAME_RUN" "$WIDTH" "$HEIGHT" 100
