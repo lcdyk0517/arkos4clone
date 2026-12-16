@@ -431,6 +431,19 @@ rm -rf "/opt/system/Advanced/Fix Global Hotkeys.sh" 2>/dev/null || true
 log "=== Step 8: Apply permissions (META) ==="
 apply_meta
 
+# PortMaster's folder setting. Not in the payload: META makes everything 777, and
+# sudo ignores world-writable files. It also skips names with a dot, so the
+# half-written file is never read.
+SUDOERS_PM=/etc/sudoers.d/ark_portmaster
+if echo 'Defaults        env_file=/etc/portmaster.env' > "$SUDOERS_PM.new" &&
+   chown root:root "$SUDOERS_PM.new" && chmod 0440 "$SUDOERS_PM.new" &&
+   mv -f "$SUDOERS_PM.new" "$SUDOERS_PM"; then
+  log "Installed: $SUDOERS_PM"
+else
+  rm -f "$SUDOERS_PM.new"
+  log "WARN: could not install $SUDOERS_PM"
+fi
+
 log "=== Step 9: Fix modules permissions ==="
 # The 4.4 and 5.10 kernels each have their module directory
 fix_modules_perms() {
