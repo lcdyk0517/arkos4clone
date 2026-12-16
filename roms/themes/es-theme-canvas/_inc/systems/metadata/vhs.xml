@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Movies</systemName>
+      <systemDescription>Browse and play videos from the movies folder with the ArkOS4Clone media player.</systemDescription>
+      <systemManufacturer>Various</systemManufacturer>
+      <systemReleaseYear>Various</systemReleaseYear>
+      <systemReleaseDate>Various</systemReleaseDate>
+      <systemReleaseDateFormated>Various</systemReleaseDateFormated>
+      <systemHardwareType>Folder</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>4C1D95</systemColor>
+      <systemColorPalette1>A855F7</systemColorPalette1>
+      <systemColorPalette2>38BDF8</systemColorPalette2>
+      <systemColorPalette3>12081F</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

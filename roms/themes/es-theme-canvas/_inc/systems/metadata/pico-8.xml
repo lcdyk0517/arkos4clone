@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>PICO-8</systemName>
+      <systemDescription>PICO-8 is a fantasy console by Lexaloffle with a 128x128 display, 16-color palette, Lua scripting and a built-in fantasy cartridge format for small retro games.</systemDescription>
+      <systemManufacturer>Lexaloffle</systemManufacturer>
+      <systemReleaseYear>2015</systemReleaseYear>
+      <systemReleaseDate>2015-04-30</systemReleaseDate>
+      <systemReleaseDateFormated>April 30, 2015</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>E50914</systemColor>
+      <systemColorPalette1>F472B6</systemColorPalette1>
+      <systemColorPalette2>FDE047</systemColorPalette2>
+      <systemColorPalette3>1A1016</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

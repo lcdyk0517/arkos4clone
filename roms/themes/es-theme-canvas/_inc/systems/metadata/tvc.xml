@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>TV-Computer</systemName>
+      <systemDescription>The Videoton TV-Computer (TVC) is an 8-bit home computer developed in Hungary in 1986. It features a Z80-compatible processor and a library of Hungarian and international software.</systemDescription>
+      <systemManufacturer>Videoton</systemManufacturer>
+      <systemReleaseYear>1986</systemReleaseYear>
+      <systemReleaseDate>1986-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 1986</systemReleaseDateFormated>
+      <systemHardwareType>Computer</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>14532D</systemColor>
+      <systemColorPalette1>22C55E</systemColorPalette1>
+      <systemColorPalette2>FACC15</systemColorPalette2>
+      <systemColorPalette3>052E16</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>MAME 2003</systemName>
+      <systemDescription>MAME 2003 is a libretro port of MAME 0.78, offering broad arcade compatibility with modest hardware requirements and support for many classic titles.</systemDescription>
+      <systemManufacturer>MAME Team</systemManufacturer>
+      <systemReleaseYear>2003</systemReleaseYear>
+      <systemReleaseDate>2003-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2003</systemReleaseDateFormated>
+      <systemHardwareType>Emulator</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>5B60B7</systemColor>
+      <systemColorPalette1>00ADEF</systemColorPalette1>
+      <systemColorPalette2>FCCD0A</systemColorPalette2>
+      <systemColorPalette3>231F20</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

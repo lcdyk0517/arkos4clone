@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Enterprise 128</systemName>
+      <systemDescription>The Enterprise 64 and 128 are 8-bit home computers produced in Hungary by Enterprise Computers. The Enterprise 128 features 128 KB of RAM and a built-in BASIC interpreter with a wide library of games and utilities.</systemDescription>
+      <systemManufacturer>Enterprise Computers</systemManufacturer>
+      <systemReleaseYear>1985</systemReleaseYear>
+      <systemReleaseDate>1985-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 1985</systemReleaseDateFormated>
+      <systemHardwareType>Computer</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>1B6CA8</systemColor>
+      <systemColorPalette1>36A2EB</systemColorPalette1>
+      <systemColorPalette2>FFCE56</systemColorPalette2>
+      <systemColorPalette3>102A43</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Options</systemName>
+      <systemDescription>System tools and maintenance scripts collected under /opt/system, including utilities, file managers, system information and ROM management helpers.</systemDescription>
+      <systemManufacturer>ArkOS4Clone</systemManufacturer>
+      <systemReleaseYear>Various</systemReleaseYear>
+      <systemReleaseDate>Various</systemReleaseDate>
+      <systemReleaseDateFormated>Various</systemReleaseDateFormated>
+      <systemHardwareType>Tools</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>2563EB</systemColor>
+      <systemColorPalette1>60A5FA</systemColorPalette1>
+      <systemColorPalette2>FBBF24</systemColorPalette2>
+      <systemColorPalette3>111827</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

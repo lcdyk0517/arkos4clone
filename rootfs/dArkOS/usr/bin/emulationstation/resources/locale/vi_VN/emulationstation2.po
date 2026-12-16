@@ -1,0 +1,5383 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2025-02-02 18:51+0700\n"
+"Last-Translator: CongMT <congmt.ptit@gmail.com>\n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.5\n"
+
+msgid "UPDATE AVAILABLE"
+msgstr "BẢN CẬP NHẬT CÓ SẴN"
+
+msgid ""
+"WARNING: THE EMULATOR/CORE CURRENTLY SET DOES NOT SUPPORT THIS GAME'S FILE "
+"FORMAT.\n"
+"DO YOU WANT TO LAUNCH IT ANYWAY?"
+msgstr ""
+"CẢNH BÁO: TRÌNH GIẢ LẬP/LÕI HIỆN TẠI KHÔNG HỖ TRỢ ĐỊNH DẠNG TỆP CỦA TRÒ CHƠI "
+"NÀY.\n"
+"BẠN CÓ MUỐN KHỞI ĐỘNG NÓ KHÔNG?"
+
+msgid "YES"
+msgstr "CÓ"
+
+msgid "NO"
+msgstr "KHÔNG"
+
+msgid ""
+"WARNING: THE SYSTEM HAS MISSING BIOS FILE(S) AND THE GAME MAY NOT WORK "
+"CORRECTLY.\n"
+"DO YOU WANT TO LAUNCH IT ANYWAY?"
+msgstr ""
+"CẢNH BÁO: HỆ THỐNG BỊ THIẾU CÁC TẬP TIN BIOS VÀ TRÒ CHƠI CÓ THỂ KHÔNG HOẠT "
+"ĐỘNG CHÍNH XÁC.\n"
+"BẠN CÓ MUỐN KHỞI ĐỘNG NÓ KHÔNG?"
+
+msgid "Preloading UI"
+msgstr "Đang nạp giao diện người dùng"
+
+msgid "Loading theme"
+msgstr "Đang nạp chủ đề"
+
+msgid "Loading gamelists"
+msgstr "Đang nạp danh sách trò chơi"
+
+msgid "Loading..."
+msgstr "Đang nạp dữ liệu…"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "SYSTEM INFO"
+msgstr "THÔNG TIN HỆ THỐNG"
+
+msgid "ERROR: EVERY SYSTEM IS HIDDEN, RE-DISPLAYING ALL OF THEM NOW"
+msgstr "LỖI: MỌI HỆ THỐNG ĐÃ ẨN, HIỂN THỊ LẠI TẤT CẢ CHÚNG NGAY BÂY GIỜ"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "QUICK SEARCH"
+msgstr "TÌM KIẾM NHANH"
+
+msgid "YOU ARE NOT CONNECTED TO A NETWORK"
+msgstr "CHƯA KẾT NỐI MẠNG"
+
+msgid "GO TO LETTER"
+msgstr "ĐẾN CHỮ CÁI"
+
+msgid "COLLECTIONS"
+msgstr "BỘ SƯU TẬP"
+
+msgid "GO TO MANUFACTURER"
+msgstr "ĐẾN NHÀ SẢN XUẤT"
+
+msgid "GO TO HARDWARE"
+msgstr "ĐẾN PHẦN CỨNG"
+
+msgid "GO TO DECADE"
+msgstr "ĐẾN THẬP KỶ"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "CONFIGURATION"
+msgstr "CẤU HÌNH"
+
+msgid "SELECT"
+msgstr "CHỌN"
+
+msgid "NETPLAY"
+msgstr "NETPLAY"
+
+msgid "SEARCH"
+msgstr "TÌM KIẾM"
+
+msgid "RANDOM"
+msgstr "NGẪU NHIÊN"
+
+msgid "NAVIGATION BAR"
+msgstr "THANH ĐIỀU HƯỚNG"
+
+msgid "FILES"
+msgstr "TỆP"
+
+msgid "FILTER GAMES BY TEXT"
+msgstr "LỌC TRÒ CHƠI THEO VĂN BẢN"
+
+msgid "Games similar to"
+msgstr "Trò chơi tương tự"
+
+msgid "SYSTEM"
+msgstr "HỆ THỐNG"
+
+msgid "CHOOSE"
+msgstr "CHỌN"
+
+msgid "BACK"
+msgstr "TRỞ VỀ"
+
+msgid "SAVESTATES (HOLD)"
+msgstr "LƯU TRẠNG THÁI (GIỮ)"
+
+msgid "GAME OPTIONS (HOLD)"
+msgstr "TÙY CHỌN TRÒ CHƠI (GIỮ)"
+
+msgid "OPTIONS"
+msgstr "TÙY CHỌN"
+
+msgid "GAME OPTIONS"
+msgstr "TÙY CHỌN TRÒ CHƠI"
+
+msgid "FAVORITE"
+msgstr "ƯA THÍCH"
+
+msgid "SAVESTATES"
+msgstr "ĐIỂM LƯU"
+
+#, c-format
+msgid "Back to %s"
+msgstr "Trở về %s"
+
+msgid "No Entries Found"
+msgstr "Không tìm thấy mục nhập"
+
+msgid "Rating"
+msgstr "Đánh giá"
+
+msgid "Released"
+msgstr "Phát hành"
+
+msgid "Developer"
+msgstr "Nhà phát triển"
+
+msgid "Publisher"
+msgstr "Nhà xuất bản"
+
+msgid "Genre"
+msgstr "Thể loại"
+
+msgid "Players"
+msgstr "Người chơi"
+
+msgid "Last played"
+msgstr "Lần chơi gần nhất"
+
+msgid "Times played"
+msgstr "Số lần chơi"
+
+msgid "Game time"
+msgstr "Thời gian chơi"
+
+msgid "Favorite"
+msgstr "Ưa thích"
+
+msgid "Full"
+msgstr "Đầy đủ"
+
+msgid "Kiosk"
+msgstr "Kiosk"
+
+msgid "Kid"
+msgstr "Trẻ em"
+
+msgid "Basic"
+msgstr "Cơ bản"
+
+msgid "DOWNLOADING"
+msgstr "ĐANG TẢI"
+
+msgid "THEME INSTALLED SUCCESSFULLY"
+msgstr "CÀI ĐẶT GIAO DIỆN THÀNH CÔNG"
+
+msgid "AN ERROR OCCURRED"
+msgstr "ĐÃ XẢY RA LỖI"
+
+msgid "THEME UNINSTALLED SUCCESSFULLY"
+msgstr "GỠ CÀI ĐẶT GIAO DIỆN THÀNH CÔNG"
+
+msgid "BEZELS INSTALLED SUCCESSFULLY"
+msgstr "CÀI ĐẶT BEZELS THÀNH CÔNG"
+
+msgid "BEZELS UNINSTALLED SUCCESSFULLY"
+msgstr "GỠ CÀI ĐẶT BEZELS THÀNH CÔNG"
+
+msgid "PACKAGE INSTALLED SUCCESSFULLY"
+msgstr "CÀI ĐẶT GÓI THÀNH CÔNG"
+
+msgid "PACKAGE REMOVED SUCCESSFULLY"
+msgstr "GỠ BỎ GÓI THÀNH CÔNG"
+
+msgid "Collections"
+msgstr "Bộ sưu tập"
+
+msgid "THE EMULATOR EXITED UNEXPECTEDLY"
+msgstr "TRÌNH GIẢ LẬP THOÁT ĐỘT NGỘT"
+
+msgid "BAD COMMAND LINE ARGUMENTS"
+msgstr "CÁC ĐỐI TƯỢNG DÒNG LỆNH XẤU"
+
+msgid "INVALID CONFIGURATION"
+msgstr "CẤU HÌNH KHÔNG HỢP LỆ"
+
+msgid "UNKNOWN EMULATOR"
+msgstr "TRÌNH GIẢ LẬP KHÔNG XÁC ĐỊNH"
+
+msgid "EMULATOR IS MISSING"
+msgstr "TRÌNH GIẢ LẬP BỊ THIẾU"
+
+msgid "CORE IS MISSING"
+msgstr "LÕI BỊ THIẾU"
+
+msgid "UKNOWN ERROR"
+msgstr "LỖI KHÔNG XÁC ĐỊNH"
+
+msgid "SCROLL"
+msgstr ""
+
+msgid "ZOOM"
+msgstr "THU PHÓNG"
+
+msgid "CLOSE"
+msgstr "ĐÓNG"
+
+msgid "all games"
+msgstr "tất cả trò chơi"
+
+msgid "last played"
+msgstr "chơi mới nhất"
+
+msgid "favorites"
+msgstr "ưa thích"
+
+msgid "2 players"
+msgstr "2 người chơi"
+
+msgid "4 players"
+msgstr "4 người chơi"
+
+msgid "never played"
+msgstr "chưa bao giờ chơi"
+
+msgid "RetroAchievements"
+msgstr "RetroAchievements"
+
+msgid "arcade"
+msgstr "arcade"
+
+msgid "vertical arcade"
+msgstr "arcade dọc"
+
+msgid "lightgun games"
+msgstr "trò chơi súng nhẹ"
+
+msgid "wheel games"
+msgstr "trò chơi bánh xe"
+
+msgid "trackball games"
+msgstr "trò chơi bi lăn"
+
+msgid "spinner games"
+msgstr "trò chơi xoay"
+
+msgid "collections"
+msgstr "bộ sưu tập"
+
+#, c-format
+msgid "Added '%s' to '%s'"
+msgstr "Đã thêm '%s' vào '%s'"
+
+#, c-format
+msgid "Removed '%s' from '%s'"
+msgstr "Đã xóa '%s' từ '%s'"
+
+msgid "This collection is empty."
+msgstr "Bộ sưu tập này trống."
+
+#. TRANSLATION: number of developpers / various developpers
+msgid "None"
+msgstr "Không"
+
+msgid "Various"
+msgstr "Khác"
+
+msgid "Extracting"
+msgstr "Đang giải nén"
+
+msgid "Interlaced"
+msgstr ""
+
+msgid "SEARCHING RETROACHIEVEMENTS"
+msgstr "ĐANG TÌM RETROACHIEVEMENTS"
+
+msgid "SEARCHING NETPLAY GAMES"
+msgstr "ĐANG TÌM TRÒ CHƠI NETPLAY"
+
+msgid "INDEXING COMPLETED"
+msgstr "LẬP CHỈ MỤC ĐÃ HOÀN THÀNH"
+
+msgid "UPDATE GAMELISTS TO APPLY CHANGES."
+msgstr "CẬP NHẬT DANH SÁCH TRÒ CHƠI ĐỂ ÁP DỤNG CÁC THAY ĐỔI."
+
+msgid "GAME HASHING IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "HASHING TRÒ CHƠI ĐANG CHẠY. BẠN CÓ MUỐN DỪNG LẠI KHÔNG?"
+
+msgid "NO GAMES FIT THAT CRITERIA."
+msgstr "KHÔNG CÓ TRÒ CHƠI PHÙ HỢP VỚI TIÊU CHÍ ĐÓ."
+
+msgid "FINISHED"
+msgstr "HOÀN THÀNH"
+
+msgid "SLOW"
+msgstr ""
+
+msgid "NOT WORKING"
+msgstr ""
+
+msgid "BUGGY"
+msgstr ""
+
+msgid "LIKED"
+msgstr ""
+
+msgid "DISLIKED"
+msgstr ""
+
+msgid "Searching"
+msgstr "Đang tìm kiếm"
+
+msgid "NO GAMES FOUND - SKIP"
+msgstr "KHÔNG TÌM THẤY TRÒ CHƠI NÀO - BỎ QUA"
+
+msgid "RETRY"
+msgstr "THỬ LẠI"
+
+msgid "SKIP"
+msgstr "BỎ QUA"
+
+msgid "CANCEL"
+msgstr "HUỶ"
+
+msgid "Downloading"
+msgstr "Đang tải xuống"
+
+msgid "SEARCH FOR"
+msgstr "TÌM KIẾM"
+
+msgid "ACCEPT RESULT"
+msgstr "CHẤP NHẬN KẾT QUẢ"
+
+msgid "FILENAME, ASCENDING"
+msgstr "TÊN TỆP, TĂNG DẦN"
+
+msgid "FILENAME, DESCENDING"
+msgstr "TÊN TỆP, GIẢM DẦN"
+
+msgid "RATING, ASCENDING"
+msgstr "ĐÁNH GIÁ, TĂNG DẦN"
+
+msgid "RATING, DESCENDING"
+msgstr "ĐÁNH GIÁ, GIẢM DẦN"
+
+msgid "TIMES PLAYED, ASCENDING"
+msgstr "SỐ LẦN CHƠI, TĂNG DẦN"
+
+msgid "TIMES PLAYED, DESCENDING"
+msgstr "SỐ LẦN CHƠI, GIẢM DẦN"
+
+msgid "LAST PLAYED, ASCENDING"
+msgstr "CHƠI MỚI NHẤT, TĂNG DẦN"
+
+msgid "LAST PLAYED, DESCENDING"
+msgstr "CHƠI MỚI NHẤT, GIẢM DẦN"
+
+msgid "NUMBER PLAYERS, ASCENDING"
+msgstr "SỐ NGƯỜI CHƠI, TĂNG DẦN"
+
+msgid "NUMBER PLAYERS, DESCENDING"
+msgstr "SỐ NGƯỜI CHƠI, GIẢM DẦN"
+
+msgid "RELEASE DATE, ASCENDING"
+msgstr "NGÀY PHÁT HÀNH, TĂNG DẦN"
+
+msgid "RELEASE DATE, DESCENDING"
+msgstr "NGÀY PHÁT HÀNH, GIẢM DẦN"
+
+msgid "GENRE, ASCENDING"
+msgstr "THỂ LOẠI, TĂNG DẦN"
+
+msgid "GENRE, DESCENDING"
+msgstr "THỂ LOẠI, GIẢM DẦN"
+
+msgid "DEVELOPER, ASCENDING"
+msgstr "NHÀ PHÁT TRIỂN, TĂNG DẦN"
+
+msgid "DEVELOPER, DESCENDING"
+msgstr "NHÀ PHÁT TRIỂN, GIẢM DẦN"
+
+msgid "PUBLISHER, ASCENDING"
+msgstr "NHÀ XUẤT BẢN, TĂNG DẦN"
+
+msgid "PUBLISHER, DESCENDING"
+msgstr "NHÀ XUẤT BẢN, GIẢM DẦN"
+
+msgid "SYSTEM, ASCENDING"
+msgstr "HỆ THỐNG, TĂNG DẦN"
+
+msgid "SYSTEM, DESCENDING"
+msgstr "HỆ THỐNG, GIẢM DẦN"
+
+msgid "FILE CREATION DATE, ASCENDING"
+msgstr "NGÀY TẠO TỆP, TĂNG DẦN"
+
+msgid "FILE CREATION DATE, DESCENDING"
+msgstr "NGÀY TẠO TỆP, GIẢM DẦN"
+
+msgid "GAME TIME, ASCENDING"
+msgstr "THỜI GIAN TRÒ CHƠI, TĂNG DẦN"
+
+msgid "GAME TIME, DESCENDING"
+msgstr "THỜI GIAN TRÒ CHƠI, GIẢM DẦN"
+
+msgid "SYSTEM, RELEASE YEAR, ASCENDING"
+msgstr "HỆ THỐNG, NĂM PHÁT HÀNH, TĂNG DẦN"
+
+msgid "SYSTEM, RELEASE YEAR, DESCENDING"
+msgstr "HỆ THỐNG, NĂM PHÁT HÀNH, GIẢM DẦN"
+
+msgid "RELEASE YEAR, SYSTEM, ASCENDING"
+msgstr "NĂM PHÁT HÀNH, HỆ THỐNG, TĂNG DẦN"
+
+msgid "RELEASE YEAR, SYSTEM, DESCENDING"
+msgstr "NĂM PHÁT HÀNH, HỆ THỐNG, GIẢM DẦN"
+
+msgid "A,AN,THE"
+msgstr "A,AN,THE"
+
+msgid "INVALID CREDENTIALS"
+msgstr ""
+
+msgid "SCRAPING"
+msgstr "ĐANG SCRAPE"
+
+msgid "SCRAPE FAILED"
+msgstr "SCRAPE BỊ LỖI"
+
+msgid "SCRAPING FINISHED"
+msgstr "SCRAPING XONG"
+
+msgid "Loading system config..."
+msgstr "Đang tải cấu hình hệ thống…"
+
+msgid "QUIT"
+msgstr "THOÁT"
+
+msgid "SAVING METADATA. PLEASE WAIT..."
+msgstr "ĐANG LƯU METADATA. VUI LÒNG CHÒ…"
+
+msgid "Checking for latest upgrade script..."
+msgstr ""
+
+msgid "SCANNING BLUETOOTH"
+msgstr "ĐANG QUÉT BLUETOOTH"
+
+msgid "Searching for devices..."
+msgstr "Đang tìm thiết bị…"
+
+msgid "BLUETOOTH SCAN IS ALREADY RUNNING."
+msgstr "BLUETOOTH ĐANG QUÉT."
+
+msgid "FORMATTING DEVICE"
+msgstr "ĐANG ĐỊNH DẠNG THIẾT BỊ"
+
+msgid "Formatting"
+msgstr "Đang định dạng"
+
+msgid "A REBOOT IS REQUIRED TO COMPLETE THE OPERATION"
+msgstr "CẦN KHỞI ĐỘNG LẠI ĐỂ HOÀN THÀNH THAO TÁC"
+
+msgid "A DRIVE IS ALREADY BEING FORMATTED."
+msgstr "MỘT Ổ ĐĨA ĐÃ ĐƯỢC ĐỊNH DẠNG."
+
+msgid "THEMES DOWNLOADER"
+msgstr "TẢI GIAO DIỆN"
+
+msgid "SELECT THEMES TO INSTALL/REMOVE"
+msgstr "CÀI ĐẶT/GỠ BỎ GIAO DIỆN"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "Installed"
+msgstr "Đã cài đặt"
+
+msgid "Available"
+msgstr "Có sẵn"
+
+msgid "No items"
+msgstr "Không có mục nào"
+
+msgid "PLEASE WAIT"
+msgstr "VUI LÒNG ĐỢI"
+
+msgid "UPDATE"
+msgstr "CẬP NHẬT"
+
+#, c-format
+msgid "'%s' ADDED TO DOWNLOAD QUEUE"
+msgstr "'%s' ĐÃ THÊM VÀO HÀNG CHỜ TẢI XUỐNG"
+
+msgid "REMOVE"
+msgstr "XOÁ"
+
+msgid "INSTALL"
+msgstr "CÀI ĐẶT"
+
+msgid "CURRENT THEME"
+msgstr "GIAO DIỆN HIỆN TẠI"
+
+#, c-format
+msgid "CURRENTLY IN DOWNLOAD QUEUE"
+msgstr "ĐANG TRONG HÀNG CHỜ TẢI XUỐNG"
+
+msgid "EDIT METADATA"
+msgstr "CHỈNH SỬA SIÊU DỮ LIỆU"
+
+msgid "Emulator"
+msgstr "Giả lập"
+
+msgid "Core"
+msgstr "Nhân"
+
+msgid "AUTO"
+msgstr "TỰ ĐỘNG"
+
+msgid "TAGS"
+msgstr ""
+
+msgid "GENRES"
+msgstr "THỂ LOẠI"
+
+msgid "SAVE"
+msgstr "LƯU"
+
+msgid "SCRAPE"
+msgstr "LẤY DỮ LIỆU TRÒ CHƠI"
+
+msgid ""
+"THIS WILL DELETE THE ACTUAL GAME FILE(S)!\n"
+"ARE YOU SURE?"
+msgstr ""
+"XÓA HẾT CÁC TỆP TRÒ CHƠI!\n"
+"BẠN CÓ CHẮC CHẮN KHÔNG?"
+
+msgid "DELETE"
+msgstr "XOÁ"
+
+msgid ""
+"SOME FILES YOU LINKED ARE LOCATED OUTSIDE THE GAMELIST PATH.\n"
+"DO YOU WANT TO USE A COPY OF THESE FILES RELATIVE TO THE GAMELIST ?"
+msgstr ""
+"MỘT SỐ TỆP BẠN LIÊN KẾT NẰM BÊN NGOÀI ĐƯỜNG DẪN DANH SÁCH TRÒ CHƠI.\n"
+"BẠN CÓ MUỐN SỬ DỤNG BẢN SAO CỦA CÁC TỆP NÀY LIÊN QUAN ĐẾN DANH SÁCH TRÒ CHƠI "
+"KHÔNG?"
+
+msgid "SAVE CHANGES?"
+msgstr "LƯU THAY ĐỔI?"
+
+msgid "INSTALLING"
+msgstr ""
+
+msgid "SYNCING FROM ROMM"
+msgstr ""
+
+msgid "GAMES"
+msgstr ""
+
+msgid "GAMES DOWNLOADED"
+msgstr ""
+
+msgid "FAILED DOWNLOADS"
+msgstr ""
+
+msgid "DOWNLOAD CANCELLED"
+msgstr ""
+
+msgid "CHECKING BIOS FILES..."
+msgstr ""
+
+msgid "BIOS FROM ROMM"
+msgstr ""
+
+msgid "BIOS FILES DOWNLOADED FROM ROMM"
+msgstr ""
+
+msgid "FAVORITE SONGS"
+msgstr "CÁC BÀI HÁT YÊU THÍCH"
+
+msgid "Unable to download"
+msgstr ""
+
+msgid "File not found"
+msgstr ""
+
+msgid "Unsupported document"
+msgstr ""
+
+msgid "ON"
+msgstr "BẬT"
+
+msgid "OFF"
+msgstr "TẮT"
+
+msgid "Nothing playing"
+msgstr ""
+
+msgid "LIVE"
+msgstr ""
+
+msgid "CONTROL CENTER"
+msgstr ""
+
+msgid "CONNECT TO NETPLAY"
+msgstr "KẾT NỐI ĐẾN NETPLAY"
+
+msgid "Select a game lobby to join"
+msgstr "Chọn sảnh trò chơi để tham gia"
+
+msgid "REFRESH"
+msgstr "LÀM MỚI"
+
+msgid "FAILED"
+msgstr "LỖI"
+
+msgid "LAUNCH"
+msgstr "CHẠY"
+
+msgid "UNKNOWN ROM VERSION"
+msgstr "KHÔNG RÕ PHIÊN BẢN ROM"
+
+msgid "DIFFERENT ROM"
+msgstr "ROM KHÁC"
+
+msgid "SAME ROM"
+msgstr "CÙNG ROM"
+
+msgid "UNAVAILABLE CORE"
+msgstr "LÕI KHÔNG KHẢ DỤNG"
+
+msgid "LAN GAMES"
+msgstr ""
+
+msgid "AVAILABLE GAMES"
+msgstr "TRÒ CHƠI CÓ SẴN"
+
+msgid "ONLINE GAMES"
+msgstr ""
+
+msgid "UNAVAILABLE GAMES"
+msgstr "TRÒ CHƠI KHÔNG CÓ SẴN"
+
+msgid "NO GAMES FOUND"
+msgstr "KHÔNG TÌM THẤY TRÒ CHƠI"
+
+msgid "JOIN GAME"
+msgstr "THAM GIA TRÒ CHƠI"
+
+msgid "WATCH GAME"
+msgstr "XEM TRÒ CHƠI"
+
+msgid "PARIS"
+msgstr ""
+
+msgid "OSAKA"
+msgstr ""
+
+msgid "SEOUL"
+msgstr ""
+
+msgid "NETPLAY SETTINGS"
+msgstr "CÀI ĐẶT NETPLAY"
+
+msgid "SETTINGS"
+msgstr "CÀI ĐẶT"
+
+msgid "ENABLE NETPLAY"
+msgstr "KÍCH HOẠT NETPLAY"
+
+msgid "NICKNAME"
+msgstr "BIỆT DANH"
+
+msgid "PORT"
+msgstr "CỔNG"
+
+msgid "AUTOMATICALLY CREATE LOBBY"
+msgstr ""
+
+msgid "Automatically creates a Netplay lobby when starting a game."
+msgstr ""
+
+msgid "SHOW RELAY SERVER GAMES ONLY"
+msgstr "CHỈ HIỂN THỊ MÁY CHỦ TRÒ CHƠI CHUYỂN TIẾP"
+
+msgid "Relay server games have a higher chance of successful entry."
+msgstr "Máy chủ trò chơi chuyển tiếp có cơ hội tham gia thành công cao hơn."
+
+msgid "SHOW UNAVAILABLE GAMES"
+msgstr "HIỂN THỊ TRÒ CHƠI KHÔNG CÓ SẴN"
+
+msgid "Show rooms for games not present on this machine."
+msgstr "Hiển thị phòng cho các trò chơi không có trên thiết bị này."
+
+msgid "GAME INDEXES"
+msgstr "GAME INDEXES"
+
+msgid "INDEX NEW GAMES AT STARTUP"
+msgstr "INDEX NEW GAMES AT STARTUP"
+
+msgid "INDEX GAMES"
+msgstr "INDEX GAMES"
+
+msgid "USE RELAY SERVER"
+msgstr "DÙNG MÁY CHỦ CHUYỂN TIẾP"
+
+msgid "NONE"
+msgstr "KHÔNG CÓ"
+
+msgid "NEW YORK"
+msgstr "NEW YORK"
+
+msgid "MADRID"
+msgstr "MADRID"
+
+msgid "MONTREAL"
+msgstr "MONTREAL"
+
+msgid "SAO PAULO"
+msgstr "SAO PAULO"
+
+msgid "CUSTOM"
+msgstr "TÙY CHỈNH"
+
+msgid "CUSTOM RELAY SERVER"
+msgstr "TÙY CHỈNH MÁY CHỦ CHUYỂN TIẾP"
+
+msgid "BACKUP USER DATA"
+msgstr "SAO LƯU DỮ LIỆU NGƯỜI DÙNG"
+
+msgid "TARGET DEVICE"
+msgstr "THIẾT BỊ MỤC TIÊU"
+
+msgid "NO DEVICE FOUND"
+msgstr "KHÔNG TÌM THẤY THIẾT BỊ"
+
+msgid "START"
+msgstr "BẮT ĐẦU"
+
+msgid "PAIR WITH ROMM"
+msgstr ""
+
+msgid "CONTACTING THE SERVER..."
+msgstr ""
+
+msgid "THE PAIRING REQUEST WAS DENIED"
+msgstr ""
+
+msgid "THE PAIRING CODE EXPIRED"
+msgstr ""
+
+msgid "SCAN THE CODE WITH YOUR PHONE, OR OPEN"
+msgstr ""
+
+msgid "WAITING FOR APPROVAL..."
+msgstr ""
+
+msgid "PAIRED WITH ROMM"
+msgstr ""
+
+msgid "PAIRING FAILED"
+msgstr ""
+
+msgid "GAME COLLECTION SETTINGS"
+msgstr "CÀI ĐẶT BỘ SƯU TẬP TRÒ CHƠI"
+
+msgid "COLLECTIONS TO DISPLAY"
+msgstr "BỘ SƯU TẬP ĐỂ TRƯNG BÀY"
+
+msgid "SYSTEMS DISPLAYED"
+msgstr "HIỆN THỊ HỆ THỐNG"
+
+msgid "GROUPED SYSTEMS"
+msgstr "NHÓM HỆ THỐNG"
+
+msgid "CREATE CUSTOM COLLECTION"
+msgstr "TẠO BỘ SƯU TẬP TÙY CHỈNH"
+
+msgid "New Collection Name"
+msgstr "Tên Bộ sưu tập Mới"
+
+msgid "ENTER NAME"
+msgstr "NHẬP TÊN"
+
+msgid "CREATE FROM THEME"
+msgstr "TẠO TỪ GIAO DIỆN"
+
+msgid "CREATE NEW EDITABLE COLLECTION"
+msgstr "TẠO BỘ SƯU TẬP CÓ THỂ CHỈNH SỬA MỚI"
+
+msgid "CREATE NEW DYNAMIC COLLECTION"
+msgstr "TẠO BỘ SƯU TẬP ĐỘNG MỚI"
+
+msgid "SORT COLLECTIONS AND SYSTEMS"
+msgstr "SẮP XẾP CÁC BỘ SƯU TẬP VÀ HỆ THỐNG"
+
+msgid "ALPHABETICALLY"
+msgstr "THEO THỨ TỰ BẢNG CHỮ CÁI"
+
+msgid "BY MANUFACTURER"
+msgstr "THEO NHÀ XUẤT BẢN"
+
+msgid "BY HARDWARE TYPE THEN ALPHABETICALLY"
+msgstr ""
+
+msgid "BY HARDWARE TYPE THEN YEAR"
+msgstr ""
+
+msgid "BY MANUFACTURER AND TYPE"
+msgstr "THEO NHÀ SẢN XUẤT VÀ LOẠI"
+
+msgid "BY RELEASE YEAR"
+msgstr "THEO NĂM PHÁT HÀNH"
+
+msgid "SORT SYSTEMS"
+msgstr "SẮP XẾP THEO HỆ THỐNG"
+
+msgid "START ON SYSTEM"
+msgstr "BẮT ĐẦU TRÊN HỆ THỐNG"
+
+msgid "RESTORE LAST SELECTED"
+msgstr "KHÔI PHỤC LỰA CHỌN GẦN NHẤT"
+
+msgid "START ON GAMELIST"
+msgstr "BẮT ĐẦU TRÊN DANH SÁCH TRÒ CHƠI"
+
+msgid "GROUP CUSTOM COLLECTIONS"
+msgstr "NHÓM BỘ SƯU TẬP TÙY CHỈNH"
+
+msgid "UNTHEMED"
+msgstr "KHÔNG THEO CHỦ ĐỀ"
+
+msgid "SHOW SYSTEM NAME IN COLLECTIONS"
+msgstr "HIỂN THỊ TÊN HỆ THỐNG TRONG BỘ SƯU TẬP"
+
+msgid "SHOW GAMES OF HIDDEN SYSTEMS IN COLLECTIONS"
+msgstr "HIỂN THỊ TRÒ CHƠI CỦA CÁC HỆ THỐNG ẨN TRONG BỘ SƯU TẬP"
+
+msgid "SHOW EMPTY SYSTEMS"
+msgstr "HIỂN THỊ HỆ THỐNG TRỐNG"
+
+msgid "DON'T SHOW GROUPS WITH ONLY ONE SYSTEM"
+msgstr "DON'T SHOW GROUPS WITH ONLY ONE SYSTEM"
+
+msgid "UPDATE GAMELISTS"
+msgstr "CẬP NHẬT DANH SÁCH TRÒ CHƠI"
+
+msgid "SELECT COLLECTIONS"
+msgstr "CHỌN BỘ SƯU TẬP"
+
+msgid "AUTOMATIC COLLECTIONS"
+msgstr "BỘ SƯU TẬP TỰ ĐỘNG"
+
+msgid "PER GENRE"
+msgstr "MỖI THỂ LOẠI"
+
+msgid "ARCADE SYSTEMS"
+msgstr "HỆ THỐNG ARCADE"
+
+msgid "AUTOMATIC GAME COLLECTIONS"
+msgstr "BỘ SƯU TẬP TRÒ CHƠI TỰ ĐỘNG"
+
+msgid "EDITABLE COLLECTIONS"
+msgstr "BỘ SƯU TẬP CÓ THỂ CHỈNH SỬA"
+
+msgid "DYNAMIC COLLECTIONS"
+msgstr "BỘ SƯU TẬP ĐỘNG"
+
+msgid "CUSTOM GAME COLLECTIONS"
+msgstr "BỘ SƯU TẬP TRÒ CHƠI TÙY CHỈNH"
+
+msgid "BLUETOOTH DEVICE LIST"
+msgstr "DANH SÁCH THIẾT BỊ BLUETOOTH"
+
+msgid "REMOVE ALL"
+msgstr "XÓA TẤT CẢ"
+
+msgid "NO BLUETOOTH DEVICES FOUND"
+msgstr "KHÔNG TÌM THẤY THIẾT BỊ BLUETOOTH NÀO"
+
+msgid " (Connected)"
+msgstr " (Đã kết nối)"
+
+msgid "BLUETOOTH DEVICES HAVE BEEN DELETED."
+msgstr "THIẾT BỊ BLUETOOTH ĐÃ ĐƯỢC XÓA."
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO REMOVE '%s' ?"
+msgstr "BẠN CÓ CHẮC BẠN MUỐN XÓA '%s' ?"
+
+msgid "GAMES TO INDEX"
+msgstr "MỤC LỤC TRÒ CHƠI"
+
+msgid "ALL"
+msgstr "TẤT CẢ"
+
+msgid "ONLY MISSING"
+msgstr "CHỈ THIẾU"
+
+msgid "SYSTEMS INCLUDED"
+msgstr "BAO GỒM HỆ THỐNG"
+
+msgid "INFORMATION"
+msgstr "THÔNG TIN"
+
+msgid "VERSION"
+msgstr "PHIÊN BẢN"
+
+msgid "USER DISK USAGE"
+msgstr "LƯỢNG SỬ DỤNG Ổ ĐĨA CỦA NGƯỜI DÙNG"
+
+msgid "SYSTEM DISK USAGE"
+msgstr "LƯỢNG SỬ DỤNG Ổ ĐĨA CỦA HỆ THỐNG"
+
+msgid "DISK USAGE"
+msgstr ""
+
+msgid "VIDEO DRIVER"
+msgstr "VIDEO DRIVER"
+
+msgid "Vulkan Driver Name"
+msgstr "Tên Driver Vulkan"
+
+msgid "Vulkan Driver Version"
+msgstr "Phiên bản Driver Vulkan"
+
+msgid "Vulkan API Version"
+msgstr ""
+
+msgid "SYNCING SAVES WITH ROMM..."
+msgstr ""
+
+msgid "ROMM NOT REACHED: LOCAL SAVE USED"
+msgstr ""
+
+msgid "SAVES NOT SYNCED WITH ROMM"
+msgstr ""
+
+msgid ""
+"This in-game save was made outside hardcore mode on this device. Play it in "
+"hardcore mode anyway?"
+msgstr ""
+
+#, c-format
+msgid ""
+"This in-game save was made outside hardcore mode on %s. Play it in hardcore "
+"mode anyway?"
+msgstr ""
+
+msgid "PLAY"
+msgstr ""
+
+msgid "another device"
+msgstr ""
+
+#, c-format
+msgid ""
+"This session replaced the autosave from %s without starting from it. Which "
+"autosave do you keep?"
+msgstr ""
+
+msgid "THIS SESSION'S"
+msgstr ""
+
+msgid "THE OTHER ONE"
+msgstr ""
+
+msgid "THE SAVE COULD NOT BE SYNCED WITH ROMM."
+msgstr ""
+
+msgid "PLAY ANYWAY"
+msgstr ""
+
+msgid "REPLACE A HARDCORE SAVE?"
+msgstr ""
+
+msgid "SAVE CONFLICT"
+msgstr ""
+
+msgid "REPLACE THE HARDCORE SAVE"
+msgstr ""
+
+msgid "The hardcore save stays in RomM's history."
+msgstr ""
+
+msgid "USE THE CLOUD SAVE"
+msgstr ""
+
+#, c-format
+msgid "From %s. Yours is kept as a backup."
+msgstr ""
+
+msgid "KEEP THIS DEVICE'S SAVE"
+msgstr ""
+
+msgid "It becomes the latest; the other one stays in history."
+msgstr ""
+
+msgid "KEEP BOTH"
+msgstr ""
+
+msgid "This device's save goes on in a channel of its own."
+msgstr ""
+
+#, c-format
+msgid "From %s."
+msgstr ""
+
+msgid "PLAY WITHOUT SYNCING"
+msgstr ""
+
+msgid "ZOOM OUT"
+msgstr "THU NHỎ"
+
+msgid "ZOOM IN"
+msgstr "PHÓNG TO"
+
+msgid "MOVE"
+msgstr "DI CHUYỂN"
+
+msgid "CONTENT DOWNLOADER"
+msgstr "TRÌNH TẢI XUỐNG NỘI DUNG"
+
+msgid "SELECT CONTENT TO INSTALL/REMOVE"
+msgstr "CHỌN NỘI DUNG ĐỂ CÀI ĐẶT/XÓA"
+
+msgid "UPDATE INSTALLED CONTENT"
+msgstr "CẬP NHẬT NỘI DUNG ĐÃ CÀI ĐẶT"
+
+msgid "MISC"
+msgstr "KHÁC"
+
+msgid "UNINSTALLATION ADDED TO QUEUE"
+msgstr "ĐÃ THÊM VÀO HÀNG CHỜ GỠ CÀI ĐẶT"
+
+msgid "read-only filesystem"
+msgstr ""
+
+msgid "no space left"
+msgstr ""
+
+msgid "permission denied"
+msgstr ""
+
+msgid "a file with this name already exists"
+msgstr ""
+
+msgid "name not allowed on this filesystem"
+msgstr ""
+
+msgid "name too long"
+msgstr ""
+
+msgid "I/O error"
+msgstr ""
+
+msgid "unknown error"
+msgstr ""
+
+msgid "SD2 card is not mounted"
+msgstr ""
+
+msgid "SD2 card is mounted read-only"
+msgstr ""
+
+msgid "Not enough free space on SD2 card"
+msgstr ""
+
+msgid "SD2 card is not writable"
+msgstr ""
+
+msgid "Internal /roms is missing"
+msgstr ""
+
+msgid "Nothing could be created on SD2 card"
+msgstr ""
+
+msgid "UNKNOWN"
+msgstr ""
+
+msgid "INPUT"
+msgstr "NHẬP"
+
+msgid "fade"
+msgstr "mờ dần"
+
+msgid "fast fade"
+msgstr "mờ nhanh"
+
+msgid "slide"
+msgstr "trượt"
+
+msgid "fast slide"
+msgstr "trượt nhanh"
+
+msgid "fade & slide"
+msgstr "mờ dần & trượt"
+
+msgid "instant"
+msgstr "tức thì"
+
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "Architecture"
+msgstr "Kiến trúc"
+
+msgid "Disk format"
+msgstr "Định dạng ổ đĩa"
+
+msgid "Temperature"
+msgstr "Nhiệt độ"
+
+msgid "Available memory"
+msgstr "Bộ nhớ khả dụng"
+
+msgid "Battery"
+msgstr "Pin"
+
+msgid "Model"
+msgstr "Thiết bị"
+
+msgid "Cpu model"
+msgstr "Model CPU"
+
+msgid "Cpu number"
+msgstr "Số CPU"
+
+msgid "Cpu max frequency"
+msgstr "Tần số tối đa của CPU"
+
+msgid "Cpu feature"
+msgstr "Tính năng CPU"
+
+msgid "Available Memory"
+msgstr "Bộ nhớ có thể sử dụng"
+
+msgid "Display Resolution"
+msgstr "Độ phân giải màn hình"
+
+msgid "Display Refresh Rate"
+msgstr "Display Refresh Rate"
+
+msgid "OpenGL Driver Version"
+msgstr "Phiên bản Driver OpenGL"
+
+msgid "Data Partition Format"
+msgstr "Đinh dạng phân vùng dữ liệu"
+
+msgid "Data Partition Available Space"
+msgstr "Bộ nhớ khả dụng của phân vùng dữ liệu"
+
+msgid "Network IP Address"
+msgstr "Địa chỉ IP"
+
+msgid "UEFI Boot"
+msgstr "UEFI Boot"
+
+msgid "Secure Boot"
+msgstr "Secure Boot"
+
+msgid "VENDOR"
+msgstr "NHÀ CUNG CẤP"
+
+msgid "RENDERER"
+msgstr "BỘ XỬ LÝ ĐỒ HỌA"
+
+msgid "SHADERS"
+msgstr "BỘ LỌC"
+
+msgid "INTERNAL"
+msgstr "BỘ NHỚ TRONG"
+
+msgid "ANY EXTERNAL"
+msgstr "TẤT CẢ BỘ NHỚ NGOÀI"
+
+msgid "maximum 1920x1080"
+msgstr "tối đa 1920x1080"
+
+msgid "maximum 640x480"
+msgstr "tối đa 640x480"
+
+msgid "MAIN MENU"
+msgstr "MENU CHÍNH"
+
+msgid "dArkOS3562 SETTINGS"
+msgstr ""
+
+msgid "KODI MEDIA CENTER"
+msgstr "TRUNG TÂM ĐA PHƯƠNG TIỆN KODI"
+
+msgid "GAME SETTINGS"
+msgstr "CÀI ĐẶT TRÒ CHƠI"
+
+msgid "USER INTERFACE SETTINGS"
+msgstr "CÀI ĐẶT GIAO DIỆN NGƯỜI DÙNG"
+
+msgid "SOUND SETTINGS"
+msgstr "CÀI ĐẶT ÂM THANH"
+
+msgid "NETWORK SETTINGS"
+msgstr "CÀI ĐẶT MẠNG"
+
+msgid "CONFIGURE INPUT"
+msgstr "CẤU HÌNH ĐẦU VÀO"
+
+msgid "SCRAPER"
+msgstr "TRÌNH LẤY DỮ LIỆU TRÒ CHƠI"
+
+msgid "SYSTEM SETTINGS"
+msgstr "CÀI ĐẶT HỆ THỐNG"
+
+msgid "UNLOCK USER INTERFACE MODE"
+msgstr "MỞ KHÓA GIAO DIỆN NGƯỜI DÙNG"
+
+msgid "ARE YOU SURE YOU WANT TO CONFIGURE THE INPUT?"
+msgstr "BẠN CÓ CHẮC CHẮN MUỐN CẤU HÌNH ĐẦU VÀO KHÔNG?"
+
+msgid "go back"
+msgstr "trở về"
+
+msgid "THIS FUNCTION IS DISABLED WHILE THE SCRAPER IS RUNNING"
+msgstr "CHỨC NĂNG NÀY BỊ VÔ HIỆU HÓA TRONG KHI TRÌNH LẤY DỮ LIỆU ĐANG CHẠY"
+
+msgid "ENTER THE CODE NOW TO UNLOCK"
+msgstr "NHẬP MÃ ĐỂ MỞ KHÓA"
+
+msgid "SERVICES"
+msgstr "DỊCH VỤ"
+
+msgid "DMD"
+msgstr "DMD"
+
+msgid "SERVER"
+msgstr "MÁY CHỦ"
+
+msgid "DISABLED"
+msgstr "VÔ HIỆU"
+
+msgid "DMDSERVER (for real dmd)"
+msgstr "MÁY CHỦ DMD (cho dmd thực)"
+
+msgid "SIMULATOR (for web dmd)"
+msgstr "GIẢ LẬP (cho dmd web)"
+
+msgid "dmd server"
+msgstr "máy chủ dmd"
+
+msgid "FORMAT"
+msgstr "ĐỊNH DẠNG"
+
+msgid "dmd matrix size"
+msgstr "kích thước ma trận dmd"
+
+msgid "BRIGHTNESS"
+msgstr "ĐỘ SÁNG"
+
+msgid "DMDSERVER stopped"
+msgstr "DMDSERVER đã dừng"
+
+msgid "DMDSERVER restarted"
+msgstr "DMDSERVER đã khởi động lại"
+
+msgid "DMDSERVER started"
+msgstr "DMDSERVER đã khởi động"
+
+msgid "MULTISCREENS"
+msgstr "ĐA MÀN HÌNH"
+
+msgid "BACKGLASS / INFORMATION SCREEN"
+msgstr "THÔNG TIN MÀN HÌNH"
+
+msgid "THEME"
+msgstr "GIAO DIỆN"
+
+msgid "VIDEO OUTPUT"
+msgstr "ĐẦU RA VIDEO"
+
+msgid "VIDEO MODE"
+msgstr "CHẾ ĐỘ VIDEO"
+
+msgid "Sets the display's resolution."
+msgstr "Đặt độ phân giải màn hình."
+
+msgid "ROTATION"
+msgstr "XOAY"
+
+msgid "0 DEGREES"
+msgstr "0 ĐỘ"
+
+msgid "90 DEGREES"
+msgstr "90 ĐỘ"
+
+msgid "180 DEGREES"
+msgstr "180 ĐỘ"
+
+msgid "270 DEGREES"
+msgstr "270 ĐỘ"
+
+msgid "SCREEN ROTATION"
+msgstr "XOAY MÀN HÌNH"
+
+msgid "DMD SCREEN"
+msgstr "MÀN HÌNH DMD"
+
+msgid "FRONTEND DEVELOPER OPTIONS"
+msgstr "TÙY CHỌN CHO LẬP TRÌNH VIÊN"
+
+msgid "VIDEO OPTIONS"
+msgstr "TÙY CHỌN VIDEO"
+
+msgid "VRAM LIMIT"
+msgstr "GIỚI HẠN VRAM"
+
+msgid "SHOW FRAMERATE"
+msgstr "HIỂN THỊ FRAMERATE"
+
+msgid "Show the frontend frame rate counter."
+msgstr ""
+
+msgid "VSYNC"
+msgstr "VSYNC"
+
+msgid "ANTI-ALIASING (MSAA)"
+msgstr ""
+
+msgid "FPS LIMIT"
+msgstr ""
+
+msgid "OVERSCAN"
+msgstr "OVERSCAN"
+
+msgid "GRAPHICS CARD"
+msgstr ""
+
+msgid ""
+"The card that EmulationStation and games render on. The screen stays on the "
+"card it is plugged into."
+msgstr ""
+
+msgid "USE OMX PLAYER (HARDWARE ACCELERATED)"
+msgstr "SỬ DỤNG OMX PLAYER (TĂNG TỐC ĐỘ PHẦN CỨNG)"
+
+msgid "TOOLS"
+msgstr "CÔNG CỤ"
+
+msgid "LOG LEVEL"
+msgstr "LOG LEVEL"
+
+msgid "CREATE A SUPPORT FILE"
+msgstr "TẠO MỘT FILE HỖ TRỢ"
+
+msgid ""
+"CREATE A SUPPORT FILE? IT INCLUDES LOGS, CONFIGURATION FILES AND SYSTEM "
+"INFORMATION (PASSWORDS ARE MASKED)."
+msgstr ""
+
+msgid "CREATE A SUPPORT FILE? THIS INCLUDES ALL DATA IN YOUR SYSTEM FOLDER."
+msgstr ""
+"CÓ TẠO MỘT FILE HỖ TRỢ KHÔNG? FILE NÀY SẼ BAO GỒM TOÀN BỘ DỮ LIỆU TRONG THƯ "
+"MỤC HỆ THỐNG CỦA BẠN."
+
+msgid "SUPPORT FILE CREATED IN SAVES FOLDER"
+msgstr "FILE HỖ TRỢ ĐÃ ĐƯỢC TẠO TRONG SAVES FOLDER"
+
+msgid "SUPPORT FILE CREATION FAILED"
+msgstr "TẠO FILE HỖ TRỢ BỊ LỖI"
+
+msgid "FORMAT A DISK"
+msgstr "ĐỊNH DẠNG Ổ ĐĨA"
+
+msgid "CLEAN GAMELISTS & REMOVE UNUSED MEDIA"
+msgstr "DỌN DẸP DANH SÁCH TRÒ CHƠI VÀ XÓA MEDIA KHÔNG SỬ DỤNG"
+
+msgid "Remove unused entries, and clean references to missing medias."
+msgstr "Remove unused entries, and clean references to missing medias."
+
+msgid "ARE YOU SURE?"
+msgstr "BẠN CHẮC CHỨ?"
+
+msgid "Cleaning"
+msgstr "Đang dọn dẹp"
+
+msgid "RESET GAMELISTS USAGE DATA"
+msgstr "ĐẶT LẠI DỮ LIỆU SỬ DỤNG DANH SÁCH TRÒ CHƠI"
+
+msgid "Reset values of GameTime, PlayCount and LastPlayed metadata."
+msgstr "Đặt lại dữ liệu Thời gian chơi, Số lần chơi và Lần chơi gần nhất."
+
+msgid "RESET FILE EXTENSIONS"
+msgstr "RESET FILE EXTENSIONS"
+
+msgid "Reset customized file extensions filters to default."
+msgstr "Reset customized file extensions filters to default."
+
+msgid "REDETECT ALL GAMES' LANG/REGION"
+msgstr "REDETECT ALL GAMES' LANG/REGION"
+
+msgid "CLEAR CACHES"
+msgstr "DỌN DẸP BỘ NHỚ ĐỆM"
+
+msgid "DATA MANAGEMENT"
+msgstr "QUẢN LÝ DỮ LIỆU"
+
+msgid "IGNORE MULTI-FILE DISK CONTENT (CUE/GDI/CCD/M3U)"
+msgstr "IGNORE MULTI-FILE DISK CONTENT (CUE/GDI/CCD/M3U)"
+
+msgid "ENABLE GAME FILTERING"
+msgstr "BẬT LỌC TRÒ CHƠI"
+
+msgid ""
+"Whether to show or hide game filtering related settings in the view options."
+msgstr "Hiển thị hay ẩn cài đặt liên quan đến lọc trò chơi trong tùy chọn xem."
+
+msgid "SAVE METADATA ON EXIT"
+msgstr "LƯU METADATA KHI THOÁT"
+
+msgid "PARSE GAMELISTS ONLY"
+msgstr "CHỈ DÁN DANH SÁCH GAME"
+
+msgid "Debug tool: Don't check if the ROMs actually exist. Can cause problems!"
+msgstr ""
+"Công cụ gỡ lỗi: Không kiểm tra xem ROM có thực sự tồn tại hay không. Có thể "
+"gây ra lỗi!"
+
+msgid "SEARCH FOR LOCAL ART"
+msgstr "TÌM KIẾM ART TRÊN THIẾT BỊ"
+
+msgid ""
+"If no image is specified in the gamelist, try to find media with the same "
+"filename to use."
+msgstr ""
+"Nếu không có hình ảnh nào được chỉ định trong danh sách trò chơi, hãy thử "
+"tìm phương tiện có cùng tên tệp để sử dụng."
+
+msgid "USER INTERFACE"
+msgstr "GIAO DIỆN NGƯỜI DÙNG"
+
+msgid "CAROUSEL TRANSITIONS"
+msgstr "CHUYỂN ĐỔI CAROUSEL"
+
+msgid "QUICK SYSTEM SELECT"
+msgstr "HỆ THỐNG LỰA CHỌN NHANH"
+
+msgid "QUICK JUMP LETTER"
+msgstr "QUICK JUMP LETTER"
+
+msgid "ON-SCREEN KEYBOARD"
+msgstr "BÀN PHÍM TRÊN MÀN HÌNH"
+
+msgid "HIDE EMULATIONSTATION WHEN RUNNING A GAME"
+msgstr "ẨN TRÌNH GIẢ LẬP KHI CHẠY TRÒ CHƠI"
+
+msgid "COMPLETE QUIT MENU"
+msgstr "HOÀN THÀNH MENU THOÁT"
+
+msgid "SWITCH CONFIRM & CANCEL BUTTONS IN EMULATIONSTATION"
+msgstr "CHUYỂN ĐỔI NÚT XÁC NHẬN VÀ HỦY TRONG TRÌNH GIẢ LẬP"
+
+msgid "Switches the South and East buttons' functionality"
+msgstr "Chuyển đổi chức năng phím hướng Nam và Đông cho nhau"
+
+msgid "ACCESS GAME OPTIONS WITH NORTH BUTTON"
+msgstr "TRUY CẬP TÙY CHỌN TRÒ CHƠI BẰNG PHÍM HƯỚNG BẮC"
+
+msgid ""
+"Access game options with the North button instead of long-pressing South."
+msgstr ""
+
+msgid "CONTROL EMULATIONSTATION WITH FIRST JOYSTICK ONLY"
+msgstr "CHỈ TAY CẦM 1 CÓ THỂ ĐIỀU KHIỂN HỆ THỐNG"
+
+msgid "RIGHT ANALOG STICK CHANGES VOLUME"
+msgstr ""
+
+msgid "Move the right stick up/down to raise or lower the audio volume."
+msgstr ""
+
+msgid "ENABLE PS3 CONTROLLER SUPPORT"
+msgstr "BẬT HỖ TRỢ TAY CẦM PS3"
+
+msgid "Might have negative impact on security."
+msgstr "Có thể có tác động tiêu cực đến bảo mật."
+
+msgid "ENABLE HID JOYSTICK DRIVERS"
+msgstr "BẬT ẨN TRÌNH ĐIỀU KHIỂN TAY CẦM"
+
+msgid "SHOW NETWORK INDICATOR"
+msgstr "HIỂN THỊ LƯU LƯỢNG MẠNG"
+
+msgid "OPTIMIZATIONS"
+msgstr "TỐI ƯU HÓA"
+
+msgid "PRELOAD UI ELEMENTS ON BOOT"
+msgstr "TẢI TRƯỚC GIAO DIỆN KHI KHỞI ĐỘNG"
+
+msgid ""
+"Reduces lag when entering gamelists from the system menu, increases boot time"
+msgstr ""
+"Giảm lag khi truy cập danh sách game từ menu hệ thống, có thể làm tăng thời "
+"gian khởi động hệ thống"
+
+msgid "PRELOAD METADATA MEDIA ON BOOT"
+msgstr "TẢI TRƯỚC METADATA KHI KHỞI ĐỘNG"
+
+msgid ""
+"Reduces lag when scrolling through a fully scraped gamelist, increases boot "
+"time"
+msgstr ""
+"Giảm lag khi cuộn danh sách game, có thể làm tăng thời gian khởi động hệ "
+"thống"
+
+msgid "DIRECTORY DEPTH TO INDEX"
+msgstr ""
+
+msgid "UNLIMITED"
+msgstr ""
+
+msgid ""
+"Maximum depth scanned inside each ROM folder, to ignore subfolders with many "
+"files."
+msgstr ""
+
+msgid "THREADED LOADING"
+msgstr "NẠP DỮ LIỆU THEO LUỒNG"
+
+msgid "ASYNC IMAGE LOADING"
+msgstr "NẠP HÌNH ẢNH BẤT ĐỒNG BỘ"
+
+msgid "OPTIMIZE IMAGES VRAM USE"
+msgstr "TỐI ƯU HÓA SỬ DỤNG VRAM CHO HÌNH ẢNH"
+
+msgid "OPTIMIZE VIDEO VRAM USAGE"
+msgstr "TỐI ƯU HÓA SỬ DỤNG VRAM CHO VIDEO"
+
+msgid "USE FILESYSTEM CACHE"
+msgstr ""
+
+msgid "REBOOT REQUIRED TO APPLY THE NEW CONFIGURATION"
+msgstr "KHỞI ĐỘNG LẠI ĐỂ ÁP DỤNG CẤU HÌNH MỚI"
+
+msgid "UPDATES & DOWNLOADS"
+msgstr "CẬP NHẬT & TẢI XUỐNG"
+
+msgid "DOWNLOADS"
+msgstr "TẢI XUỐNG"
+
+msgid "THEMES"
+msgstr "GIAO DIỆN"
+
+msgid "THE BEZEL PROJECT"
+msgstr "THE BEZEL PROJECT"
+
+msgid "SOFTWARE UPDATES"
+msgstr "CẬP NHẬT PHẦN MỀM"
+
+msgid "CHECK FOR UPDATES"
+msgstr "KIỂM TRA CẬP NHẬT"
+
+msgid "UPDATE TYPE"
+msgstr "LOẠI CẬP NHẬT"
+
+msgid "ARCHITECTURE UPDATE"
+msgstr ""
+
+msgid "APPLY UPDATE"
+msgstr "ÁP DỤNG CẬP NHẬT"
+
+msgid "START UPDATE"
+msgstr "BẮT ĐẦU CẬP NHẬT"
+
+msgid "UPDATER IS ALREADY RUNNING"
+msgstr "CẬP NHẬT ĐANG CHẠY"
+
+msgid "START LOCAL MEDIA UPDATE"
+msgstr ""
+
+msgid "REALLY UPDATE FROM LOCAL MEDIA?"
+msgstr ""
+
+msgid "SOFTWARE UPDATES VIA TORRENT"
+msgstr ""
+
+msgid "SHARE UPDATES VIA TORRENT"
+msgstr ""
+
+msgid "Torrent update service started"
+msgstr ""
+
+msgid "Torrent update service stopped"
+msgstr ""
+
+msgid "START UPDATE FROM TORRENT FILE"
+msgstr ""
+
+msgid "REALLY UPDATE FROM TORRENT FILE ?"
+msgstr ""
+
+msgid "DOWNLOAD STATUS"
+msgstr ""
+
+msgid "LANGUAGE"
+msgstr "NGÔN NGỮ"
+
+msgid "LANGUAGE (REGION)"
+msgstr "NGÔN NGỮ (VÙNG)"
+
+msgid "SELECT YOUR TIME ZONE"
+msgstr "CHỌN MÚI GIỜ CỦA BẠN"
+
+msgid "TIME ZONE"
+msgstr "MÚI GIỜ"
+
+msgid "SHOW CLOCK IN 12-HOUR FORMAT"
+msgstr "HIỂN THỊ ĐỒNG HỒ 12 GIỜ"
+
+msgid "POWER SAVING MODE"
+msgstr "CHẾ ĐỘ TIẾT KIỆM PIN"
+
+msgid "DEFAULT"
+msgstr "MẶC ĐỊNH"
+
+msgid "ENHANCED"
+msgstr "NÂNG CAO"
+
+msgid "INSTANT"
+msgstr "NGAY LẬP TỨC"
+
+msgid "Reduces power consumption when idle (useful for handhelds)."
+msgstr ""
+"Giảm mức tiêu thụ điện năng khi không hoạt động (hữu ích cho thiết bị cầm "
+"tay)."
+
+msgid "SCREEN READER (TEXT TO SPEECH)"
+msgstr "TRÌNH ĐỌC MÀN HÌNH (VĂN BẢN SANG GIỌNG NÓI)"
+
+msgid "USER INTERFACE MODE"
+msgstr "GIAO DIỆN NGƯỜI DÙNG"
+
+msgid "Lock down certain config menus for use with guest users/kids."
+msgstr "Khóa các menu cấu hình nhất định với khách/trẻ em."
+
+msgid ""
+"You are changing the user interface to a restricted mode:\n"
+"This will hide most menu options to prevent changes to the system.\n"
+"To unlock and return to the full user interface, enter this code:"
+msgstr ""
+"Bạn đang thay đổi giao diện người dùng sang chế độ hạn chế:\n"
+"Điều này sẽ ẩn hầu hết các tùy chọn menu để ngăn thay đổi đối với hệ thống.\n"
+"Để mở khóa và quay lại giao diện đầy đủ, hãy nhập mã này:"
+
+msgid "Do you want to proceed?"
+msgstr "Bạn có muốn tiếp tục?"
+
+msgid "HARDWARE"
+msgstr "PHẦN CỨNG"
+
+msgid "BATTERY CHARGING"
+msgstr ""
+
+msgid "FAST"
+msgstr ""
+
+msgid "STANDARD"
+msgstr ""
+
+msgid "LONG LIFE"
+msgstr ""
+
+#, c-format
+msgid "Long life charges to about 80% to slow battery wear."
+msgstr ""
+
+msgid "Sets the display's resolution for emulationstation."
+msgstr "Đặt độ phân giải của màn hình cho trình giả lập."
+
+msgid "AUDIO OUTPUT"
+msgstr "ĐẦU RA ÂM THANH"
+
+msgid "AUDIO PROFILE"
+msgstr "HỒ SƠ ÂM THANH"
+
+msgid "Available options can change depending on current audio output."
+msgstr ""
+"Các tùy chọn khả dụng có thể thay đổi tùy thuộc vào đầu ra âm thanh hiện tại."
+
+msgid "HDR"
+msgstr ""
+
+msgid "Allows HDR content such as Moonlight HDR streams to the display."
+msgstr ""
+
+msgid "VARIABLE REFRESH RATE"
+msgstr "TỶ LỆ LÀM MỚI CÓ THỂ THAY ĐỔI"
+
+msgid ""
+"Lets the display follow the frame rate. Turn off if the screen flickers."
+msgstr ""
+
+msgid "BOOT SPLASH"
+msgstr "KHỞI ĐỘNG NHANH"
+
+msgid "DEFAULT VIDEO/USER SET SPLASH"
+msgstr "VIDEO MẶC ĐỊNH/THIẾT LẬP NHANH CỦA NGƯỜI DÙNG"
+
+msgid "SILENT VIDEO/USER SET SPLASH"
+msgstr "VIDEO IM LẶNG/THIẾT LẬP NHANH CỦA NGƯỜI DÙNG"
+
+msgid "BATOCERA SPLASH IMAGE"
+msgstr "HÌNH ẢNH BATOCERA NHANH"
+
+msgid "SPLASH SETTING"
+msgstr "CÀI ĐẶT NHANH"
+
+msgid "MISSING BIOS CHECK"
+msgstr "KIỂM TRA THIẾU BIOS"
+
+msgid "CHECK BIOS FILES BEFORE RUNNING A GAME"
+msgstr "KIỂM TRA TỆP TIN BIOS TRƯỚC KHI CHẠY TRÒ CHƠI"
+
+msgid "MULTIMEDIA KEYS"
+msgstr "CÁC PHÍM ĐA PHƯƠNG TIỆN"
+
+msgid "BUTTON LED COLOR"
+msgstr "MÀU LED CỦA NÚT"
+
+msgid "off"
+msgstr "tắt"
+
+msgid "red"
+msgstr "đỏ"
+
+msgid "green"
+msgstr "xanh lá"
+
+msgid "blue"
+msgstr "xanh dương"
+
+msgid "white"
+msgstr "trắng"
+
+msgid "purple"
+msgstr "tím"
+
+msgid "yellow"
+msgstr "vàng"
+
+msgid "cyan"
+msgstr "lục lam"
+
+msgid "POWER LED COLOR"
+msgstr "MÀU LED NGUỒN"
+
+msgid "heartbeat"
+msgstr "nhịp tim"
+
+msgid "on"
+msgstr "bật"
+
+msgid "OVERCLOCK"
+msgstr "ÉP XUNG"
+
+msgid "STORAGE"
+msgstr "LƯU TRỮ"
+
+msgid "STORAGE DEVICE"
+msgstr "THIẾT BỊ LƯU TRỮ"
+
+msgid "INSTALL ON A NEW DISK"
+msgstr "CÀI ĐẶT TRÊN ĐĨA MỚI"
+
+msgid "EJECT AN EXTRA DISK"
+msgstr ""
+
+msgid "EXTRA DRIVE FILESYSTEM TYPE"
+msgstr ""
+
+msgid "ADVANCED"
+msgstr "NÂNG CAO"
+
+msgid "SECURITY"
+msgstr "BẢO MẬT"
+
+msgid "ENFORCE SECURITY"
+msgstr "THỰC THI BẢO MẬT"
+
+msgid "Require a password for accessing the network share."
+msgstr "Yêu cầu mật khẩu để truy cập mạng."
+
+msgid "ROOT PASSWORD"
+msgstr "MẬT KHẨU ROOT"
+
+msgid "CPU SECURITY MITIGATIONS"
+msgstr ""
+
+msgid ""
+"Disabling mitigations may improve performance on some systems at the cost of "
+"reduced protection against certain CPU vulnerabilities."
+msgstr ""
+
+msgid "LATENCY REDUCTION"
+msgstr "GIẢM ĐỘ TRỄ"
+
+msgid "RUN-AHEAD FRAMES"
+msgstr "CHẠY TRƯỚC KHUNG HÌNH"
+
+msgid "High numbers can result in visible jitter."
+msgstr "Số càng cao có thể dẫn đến hiện tượng giật hình."
+
+msgid "USE SECOND INSTANCE FOR RUN-AHEAD"
+msgstr "SỬ DỤNG PHIÊN BẢN THỨ HAI ĐỂ CHẠY TRƯỚC"
+
+msgid "Can prevent audio skips on button presses."
+msgstr "Có thể chặn bỏ qua âm thanh khi nhấn nút."
+
+msgid "AUTOMATIC FRAME DELAY"
+msgstr "ĐỘ TRỄ KHUNG HÌNH TỰ ĐỘNG"
+
+msgid "AUTO FRAME DELAY"
+msgstr "ĐỘ TRỄ KHUNG HÌNH TỰ ĐỘNG"
+
+msgid ""
+"Automatically decrease frame delay temporarily to prevent frame drops. Can "
+"introduce stuttering."
+msgstr ""
+"Tự động giảm độ trễ khung hình tạm thời để tránh tình trạng khựng khung "
+"hình. Có thể gây ra hiện tượng giật."
+
+msgid "VARIABLE REFRESH RATE (G-SYNC, FREESYNC)"
+msgstr "TỶ LỆ LÀM MỚI CÓ THỂ THAY ĐỔI (G-SYNC, FREESYNC)"
+
+msgid ""
+"Don't deviate from core requested timing. G-Sync, FreeSync, HDMI 2.1 VRR."
+msgstr ""
+"Không được đi chệch khỏi thời gian yêu cầu của lõi. G-Sync, FreeSync, HDMI "
+"2.1 VRR."
+
+msgid "DECORATION SET"
+msgstr "BỘ TRANG TRÍ"
+
+msgid "Current setting"
+msgstr "Cài đặt hiện tại"
+
+msgid "RETROACHIEVEMENTS"
+msgstr "RETROACHIEVEMENTS"
+
+msgid "ACCOUNTS"
+msgstr "TÀI KHOẢN"
+
+msgid "RETROACHIEVEMENTS SETTINGS"
+msgstr "CÀI ĐẶT RETROACHIEVEMENTS"
+
+msgid "BIOS SETTINGS"
+msgstr "CÀI ĐẶT BIOS"
+
+msgid "AUTO SAVE/LOAD"
+msgstr "TỰ ĐỘNG LƯU/NẠP"
+
+msgid "Load latest savestate on game launch and save state when exiting game."
+msgstr ""
+"Tải điểm lưu mới nhất khi khởi chạy trò chơi và lưu trạng thái khi thoát "
+"khỏi trò chơi."
+
+msgid "INCREMENTAL SAVESTATES"
+msgstr "TĂNG ĐIỂM LƯU"
+
+msgid "INCREMENT PER SAVE"
+msgstr "TĂNG SỐ LẦN LƯU"
+
+msgid "Never overwrite old savestates, always make new ones."
+msgstr "Không bao giờ ghi đè lên các điểm lưu cũ, luôn tạo các điểm lưu mới."
+
+msgid "INCREMENT SLOT"
+msgstr "TĂNG SỐ VỊ TRÍ LƯU GAME"
+
+msgid "Increment slot on a new game."
+msgstr "Tăng số vị trí lưu trên một trò chơi mới."
+
+msgid "DO NOT INCREMENT"
+msgstr "KHÔNG TĂNG"
+
+msgid "Use current slot on a new game."
+msgstr "Sử dụng số vị trí lưu game hiện tại trên một trò chơi mới."
+
+msgid "SHOW SAVESTATE MANAGER"
+msgstr "HIỂN THỊ QUẢN LÝ ĐIỂM LƯU"
+
+msgid "ALWAYS"
+msgstr "LUÔN LUÔN"
+
+msgid "IF NOT EMPTY"
+msgstr "NẾU KHÔNG TRỐNG"
+
+msgid "Display savestate manager before launching a game."
+msgstr "Hiển thị trình quản lý điểm lưu trước khi khởi chạy trò chơi."
+
+msgid "DEFAULT GLOBAL SETTINGS"
+msgstr "CÀI ĐẶT MẶC ĐỊNH TOÀN HỆ THỐNG"
+
+msgid "GAME ASPECT RATIO"
+msgstr "TỶ LỆ KHUNG HÌNH TRÒ CHƠI"
+
+msgid "Force the game to render in this aspect ratio."
+msgstr "Buộc trò chơi hiển thị ở tỷ lệ khung hình này."
+
+msgid ""
+"Sets the display's resolution. Does not affect the rendering resolution."
+msgstr ""
+"Đặt độ phân giải của màn hình. Không ảnh hưởng đến độ phân giải kết xuất."
+
+msgid "SMOOTH GAMES (BILINEAR FILTERING)"
+msgstr "TRÒ CHƠI MƯỢT (LỌC BILINEAR)"
+
+msgid "REWIND"
+msgstr "TUA LẠI"
+
+msgid "Store past states to rewind to in realtime, if the core supports it."
+msgstr ""
+"Lưu trữ các trạng thái trước đây để tua lại trong thời gian thực, nếu lõi hỗ "
+"trợ."
+
+msgid "INTEGER SCALING (PIXEL PERFECT)"
+msgstr "TỶ LỆ INTEGER (PIXEL HOÀN HẢO)"
+
+msgid "SHADER SET"
+msgstr "BỘ TẠO BÓNG"
+
+msgid "VIDEO FILTER"
+msgstr "BỘ LỌC VIDEO"
+
+msgid "DECORATIONS"
+msgstr "TRANG TRÍ"
+
+msgid "STRETCH BEZELS (4K & ULTRAWIDE)"
+msgstr "TRÀN VIỀN (4K & SIÊU RỘNG)"
+
+msgid "SHOW TATTOO OVER BEZEL"
+msgstr "HIỂN THỊ HÌNH NỔI TRÊN VIỀN"
+
+msgid "SYSTEM CONTROLLERS"
+msgstr "BỘ ĐIỀU KHIỂN HỆ THỐNG"
+
+msgid "CUSTOM IMAGE"
+msgstr "TÙY CHỈNH HÌNH ẢNH CÁ NHÂN"
+
+msgid "Show an image overlaid on top of the bezel."
+msgstr "Hiển thị hình ảnh được phủ lên trên khung viền."
+
+msgid "TATTOO CORNER"
+msgstr "GÓC NỔI"
+
+msgid "NORTH WEST"
+msgstr "TÂY BẮC"
+
+msgid "NORTH EAST"
+msgstr "ĐÔNG BẮC"
+
+msgid "SOUTH EAST"
+msgstr "ĐÔNG NAM"
+
+msgid "SOUTH WEST"
+msgstr "TÂY NAM"
+
+msgid "CUSTOM .PNG IMAGE PATH"
+msgstr "ĐƯỜNG DẪN ẢNH .PNG TÙY CHỈNH"
+
+msgid "RESIZE TATTOO"
+msgstr "THAY ĐỔI KÍCH THƯỚC HÌNH NỔI"
+
+msgid "Shrink/expand tattoo to fit within the bezel's border."
+msgstr "Thu nhỏ/mở rộng hình nổi để vừa với đường viền của khung bezel."
+
+msgid "AI GAME TRANSLATION"
+msgstr "DỊCH TRÒ CHƠI BẰNG AI"
+
+msgid "ENABLE AI TRANSLATION SERVICE"
+msgstr "KÍCH HOẠT DỊCH VỤ DỊCH NGÔN NGỮ BẰNG AI"
+
+msgid "TARGET LANGUAGE"
+msgstr "NGÔN NGỮ ĐÍCH"
+
+msgid "AI TRANSLATION SERVICE URL"
+msgstr "URL DỊCH VỤ DỊCH BẰNG AI"
+
+msgid "PAUSE ON TRANSLATED SCREEN"
+msgstr "TẠM DỪNG TRÊN MÀN HÌNH ĐÃ DỊCH"
+
+msgid "AUTOCONFIGURE CONTROLLERS"
+msgstr "TỰ ĐỘNG CẤU HÌNH TAY CẦM"
+
+msgid "PER SYSTEM ADVANCED CONFIGURATION"
+msgstr "MỖI CẤU HÌNH NÂNG CAO CỦA HỆ THỐNG"
+
+msgid "SCRAPER IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "TRÌNH LẤY DỮ LIỆU ĐANG CHẠY. BẠN CÓ MUỐN DỪNG LẠI KHÔNG?"
+
+msgid "REALLY UPDATE GAMELISTS?"
+msgstr "CẬP NHẬT DANH SÁCH TRÒ CHƠI?"
+
+msgid "EMULATOR SETTINGS"
+msgstr "CÀI ĐẶT TRÌNH GIẢ LẬP"
+
+msgid "YOU MUST APPLY THE THEME BEFORE EDITING ITS CONFIGURATION"
+msgstr "BẠN PHẢI ÁP DỤNG GIAO DIỆN TRƯỚC KHI CHỈNH SỬA CẤU HÌNH CỦA NÓ"
+
+msgid "THEME CONFIGURATION"
+msgstr "CẤU HÌNH GIAO DIỆN"
+
+msgid "VIEW CUSTOMIZATION"
+msgstr "XEM TÙY CHỈNH"
+
+msgid "GAMELIST STYLE"
+msgstr "PHONG CÁCH DANH SÁCH TRÒ CHƠI"
+
+msgid "GAMELIST VIEW STYLE"
+msgstr "KIỂU XEM DANH SÁCH TRÒ CHƠI"
+
+msgid "automatic"
+msgstr "tự động"
+
+msgid "basic"
+msgstr "cơ bản"
+
+msgid "detailed"
+msgstr "chi tiết"
+
+msgid "DEFAULT GRID SIZE"
+msgstr "KÍCH THƯỚC LƯỚI MẶC ĐỊNH"
+
+msgid "GAMELIST THEME OPTIONS"
+msgstr "LỰA CHỌN GIAO DIỆN DANH SÁCH TRÒ CHƠI"
+
+msgid "THEME OPTIONS"
+msgstr "TÙY CHỌN GIAO DIỆN"
+
+msgid "DEFAULT VALUE"
+msgstr "GIÁ TRỊ MẶC ĐỊNH"
+
+msgid "GAMELIST OPTIONS"
+msgstr "TÙY CHỌN DANH SÁCH TRÒ CHƠI"
+
+msgid "SHOW FAVORITES ON TOP"
+msgstr "HIỂN THỊ YÊU THÍCH LÊN ĐẦU"
+
+msgid "SHOW HIDDEN FILES"
+msgstr "HIỆN THỊ CÁC TỆP ẨN"
+
+msgid "SHOW FOLDERS"
+msgstr "HIỂN THỊ THƯ MỤC"
+
+msgid "always"
+msgstr "luôn luôn"
+
+msgid "never"
+msgstr "không bao giờ"
+
+msgid "having multiple games"
+msgstr "có nhiều trò chơi"
+
+msgid "SHOW '..' PARENT FOLDER"
+msgstr "HIỆN '..' THƯ MỤC CHÍNH"
+
+msgid "ICONS"
+msgstr ""
+
+msgid "AFTER NAME"
+msgstr "SAU TÊN"
+
+msgid "BEFORE NAME"
+msgstr "TRƯỚC TÊN"
+
+msgid "SHOW TAGS ICONS"
+msgstr ""
+
+msgid "SHOW REGION FLAG"
+msgstr "HIỂN THỊ CỜ KHU VỰC"
+
+msgid "SHOW MANUAL ICON"
+msgstr "HIỂN THỊ BIỂU TƯỢNG THỦ CÔNG"
+
+msgid "SHOW FILENAMES INSTEAD"
+msgstr "HIỂN THỊ TÊN TỆP THAY THẾ"
+
+msgid "FILE EXTENSIONS"
+msgstr "PHẦN MỞ RỘNG TỆP"
+
+msgid "RESET CUSTOMIZATIONS"
+msgstr "THIẾT LẬP LẠI TÙY CHỈNH"
+
+msgid "APPEARANCE"
+msgstr "GIAO DIỆN"
+
+msgid "THEME SET"
+msgstr "THIẾT ĐẶT GIAO DIỆN"
+
+msgid "video"
+msgstr "video"
+
+msgid "grid"
+msgstr "lưới"
+
+msgid "DISPLAY OPTIONS"
+msgstr "TÙY CHỌN HIỂN THỊ"
+
+msgid "SCREENSAVER SETTINGS"
+msgstr "CÀI ĐẶT BẢO VỆ MÀN HÌNH"
+
+msgid "LIST TRANSITION"
+msgstr "DANH SÁCH HOẠT ẢNH CHUYỂN CẢNH"
+
+msgid "auto"
+msgstr "tự động"
+
+msgid "GAME LAUNCH TRANSITION"
+msgstr "CHUYỂN CẢNH CHẠY TRÒ CHƠI"
+
+msgid "GAME MEDIAS DURING FAST SCROLLING"
+msgstr "MEDIA TRÒ CHƠI KHI CUỘN NHANH"
+
+msgid "SHOW CLOCK"
+msgstr "HIỆN ĐỒNG HỒ"
+
+msgid "ON-SCREEN HELP"
+msgstr "TRỢ GIÚP TRÊN MÀN HÌNH"
+
+msgid "SHOW BATTERY STATUS"
+msgstr "HIỂN THỊ TRẠNG THÁI PIN"
+
+msgid "ICON"
+msgstr "BIỂU TƯỢNG"
+
+msgid "ICON AND TEXT"
+msgstr "BIỂU TƯỢNG VÀ CHỮ"
+
+msgid "SHOW FOLDERS FIRST"
+msgstr "HIỂN THỊ THƯ MỤC TRƯỚC"
+
+msgid "IGNORE LEADING ARTICLES WHEN SORTING"
+msgstr "BỎ QUA BÀI VIẾT HÀNG ĐẦU KHI SẮP XẾP"
+
+msgid "Ignore 'The' and 'A' if at the start."
+msgstr "Bỏ qua 'The' và 'A' nếu ở đầu."
+
+msgid "VOLUME"
+msgstr "ÂM LƯỢNG"
+
+msgid "SYSTEM VOLUME"
+msgstr "ÂM LƯỢNG HỆ THỐNG"
+
+msgid "MUSIC VOLUME"
+msgstr "ÂM LƯỢNG NHẠC"
+
+msgid "SHOW OVERLAY WHEN VOLUME CHANGES"
+msgstr "HIỂN THỊ LỚP PHỦ KHI ÂM LƯỢNG THAY ĐỔI"
+
+msgid "MUSIC"
+msgstr "NHẠC"
+
+msgid "FRONTEND MUSIC"
+msgstr "GIAO DIỆN ÂM NHẠC"
+
+msgid "LOCAL FILES"
+msgstr ""
+
+msgid "MUSIC SOURCE"
+msgstr ""
+
+msgid "DISPLAY SONG TITLES"
+msgstr "HIỂN THỊ TÊN BÀI HÁT"
+
+msgid "SONG TITLE DISPLAY DURATION"
+msgstr "HIỂN THỊ THỜI LƯỢNG TRÊN TÊN BÀI HÁT"
+
+msgid "ONLY PLAY SYSTEM-SPECIFIC MUSIC FOLDER"
+msgstr "CHỈ PHÁT THƯ MỤC NHẠC HỆ THỐNG CỤ THỂ"
+
+msgid "PLAY SYSTEM-SPECIFIC MUSIC"
+msgstr "PHÁT NHẠC HỆ THỐNG CỤ THỂ"
+
+msgid "LOWER MUSIC WHEN PLAYING VIDEO"
+msgstr "NHẠC NHỎ HƠN KHI PHÁT VIDEO"
+
+msgid "PLAY ONLY SONGS FROM YOUR FAVORITES PLAYLIST"
+msgstr "CHỈ PHÁT CÁC BÀI HÁT TỪ DANH SÁCH PHÁT YÊU THÍCH CỦA BẠN"
+
+msgid "SELECTION OF FAVORITE SONGS"
+msgstr "CHỌN CÁC BÀI HÁT YÊU THÍCH"
+
+msgid "SOUNDS"
+msgstr "ÂM THANH"
+
+msgid "ENABLE NAVIGATION SOUNDS"
+msgstr "BẬT ĐIỀU HƯỚNG ÂM THANH"
+
+msgid "ENABLE VIDEO PREVIEW AUDIO"
+msgstr "BẬT NGHE TRƯỚC ÂM THANH VIDEO"
+
+msgid "ACCOUNT"
+msgstr "TÀI KHOẢN"
+
+msgid "LINK ACCOUNT"
+msgstr ""
+
+msgid "THE SERVICE DID NOT ANSWER"
+msgstr ""
+
+msgid "LINKED AS"
+msgstr ""
+
+msgid "UNLINK ACCOUNT"
+msgstr ""
+
+msgid "UNLINK THIS ACCOUNT?"
+msgstr ""
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "PLAYLIST"
+msgstr ""
+
+msgid "NEXT TRACK"
+msgstr ""
+
+msgid "ALREADY CONNECTED"
+msgstr ""
+
+msgid "CONNECTED"
+msgstr "ĐÃ KẾT NỐI"
+
+#, c-format
+msgid "UNABLE TO CONNECT TO '%s'"
+msgstr ""
+
+msgid "WI-FI NETWORKS"
+msgstr ""
+
+msgid "ADD A WI-FI NETWORK"
+msgstr ""
+
+msgid "WI-FI SSID"
+msgstr "WI-FI SSID"
+
+msgid "WI-FI KEY"
+msgstr "WI-FI KEY"
+
+msgid "USE"
+msgstr ""
+
+msgid "FORGET"
+msgstr "QUÊN"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO FORGET '%s' ?"
+msgstr "BẠN CÓ CHẮC MUỐN QUÊN '%s' KHÔNG?"
+
+msgid "IP ADDRESS"
+msgstr "ĐỊA CHỈ IP"
+
+msgid "NOT CONNECTED"
+msgstr "KHÔNG KẾT NỐI"
+
+msgid "INTERNET STATUS"
+msgstr "TRẠNG THÁI MẠNG"
+
+msgid "HOSTNAME"
+msgstr "TÊN MÁY CHỦ"
+
+msgid "ENABLE WI-FI"
+msgstr "BẬT WI-FI"
+
+msgid "WI-FI COUNTRY"
+msgstr ""
+
+msgid "N/A"
+msgstr ""
+
+msgid "WI-FI ENABLED"
+msgstr "ĐÃ KÍCH HOẠT WI-FI"
+
+msgid "WI-FI CONFIGURATION ERROR"
+msgstr "LỖI CẤU HÌNH WI-FI"
+
+msgid "WIFI"
+msgstr ""
+
+msgid "ONLINE TOOLS"
+msgstr ""
+
+msgid "RETROARCH SAVE SETTINGS"
+msgstr ""
+
+msgid "DISPLAY SETTINGS"
+msgstr "CÀI ĐẶT HIỂN THỊ"
+
+msgid "DISPLAY MODE"
+msgstr ""
+
+msgid "INPUT CONTROL"
+msgstr ""
+
+msgid "JOYSTICK LED"
+msgstr ""
+
+msgid "POWER LED"
+msgstr ""
+
+msgid "BATTERYPLUS"
+msgstr ""
+
+msgid "FAN CONTROL"
+msgstr ""
+
+msgid "PERFORMANCE SETTINGS"
+msgstr ""
+
+msgid "ZRAM"
+msgstr ""
+
+msgid "ROMS SD CARD"
+msgstr ""
+
+msgid "CHOOSE SAVE BEFORE LAUNCH"
+msgstr ""
+
+msgid "Show RetroArch save state selection before launching a game."
+msgstr ""
+
+msgid "AUTO LOAD SAVE"
+msgstr ""
+
+msgid "Load quick save state automatically on game launch."
+msgstr ""
+
+msgid "AUTO SAVE STATE"
+msgstr ""
+
+msgid "Save quick save state automatically when exiting a game."
+msgstr ""
+
+msgid "ENABLE WIFI"
+msgstr ""
+
+msgid "WIFI LIST"
+msgstr ""
+
+msgid "HOTSPOT MANAGEMENT"
+msgstr ""
+
+msgid "NOT DETECTED"
+msgstr ""
+
+msgid "DETECTED"
+msgstr ""
+
+msgid "MOUNTED"
+msgstr ""
+
+msgid "NOT MOUNTED"
+msgstr ""
+
+msgid "SD CARD 2"
+msgstr ""
+
+msgid "SD1 + SD2 (DUAL)"
+msgstr ""
+
+msgid "SD2 ONLY"
+msgstr ""
+
+msgid "MAIN SD (SD1)"
+msgstr ""
+
+msgid "CURRENT MODE"
+msgstr ""
+
+msgid "ARE YOU SURE YOU WANT TO SWITCH THE ROMS SOURCE?"
+msgstr ""
+
+msgid "EMULATIONSTATION WILL RELOAD"
+msgstr ""
+
+msgid "USE MAIN SD CARD (SD1)"
+msgstr ""
+
+msgid "USE SD2 CARD ONLY"
+msgstr ""
+
+msgid "READ SD1 AND SD2 (DUAL)"
+msgstr ""
+
+msgid "SD2 CARD NOT DETECTED"
+msgstr ""
+
+msgid "MOUNTING SD2 CARD..."
+msgstr ""
+
+msgid "COULD NOT MOUNT SD2 CARD"
+msgstr ""
+
+msgid "FAILED TO PREPARE SD2 CARD"
+msgstr ""
+
+msgid "SD2 CARD IS EMPTY"
+msgstr ""
+
+msgid "FAILED TO APPLY SYSTEM CONFIG"
+msgstr ""
+
+msgid "MODE ALREADY ACTIVE"
+msgstr ""
+
+msgid "LED LIGHTING"
+msgstr ""
+
+msgid "LED EFFECT"
+msgstr ""
+
+msgid "LED BRIGHTNESS"
+msgstr "ĐỘ SÁNG LED"
+
+msgid "ZRAM SIZE"
+msgstr ""
+
+msgid "ZRAM ALGORITHM"
+msgstr ""
+
+msgid "ZRAM AUTO START"
+msgstr ""
+
+msgid "CPU MAX FREQ"
+msgstr ""
+
+msgid "CPU CORES"
+msgstr ""
+
+msgid "GPU MAX FREQ"
+msgstr ""
+
+msgid "DMC MAX FREQ"
+msgstr ""
+
+msgid "LOADER MANAGEMENT"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "EMMC LOADER"
+msgstr ""
+
+msgid "TF LOADER"
+msgstr ""
+
+msgid "UPDATE EMMC LOADER (920)"
+msgstr ""
+
+msgid "Back up the current eMMC loader before writing?"
+msgstr ""
+
+msgid "BACKUP"
+msgstr ""
+
+msgid ""
+"Confirm writing the selected loader to eMMC? A power loss during the write "
+"may brick the device."
+msgstr ""
+
+msgid "YES, WRITE"
+msgstr ""
+
+msgid "Done."
+msgstr ""
+
+msgid "NO BACKUP"
+msgstr ""
+
+msgid ""
+"Confirm writing the selected loader to eMMC WITHOUT backup? A power loss "
+"during the write may brick the device."
+msgstr ""
+
+msgid "RESTORE EMMC LOADER"
+msgstr ""
+
+msgid ""
+"Restore the eMMC loader from this backup? The current loader is backed up "
+"first. A power loss during the write may brick the device."
+msgstr ""
+
+msgid "YES, RESTORE"
+msgstr ""
+
+msgid "JOYSTICK SETTINGS"
+msgstr ""
+
+msgid "DEAD ZONE VALUE"
+msgstr ""
+
+msgid "CUSTOM DEAD ZONE"
+msgstr ""
+
+msgid "ENTER DEAD ZONE VALUE (10-1800)"
+msgstr ""
+
+msgid "VALUE OUT OF RANGE"
+msgstr ""
+
+msgid "SWAP A/B"
+msgstr ""
+
+msgid "SWAP X/Y"
+msgstr ""
+
+msgid "LINEAR TRIGGERS"
+msgstr ""
+
+msgid "JOYSTICK CALIBRATION"
+msgstr ""
+
+msgid "POWER"
+msgstr ""
+
+msgid "STATUS"
+msgstr ""
+
+msgid "MODE"
+msgstr "CHẾ ĐỘ"
+
+msgid "BATTERY INFO"
+msgstr ""
+
+msgid "ENABLE BATTERYPLUS"
+msgstr ""
+
+msgid "BATTERY MODE"
+msgstr ""
+
+msgid "BatteryPlus Mode"
+msgstr ""
+
+msgid "Driver Mode"
+msgstr ""
+
+msgid "DELETE USAGE RECORDS"
+msgstr ""
+
+msgid "DELETE ALL BATTERY USAGE RECORDS? THIS WILL RESET CALIBRATION."
+msgstr ""
+
+msgid "RECORDS DELETED. SERVICE RESTARTED."
+msgstr ""
+
+msgid "BATTERY THRESHOLD"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "GLOBAL HOTKEYS"
+msgstr ""
+
+msgid "RIGHT STICK X"
+msgstr ""
+
+msgid "RIGHT STICK Y"
+msgstr ""
+
+msgid "LEFT STICK X"
+msgstr ""
+
+msgid "LEFT STICK Y"
+msgstr ""
+
+msgid "DPAD X"
+msgstr ""
+
+msgid "DPAD Y"
+msgstr ""
+
+msgid "L3"
+msgstr ""
+
+msgid "R3"
+msgstr ""
+
+msgid "HOME"
+msgstr ""
+
+msgid "HAPPY1"
+msgstr ""
+
+msgid "R2"
+msgstr ""
+
+msgid "L2"
+msgstr ""
+
+msgid "L1"
+msgstr ""
+
+msgid "R1"
+msgstr ""
+
+msgid "HOTKEY"
+msgstr ""
+
+msgid "A"
+msgstr ""
+
+msgid "B"
+msgstr ""
+
+msgid "X"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "FAN TOGGLE"
+msgstr ""
+
+msgid "FAN SPEED"
+msgstr ""
+
+msgid "SWITCH HDMI RESOLUTION AND REBOOT?"
+msgstr ""
+
+msgid "INTERNAL PANEL"
+msgstr ""
+
+msgid "SWITCH TO INTERNAL PANEL AND REBOOT?"
+msgstr ""
+
+msgid "DISPLAY"
+msgstr ""
+
+msgid "SHOW OVERLAY WHEN BRIGHTNESS CHANGES"
+msgstr ""
+
+msgid "COLOR TEMPERATURE"
+msgstr ""
+
+msgid "PANEL CONTRAST"
+msgstr ""
+
+msgid "PANEL BLACK LEVEL"
+msgstr ""
+
+msgid "PANEL SATURATION"
+msgstr ""
+
+msgid "PANEL HUE"
+msgstr ""
+
+msgid "PANEL VERSION"
+msgstr ""
+
+msgid "PANEL ID"
+msgstr ""
+
+msgid "RESET TO DEFAULTS"
+msgstr ""
+
+msgid "QUICK ACCESS"
+msgstr "TRUY CẬP NHANH"
+
+msgid "SKIP TO THE NEXT SONG"
+msgstr "CHUYỂN ĐẾN BÀI TIẾP THEO"
+
+msgid "NOW PLAYING"
+msgstr "ĐANG PHÁT"
+
+msgid "REMOVE CURRENT SONG FROM THE FAVORITES PLAYLIST"
+msgstr "XÓA BÀI HÁT HIỆN TẠI KHỎI DANH SÁCH PHÁT YÊU THÍCH"
+
+msgid "SAVE CURRENT SONG TO THE FAVORITES PLAYLIST"
+msgstr "LƯU BÀI HÁT HIỆN TẠI VÀO DANH SÁCH PHÁT YÊU THÍCH"
+
+msgid "LAUNCH SCREENSAVER"
+msgstr "KHỞI ĐỘNG BẢO VỆ MÀN HÌNH"
+
+msgid "VIEW USER MANUAL"
+msgstr "XEM HƯỚNG DẪN SỬ DỤNG"
+
+msgid "DISABLE PLANE MODE"
+msgstr "TẮT CHẾ ĐỘ MÁY BAY"
+
+msgid "ENABLE PLANE MODE"
+msgstr "BẬT CHẾ ĐỘ MÁY BAY"
+
+msgid "RESTART EMULATIONSTATION"
+msgstr ""
+
+msgid "REALLY RESTART?"
+msgstr "KHỞI ĐỘNG LẠI?"
+
+msgid "RESTART SYSTEM"
+msgstr "KHỞI ĐỘNG LẠI"
+
+msgid "SUSPEND SYSTEM"
+msgstr "TẠM NGỪNG"
+
+msgid "REALLY SUSPEND ?"
+msgstr "TẠM NGỪNG?"
+
+msgid "SHUTDOWN SYSTEM"
+msgstr "TẮT NGUỒN"
+
+msgid "REALLY SHUTDOWN?"
+msgstr "CHẮC CHẮN TẮT NGUỒN?"
+
+msgid "FAST SHUTDOWN SYSTEM"
+msgstr "TẮT NGUỒN NHANH"
+
+msgid "Shutdown without saving metadata."
+msgstr "Tắt máy không lưu metadata."
+
+msgid "REALLY SHUTDOWN WITHOUT SAVING METADATA?"
+msgstr "TẮT MÁY, KHÔNG LƯU METADATA?"
+
+msgid "QUIT EMULATIONSTATION"
+msgstr "THOÁT TRÌNH GIẢ LẬP"
+
+msgid "REALLY QUIT?"
+msgstr "XÁC NHẬN THOÁT?"
+
+msgid "EDIT PADTOKEY PROFILE"
+msgstr "CHỈNH SỬA HỒ SƠ PADTOKEY"
+
+msgid "CREATE PADTOKEY PROFILE"
+msgstr "TẠO HỒ SƠ PADTOKEY"
+
+msgid "FORMAT DEVICE"
+msgstr "ĐỊNH DẠNG THIẾT BỊ"
+
+msgid "DEVICE TO FORMAT"
+msgstr "THIẾT BỊ ĐỂ ĐỊNH DẠNG"
+
+msgid "FILE SYSTEM"
+msgstr "TỆP HỆ THỐNG"
+
+msgid "FORMAT NOW"
+msgstr "ĐỊNH DẠNG NGAY"
+
+msgid "SELECTED OPTIONS ARE INVALID"
+msgstr "CÁC TÙY CHỌN ĐÃ CHỌN KHÔNG HỢP LỆ"
+
+msgid "ARE YOU SURE YOU WANT TO FORMAT THIS DRIVE?"
+msgstr "BẠN CÓ CHẮC CHẮN MUỐN ĐỊNH DẠNG Ổ ĐĨA NÀY KHÔNG?"
+
+msgid "SAFELY EJECT A DISK"
+msgstr ""
+
+msgid "MERGED DRIVE"
+msgstr ""
+
+msgid "NO MERGED DRIVES FOUND"
+msgstr ""
+
+msgid "EJECT"
+msgstr ""
+
+msgid "NO DRIVE SELECTED"
+msgstr ""
+
+msgid "Ejecting..."
+msgstr ""
+
+msgid "NOT PAIRED"
+msgstr ""
+
+msgid "PAIRED"
+msgstr ""
+
+msgid "PAIRED AS"
+msgstr ""
+
+msgid "ROMM"
+msgstr ""
+
+msgid "ALLOW SELF-SIGNED CERTIFICATE"
+msgstr ""
+
+msgid "Only for HTTPS servers using a certificate you created yourself."
+msgstr ""
+
+msgid "PAIR THIS DEVICE"
+msgstr ""
+
+msgid "ENTER A PAIRING CODE"
+msgstr ""
+
+msgid "LIBRARY"
+msgstr ""
+
+msgid "PAUSED"
+msgstr ""
+
+msgid "SYNCHRONIZING..."
+msgstr ""
+
+msgid "SYNC STATUS"
+msgstr ""
+
+msgid "SYNCHRONIZE NOW"
+msgstr ""
+
+msgid "ROMM SYNCHRONIZATION STARTED"
+msgstr ""
+
+msgid "ROMM SYNCHRONIZATION ALREADY RUNNING"
+msgstr ""
+
+msgid "APPLY LIBRARY CHANGES"
+msgstr ""
+
+msgid "SYSTEMS"
+msgstr "HỆ THỐNG"
+
+msgid "DOWNLOAD MISSING BIOS"
+msgstr ""
+
+msgid "MISSING BIOS FILES NOT ON ROMM"
+msgstr ""
+
+msgid "LIBRARY MANAGEMENT"
+msgstr ""
+
+msgid "Media, favorites, play time, cache"
+msgstr ""
+
+msgid "SERVER & ACCOUNT"
+msgstr ""
+
+msgid "MEDIA"
+msgstr ""
+
+msgid "SYNC FROM LIBRARY"
+msgstr ""
+
+msgid "DOWNLOAD ALONG WITH ROM"
+msgstr ""
+
+msgid "Besides the media synced from the library"
+msgstr ""
+
+msgid "IMAGE SHOWN"
+msgstr ""
+
+msgid "AUTOMATIC"
+msgstr ""
+
+msgid ""
+"Automatic: the cover, else the large cover, a screenshot, the title screen..."
+msgstr ""
+
+msgid "FAVORITES, PLAY TIME & SAVES"
+msgstr ""
+
+msgid "SYNC FAVORITES"
+msgstr ""
+
+msgid "Games in your RomM favorites are Batocera favorites."
+msgstr ""
+
+msgid "Send the play time of RomM games to RomM."
+msgstr ""
+
+msgid "Pair this device again to allow it."
+msgstr ""
+
+msgid "Refused by RomM: pair this device again."
+msgstr ""
+
+msgid "SYNC PLAY TIME"
+msgstr ""
+
+msgid "SYNC SAVES"
+msgstr ""
+
+msgid "Saves and save states follow you between devices through RomM."
+msgstr ""
+
+msgid "USED"
+msgstr ""
+
+msgid "MEDIA CACHE SIZE"
+msgstr ""
+
+msgid "CLEAN UP LOCAL CACHE"
+msgstr ""
+
+msgid "CLEANING UP..."
+msgstr ""
+
+msgid "FILES REMOVED"
+msgstr ""
+
+msgid "SPACE FREED"
+msgstr ""
+
+msgid "MAINTENANCE"
+msgstr ""
+
+msgid "FULL RESYNC"
+msgstr ""
+
+msgid "UNPAIR THIS DEVICE"
+msgstr ""
+
+msgid "ENTER THE SERVER ADDRESS FIRST."
+msgstr ""
+
+msgid "UNABLE TO REACH THE ROMM SERVER"
+msgstr ""
+
+msgid "ROMM PAIRING CODE"
+msgstr ""
+
+msgid "PAIRING..."
+msgstr ""
+
+msgid "NO ROMM GAMES YET. SYNCHRONIZE FIRST."
+msgstr ""
+
+msgid "ROMM SYSTEMS"
+msgstr ""
+
+msgid "NO SYNCHRONIZATION IN PROGRESS"
+msgstr ""
+
+msgid "CANCELLING..."
+msgstr ""
+
+msgid "SYNCHRONIZATION PAUSED"
+msgstr ""
+
+msgid "UNPAUSE SYNC"
+msgstr ""
+
+msgid "CANCEL SYNC"
+msgstr ""
+
+msgid "SYNCHRONIZATION IN PROGRESS"
+msgstr ""
+
+msgid "PAUSE SYNC"
+msgstr ""
+
+msgid "DOWNLOAD MEDIA AGAIN"
+msgstr ""
+
+msgid "A SYNCHRONIZATION IS RUNNING. TRY AGAIN WHEN IT IS OVER."
+msgstr ""
+
+msgid "SELECT AT LEAST ONE MEDIA TYPE."
+msgstr ""
+
+msgid ""
+"DOWNLOAD THE SELECTED MEDIA AGAIN FOR ALL ROMM GAMES NOT ON THIS DEVICE?"
+msgstr ""
+
+msgid "DOWNLOADING MEDIA AGAIN"
+msgstr ""
+
+msgid "NO GAME DOWNLOADED FROM ROMM ON THIS DEVICE YET."
+msgstr ""
+
+msgid "DOWNLOAD AGAIN"
+msgstr ""
+
+#, c-format
+msgid "FOR THE %d GAMES DOWNLOADED FROM ROMM?"
+msgstr ""
+
+msgid "DOWNLOADING MEDIA AGAIN IN THE BACKGROUND"
+msgstr ""
+
+msgid "NO ROMM COLLECTIONS YET. SYNCHRONIZE FIRST."
+msgstr ""
+
+msgid "ROMM COLLECTIONS"
+msgstr ""
+
+msgid "DOWNLOAD SELECTED COLLECTIONS"
+msgstr ""
+
+msgid "SELECT AT LEAST ONE COLLECTION."
+msgstr ""
+
+msgid "ALL THE GAMES OF THESE COLLECTIONS ARE ALREADY ON THIS DEVICE."
+msgstr ""
+
+msgid "DOWNLOAD"
+msgstr ""
+
+msgid "SMART COLLECTION"
+msgstr ""
+
+msgid "SERVER ADDRESS"
+msgstr ""
+
+msgid "CHANGE THE ROMM SERVER?"
+msgstr ""
+
+#, c-format
+msgid ""
+"This device will be unpaired from %s and its library removed from the game "
+"lists. Downloaded games and saves are kept."
+msgstr ""
+
+msgid "CHANGE AND PAIR"
+msgstr ""
+
+msgid "REMOVING THE PREVIOUS LIBRARY..."
+msgstr ""
+
+msgid ""
+"UNPAIR THIS DEVICE FROM ROMM?\n"
+"DOWNLOADED GAMES ARE KEPT."
+msgstr ""
+
+msgid "PAD TO KEYBOARD CONFIGURATION"
+msgstr "CHUYỂN ĐỔI PAD SANG BÀN PHÍM"
+
+msgid "SELECT ACTIONS TO CHANGE"
+msgstr "CHỌN HÀNH ĐỘNG ĐỂ THAY ĐỔI"
+
+msgid "PLAYER 1"
+msgstr "NGƯỜI CHƠI 1"
+
+msgid "PLAYER 2"
+msgstr "NGƯỜI CHƠI 2"
+
+msgid "PLAYER 3"
+msgstr "NGƯỜI CHƠI 3"
+
+msgid "PLAYER 4"
+msgstr "NGƯỜI CHƠI 4"
+
+msgid "COMBINATIONS"
+msgstr "KẾT HỢP"
+
+msgid "MOUSE CURSOR"
+msgstr "CON TRỎ CHUỘT"
+
+msgid "EMULATE MOUSE CURSOR"
+msgstr "GIẢ LẬP CON TRỎ CHUỘT"
+
+msgid "LEFT ANALOG STICK"
+msgstr "STICK ANALOG TRÁI"
+
+msgid "RIGHT ANALOG STICK"
+msgstr "STICK ANALOG PHẢI"
+
+msgid "EDIT DESCRIPTION"
+msgstr "CHỈNH SỬA MÔ TẢ"
+
+msgid "ARE YOU SURE YOU WANT TO DELETE THIS ITEM?"
+msgstr "BẠN CÓ MUỐN XOÁ MỤC NÀY KHÔNG?"
+
+msgid "DELETE MAPPING"
+msgstr "XOÁ BẢN ĐỒ PHÍM"
+
+msgid "USERNAME"
+msgstr "TÊN NGƯỜI DÙNG"
+
+msgid "PASSWORD"
+msgstr "MẬT KHẨU"
+
+msgid "HARDCORE MODE"
+msgstr "CHẾ ĐỘ KHÓ"
+
+msgid "Disable loading states, rewind and cheats for more points."
+msgstr "Vô hiệu hóa tải lại, tua lại và gian lận để có thêm điểm."
+
+msgid "LEADERBOARDS"
+msgstr "BẢNG XẾP HẠNG"
+
+msgid "Compete in high-score and best time leaderboards (requires hardcore)."
+msgstr ""
+"Cạnh tranh điểm cao và thời gian ngắn nhất trong bảng xếp hạng (yêu cầu chơi "
+"độ khó cao)."
+
+msgid "VERBOSE MODE"
+msgstr "CHẾ ĐỘ VERBOSE"
+
+msgid "Show achievement progression on game launch and other notifications."
+msgstr ""
+"Hiển thị tiến trình thành tích và các thông báo khác khi chạy trò chơi."
+
+msgid "RICH PRESENCE"
+msgstr "RICH PRESENCE"
+
+msgid "ENCORE MODE"
+msgstr "CHẾ ĐỘ ENCORE"
+
+msgid "Unlocked achievements can be earned again."
+msgstr "Mở khóa những thành tựu có thể đạt được thêm một lần nữa."
+
+msgid "AUTOMATIC SCREENSHOT"
+msgstr "TỰ ĐỘNG CHỤP ẢNH MÀN HÌNH"
+
+msgid "Automatically take a screenshot when an achievement is earned."
+msgstr "Tự động chụp ảnh màn hình khi đạt được một thành tựu."
+
+msgid "CHALLENGE INDICATORS"
+msgstr "CHALLENGE INDICATORS"
+
+msgid ""
+"Shows icons in the bottom right corner when eligible achievements can be "
+"earned."
+msgstr ""
+"Hiển thị biểu tượng ở góc dưới bên phải khi có thành tựu có thể đạt được."
+
+msgid "UNOFFICIAL ACHIEVEMENTS"
+msgstr ""
+
+msgid "Enable unlocking of unofficial achievements."
+msgstr ""
+
+msgid "RETROACHIEVEMENTS UNLOCK SOUND"
+msgstr "MỞ KHÓA ÂM THANH RETROACHIEVEMENTS"
+
+msgid "none"
+msgstr "không có"
+
+msgid "UNLOCK SOUND"
+msgstr "MỞ KHÓA ÂM THANH"
+
+msgid "SHOW RETROACHIEVEMENTS ENTRY IN MAIN MENU"
+msgstr "HIỂN THỊ RETROACHIEVEMENTS Ở MENU CHÍNH"
+
+msgid "View your RetroAchievements stats right from the main menu!"
+msgstr "Xem chỉ số RetroAchievements ngay tại menu chính!"
+
+msgid "UNABLE TO ACTIVATE RETROACHIEVEMENTS:"
+msgstr "KHÔNG THỂ KÍCH HOẠT RETROACHIEVEMENTS:"
+
+msgid "CURRENT"
+msgstr ""
+
+msgid "WIFI INTERFACE"
+msgstr ""
+
+msgid "NO WI-FI NETWORKS FOUND"
+msgstr "KHÔNG TÌM THẤY MẠNG WI-FI"
+
+msgid "INPUT MANUALLY"
+msgstr "NHẬP THỦ CÔNG"
+
+msgid "WIFI SSID"
+msgstr ""
+
+msgid "CONNECTION FAILED"
+msgstr ""
+
+msgid "HOTSPOT FAILED"
+msgstr ""
+
+msgid "CLIENTS"
+msgstr ""
+
+msgid "SET A HOTSPOT PASSWORD FIRST"
+msgstr ""
+
+msgid "ENABLE HOTSPOT"
+msgstr ""
+
+msgid "HOTSPOT SSID"
+msgstr ""
+
+msgid "NOT SET"
+msgstr ""
+
+msgid "HOTSPOT PASSWORD"
+msgstr ""
+
+msgid "ENCRYPTION"
+msgstr ""
+
+msgid "WPA2"
+msgstr ""
+
+msgid "WPA2 + WPA3"
+msgstr ""
+
+msgid "OPEN NETWORK"
+msgstr ""
+
+msgid "CONNECTED DEVICES"
+msgstr ""
+
+msgid "HOTSPOT SSID CANNOT BE EMPTY"
+msgstr ""
+
+msgid "HOTSPOT SETTINGS SAVED"
+msgstr ""
+
+msgid "HOTSPOT STARTED"
+msgstr ""
+
+msgid "HOTSPOT STOPPED"
+msgstr ""
+
+msgid "KICK CLIENT"
+msgstr ""
+
+msgid "NO CLIENTS CONNECTED"
+msgstr ""
+
+msgid "CLIENT KICKED"
+msgstr ""
+
+msgid "SEARCHING WI-FI NETWORKS"
+msgstr "TÌM KIẾM MẠNG WI-FI"
+
+msgid "STEP 2: ROTATE BOTH STICKS FULL RANGE SLOWLY"
+msgstr ""
+
+msgid "PRESS OK TO START"
+msgstr ""
+
+msgid "CALIBRATION COMPLETE!"
+msgstr ""
+
+msgid "STEP 1: KEEP BOTH STICKS COMPLETELY STILL"
+msgstr ""
+
+msgid "CENTER SAMPLING COMPLETE!"
+msgstr ""
+
+msgid "PRESS OK TO START RANGE CALIBRATION"
+msgstr ""
+
+msgid "KEYBOARDTOPADS"
+msgstr ""
+
+msgid "HOTKEYS"
+msgstr ""
+
+msgid "KEYS DEFINED BUT JOYSTICK NOT NAMED"
+msgstr ""
+
+msgid "JOYSTICK NAMED BUT NO KEYS DEFINED"
+msgstr ""
+
+msgid "UNPLUG AND REPLUG THE DEVICE TO APPLY"
+msgstr ""
+
+msgid "JOYSTICK NAME"
+msgstr ""
+
+msgid "PRESS A KEY OR WAIT 4 SECONDS TO CLEAR"
+msgstr ""
+
+msgid "OVERLAYS"
+msgstr ""
+
+msgid "BRIGHTNESS CYCLE"
+msgstr ""
+
+msgid "EXIT"
+msgstr ""
+
+msgid "PAUSE"
+msgstr ""
+
+msgid "COIN"
+msgstr ""
+
+msgid "FAST FORWARD"
+msgstr ""
+
+msgid "NEXT DISK"
+msgstr ""
+
+msgid "NEXT SLOT"
+msgstr ""
+
+msgid "PREVIOUS SLOT"
+msgstr ""
+
+msgid "RESET"
+msgstr "ĐẶT LẠI"
+
+msgid "SAVE STATE"
+msgstr ""
+
+msgid "RESTORE STATE"
+msgstr ""
+
+msgid "SCREEN LAYOUT"
+msgstr ""
+
+msgid "SCREENSHOT"
+msgstr "ẢNH MÀN HÌNH"
+
+msgid "SWAP SCREEN"
+msgstr ""
+
+msgid "TRANSLATION"
+msgstr ""
+
+msgid "VOLUME DOWN"
+msgstr ""
+
+msgid "VOLUME UP"
+msgstr ""
+
+msgid "VOLUME MUTE"
+msgstr ""
+
+msgid "START RECORDING"
+msgstr ""
+
+msgid "STOP RECORDING"
+msgstr ""
+
+msgid "KEYBOARD TOGGLE"
+msgstr ""
+
+msgid "KEY ASSIGNED TWICE"
+msgstr ""
+
+#, c-format
+msgid "%d of %d softcore points"
+msgstr "%d của %d điểm độ khó thấp"
+
+#, c-format
+msgid "%d of %d hardcore points"
+msgstr "%d của %d điểm độ khó cao"
+
+#, c-format
+msgid "%d%% (%d of %d)"
+msgstr "%d%% (%d của %d)"
+
+msgid "Softcore points"
+msgstr "Điểm độ khó thấp"
+
+msgid "Points (hardcore)"
+msgstr "Điểm (độ khó cao)"
+
+msgid "Rank"
+msgstr "Xếp hạng"
+
+msgid "VIEW DETAILS"
+msgstr "XEM CHI TIẾT"
+
+msgid "FILE BROWSER"
+msgstr "DUYỆT TỆP"
+
+msgid "PARENT FOLDER"
+msgstr "THƯ MỤC CHÍNH"
+
+msgid "SCREENSHOTS FOLDER"
+msgstr "THƯ MỤC ẢNH CHỤP MÀN HÌNH"
+
+msgid "SELECT BEZELS TO INSTALL/REMOVE"
+msgstr "CÀI/XÓA BEZELS"
+
+msgid "Points"
+msgstr "Điểm"
+
+msgid "Unlocked on"
+msgstr "Đã mở khóa vào"
+
+msgid "THIS GAME HAS NO ACHIEVEMENTS YET"
+msgstr "TRÒ CHƠI NÀY CHƯA CÓ THÀNH TÍCH"
+
+msgid "Achievements (softcore)"
+msgstr "Thành tích (softcore)"
+
+msgid "Achievements (hardcore)"
+msgstr "Thành tích (hardcore)"
+
+#, c-format
+msgid "%d%% complete"
+msgstr "%d%% hoàn thành"
+
+msgid "VIEW OPTIONS"
+msgstr "XEM LỰA CHỌN"
+
+msgid "NAVIGATION"
+msgstr "ĐIỀU HƯỚNG"
+
+msgid "OTHER FILTERS"
+msgstr "BỘ LỌC KHÁC"
+
+msgid "SELECT RANDOM GAME"
+msgstr "CHỌN TRÒ CHƠI NGẪU NHIÊN"
+
+msgid "JUMP TO GAME BEGINNING WITH THE LETTER"
+msgstr "CHUYỂN ĐẾN TRÒ CHƠI BẮT ĐẦU BẰNG CHỮ CÁI"
+
+msgid "SORT GAMES BY"
+msgstr "SẮP XẾP TRÒ CHƠI THEO"
+
+msgid "DYNAMIC COLLECTION"
+msgstr "BỘ SƯU TẬP ĐỘNG"
+
+msgid "EDIT DYNAMIC COLLECTION FILTERS"
+msgstr "CHỈNH SỬA BỘ LỌC BỘ SƯU TẬP ĐỘNG"
+
+msgid "CUSTOM COLLECTION"
+msgstr "BỘ SƯU TẬP TÙY CHỈNH"
+
+msgid "DELETE COLLECTION"
+msgstr "XÓA BỘ SƯU TẬP"
+
+msgid "COLLECTION"
+msgstr "BỘ SƯU TẬP"
+
+msgid "VIEW PAD TO KEYBOARD INFORMATION"
+msgstr "XEM THÔNG TIN PAD TO KEYBOARD"
+
+msgid "ADVANCED SYSTEM OPTIONS"
+msgstr "TÙY CHỌN HỆ THỐNG NÂNG CAO"
+
+msgid "RESET FILTERS"
+msgstr "ĐẶT LẠI BỘ LỌC"
+
+msgid "REALLY UPDATE?"
+msgstr "BẠN CÓ THỰC SỰ MUỐN CẬP NHẬP KHÔNG?"
+
+#, c-format
+msgid ""
+"YOU ARE CURRENTLY USING VERSION %s\n"
+"DO YOU WANT TO UPDATE TO VERSION %s?"
+msgstr ""
+"BẠN ĐANG Ở PHIÊN BẢN %s\n"
+"BẠN CÓ MUỐN CẬP NHẬP SANG PHIÊN BẢN %s?"
+
+#, c-format
+msgid ""
+"UNOFFICIAL SYSTEM MODIFICATIONS DETECTED.\n"
+"UPGRADING COULD BREAK YOUR SYSTEM.\n"
+"DO YOU WANT TO UPDATE TO VERSION %s?"
+msgstr ""
+"PHÁT HIỆN PHIÊN BẢN HỆ THỐNG KHÔNG CHÍNH THỨC.\n"
+"NÂNG CẤP CÓ THỂ LÀM HỎNG HỆ THỐNG CỦA BẠN.\n"
+"BẠN CÓ MUỐN CẬP NHẬT PHIÊN BẢN %s không?"
+
+msgid "NETWORK CONNECTION NEEDED"
+msgstr "CẦN KẾT NỐI MẠNG"
+
+msgid "NO UPDATE AVAILABLE"
+msgstr "KHÔNG CÓ BẢN CẬP NHẬP NÀO"
+
+#, c-format
+msgid "UPDATING %s"
+msgstr "ĐANG CẬP NHẬP %s"
+
+msgid "UPDATE IS READY"
+msgstr "BẢN CẬP NHẬP ĐÃ SẴN SÀNG"
+
+msgid "REBOOT TO APPLY"
+msgstr "KHỞI ĐỘNG LẠI ĐỂ ÁP DỤNG CÀI ĐẶT"
+
+msgid "TARGET ARCHITECTURE"
+msgstr "KIẾN TRÚC MỤC TIÊU"
+
+msgid "NETWORK REQUIRED"
+msgstr "YÊU CẦU KẾT NỐI MẠNG"
+
+msgid "INVALID PARAMETERS"
+msgstr "THÔNG SỐ KHÔNG HỢP LỆ"
+
+msgid "THE INTERNAL STORAGE CANNOT BE INSTALLED TO"
+msgstr ""
+
+msgid "THIS DISK CONTAINS ANDROID"
+msgstr ""
+
+msgid ""
+"BATOCERA WILL BE INSTALLED ALONGSIDE ANDROID, NOT REPLACE IT. THE ANDROID "
+"USERDATA PARTITION WILL BE SHRUNK AND WIPED: APPS, GAMES, PHOTOS AND ANY "
+"OTHER FILES STORED IN ANDROID WILL BE LOST. ANDROID ITSELF STAYS INSTALLED "
+"AND WILL START AS A NEWLY RESET DEVICE."
+msgstr ""
+
+msgid "BACK UP ANYTHING YOU WANT TO KEEP BEFORE CONTINUING."
+msgstr ""
+
+msgid "CONTINUE?"
+msgstr ""
+
+msgid "INSTALL TO INTERNAL STORAGE"
+msgstr ""
+
+msgid "ANDROID"
+msgstr ""
+
+msgid "ANDROID STORAGE SIZE"
+msgstr ""
+
+msgid "Android user data is erased, Batocera uses the rest."
+msgstr ""
+
+msgid "DATA"
+msgstr ""
+
+msgid "COPY FROM THE SD CARD"
+msgstr ""
+
+msgid "EVERYTHING"
+msgstr ""
+
+msgid "SETTINGS AND BIOS ONLY"
+msgstr ""
+
+msgid "NOTHING"
+msgstr ""
+
+msgid "PLUG IN THE CHARGER BEFORE INSTALLING TO THE INTERNAL STORAGE."
+msgstr ""
+
+msgid "THE SELECTED DATA DOES NOT FIT ON THE INTERNAL STORAGE."
+msgstr ""
+
+msgid "START THE INSTALL?"
+msgstr ""
+
+msgid "SAVESTATE MANAGER"
+msgstr "QUẢN LÝ ĐIỂM LƯU"
+
+msgid "QUICK SAVE"
+msgstr ""
+
+msgid "SLOT"
+msgstr "CHỖ"
+
+msgid "START FROM BEGINNING"
+msgstr ""
+
+msgid "COPY TO FREE SLOT"
+msgstr "SAO CHÉP VÀO CHỖ TRỐNG"
+
+msgid "SCRAPING DATABASE"
+msgstr "ĐANG LẤY DỮ LIỆU"
+
+msgid "SOURCE"
+msgstr "NGUỒN"
+
+msgid "SCRAPE FROM"
+msgstr "LẤY TỪ"
+
+msgid "FILTERS"
+msgstr "LỌC"
+
+msgid "GAMES TO SCRAPE FOR"
+msgstr "LẤY DỮ LIỆU CHO"
+
+msgid "GAMES MISSING ANY MEDIA"
+msgstr "NHỮNG TRÒ CHƠI THIẾU MỘT VÀI MEDIA"
+
+msgid "GAMES MISSING ALL MEDIA"
+msgstr "NHỮNG TRÒ CHƠI THIẾU TẤT CẢ MEDIA"
+
+msgid "IGNORE RECENTLY SCRAPED GAMES"
+msgstr "BỎ QUA CÁC TRÒ CHƠI ĐƯỢC LẤY DỮ LIỆU GẦN ĐÂY"
+
+msgid "LAST DAY"
+msgstr "HÔM QUA"
+
+msgid "LAST WEEK"
+msgstr "TUẦN TRƯỚC"
+
+msgid "LAST 15 DAYS"
+msgstr "15 NGÀY TRƯỚC"
+
+msgid "LAST MONTH"
+msgstr "THÁNG TRƯỚC"
+
+msgid "LAST 3 MONTHS"
+msgstr "3 THÁNG TRƯỚC"
+
+msgid "LAST YEAR"
+msgstr "NĂM TRƯỚC"
+
+msgid "SCRAPE NOW"
+msgstr "LẤY DỮ LIỆU NGAY BÂY GIỜ"
+
+msgid "IMAGE SOURCE"
+msgstr "NGUỒN HÌNH ẢNH"
+
+msgid "TITLE SCREENSHOT"
+msgstr "TIÊU ĐỀ ẢNH MÀN HÌNH"
+
+msgid "MIX V1"
+msgstr "MIX V1"
+
+msgid "MIX V2"
+msgstr "MIX V2"
+
+msgid "BOX 2D"
+msgstr "BOX 2D"
+
+msgid "BOX 3D"
+msgstr "BOX 3D"
+
+msgid "FAN ART"
+msgstr "FAN ART"
+
+msgid "BOX SOURCE"
+msgstr "NGUỒN BOX"
+
+msgid "LOGO SOURCE"
+msgstr "NGUỒN LOGO"
+
+msgid "HD WHEEL"
+msgstr ""
+
+msgid "WHEEL"
+msgstr "WHEEL"
+
+msgid "MARQUEE"
+msgstr "MARQUEE"
+
+msgid "PREFERED REGION"
+msgstr "KHU VỰC ƯU TIÊN"
+
+msgid "OVERWRITE NAMES"
+msgstr "GHI ĐÈ TÊN"
+
+msgid "OVERWRITE DESCRIPTIONS"
+msgstr "GHI ĐÈ MÔ TẢ"
+
+msgid "OVERWRITE MEDIAS"
+msgstr "GHI ĐÈ MEDIA"
+
+msgid "SCRAPE FOR"
+msgstr "LẤY DỮ LIỆU CHO"
+
+msgid "SHORT NAME"
+msgstr "TÊN NGẮN"
+
+msgid "COMMUNITY RATING"
+msgstr "ĐÁNH GIÁ CỘNG ĐỒNG"
+
+msgid "VIDEO"
+msgstr "VIDEO"
+
+msgid "BEZEL (16:9)"
+msgstr "BEZEL (16:9)"
+
+msgid "BOX BACKSIDE"
+msgstr "MẶT SAU BOX"
+
+msgid "MAP"
+msgstr "BẢN ĐỒ"
+
+msgid "MANUAL"
+msgstr "THỦ CÔNG"
+
+msgid "PADTOKEY SETTINGS"
+msgstr "CÀI ĐẶT PADTOKEY"
+
+msgid "MANUAL SCRAPE"
+msgstr ""
+
+msgid "INCLUDED SCRAPERS"
+msgstr ""
+
+msgid "SCREENSCRAPER"
+msgstr ""
+
+msgid "IGDB"
+msgstr ""
+
+msgid "CLIENT ID"
+msgstr ""
+
+msgid "CLIENT SECRET"
+msgstr ""
+
+msgid ""
+"WARNING: SOME OF YOUR SELECTED SYSTEMS DO NOT HAVE A PLATFORM SET. RESULTS "
+"MAY BE FOR DIFFERENT SYSTEMS!\n"
+"CONTINUE ANYWAY?"
+msgstr ""
+"CẢNH BÁO: MỘT SỐ HỆ THỐNG BẠN LỰA CHỌN CHƯA ĐƯỢC CÀI ĐẶT NỀN TẢNG.\n"
+"VẪN TIẾP TỤC?"
+
+msgid "SCRAPING IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "ĐANG LẤY DỮ LIỆU TRÒ CHƠI. BẠN CÓ MUỐN DỪNG LẠI KHÔNG?"
+
+#, c-format
+msgid "LINK %s ACCOUNT"
+msgstr ""
+
+msgid "STARTING THE SERVICE..."
+msgstr ""
+
+msgid "ENTER DETAILS"
+msgstr ""
+
+msgid "AND ENTER THE CODE"
+msgstr ""
+
+msgid "ACCOUNT LINKED"
+msgstr ""
+
+msgid "LINKING FAILED"
+msgstr ""
+
+msgid "DEVICE OPTIONS"
+msgstr "TÙY CHỌN THIẾT BỊ"
+
+msgid "DISCONNECT"
+msgstr "NGẮT KẾT NỐI"
+
+msgid "CONNECT"
+msgstr "KẾT NỐI"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO CONNECT TO '%s' ?"
+msgstr "BẠN CÓ CHẮC MUỐN KẾT NỐI VỚI '%s' KHÔNG?"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO DISCONNECT '%s' ?"
+msgstr "BẠN CÓ CHẮC MUỐN NGẮT KẾT NỐI '%s' KHÔNG?"
+
+msgid "PAIR A BLUETOOTH DEVICE"
+msgstr "GHÉP NỐI THIẾT BỊ BLUETOOTH"
+
+msgid "PAIR"
+msgstr "GHÉP NỐI"
+
+msgid "NO MISSING BIOS FILES"
+msgstr "KHÔNG THIẾU TỆP TIN BIOS"
+
+msgid "Installed systems"
+msgstr "Hệ thống đã cài đặt"
+
+msgid "refresh"
+msgstr "làm mới"
+
+msgid "NO MISSING BIOS"
+msgstr "KHÔNG THIẾU BIOS"
+
+msgid "CONTROLLER SETTINGS"
+msgstr "CÀI ĐẶT BỘ ĐIỀU KHIỂN"
+
+msgid "CONTROLLER & BLUETOOTH SETTINGS"
+msgstr "CÀI ĐẶT BỘ ĐIỀU KHIỂN & BLUETOOTH"
+
+msgid "CONTROLLERS PRIORITY"
+msgstr "ƯU TIÊN BỘ ĐIỀU KHIỂN"
+
+msgid "PLAYER ASSIGNMENTS"
+msgstr "NHIỆM VỤ CỦA NGƯỜI CHƠI"
+
+#, c-format
+msgid "CONTROLLER #%i"
+msgstr "BỘ ĐIỀU KHIỂN #%i"
+
+#, c-format
+msgid "P%i'S CONTROLLER"
+msgstr "BỘ ĐIỀU KHIỂN CỦA P%i"
+
+#, c-format
+msgid "GUN #%i"
+msgstr ""
+
+msgid "RED"
+msgstr "ĐỎ"
+
+msgid "ORANGE"
+msgstr ""
+
+msgid "YELLOW"
+msgstr ""
+
+msgid "GREEN"
+msgstr "XANH LÁ"
+
+msgid "CYAN"
+msgstr ""
+
+msgid "BLUE"
+msgstr "XANH DƯƠNG"
+
+msgid "PURPLE"
+msgstr ""
+
+msgid "PINK"
+msgstr ""
+
+msgid "WHITE"
+msgstr "TRẮNG"
+
+msgid "CONTROLLER MAPPING"
+msgstr "BẢN ĐỒ PHÍM"
+
+msgid ""
+"YOU ARE GOING TO MAP A CONTROLLER. MAP BASED ON THE BUTTON'S POSITION, NOT "
+"ITS PHYSICAL LABEL. IF YOU DO NOT HAVE A SPECIAL BUTTON FOR HOTKEY, USE THE "
+"SELECT BUTTON. SKIP ALL BUTTONS/STICKS YOU DO NOT HAVE BY HOLDING ANY "
+"BUTTON. PRESS THE SOUTH BUTTON TO CONFIRM WHEN DONE."
+msgstr ""
+"BẠN SẼ LẬP BẢN ĐỒ PHÍM. BẢN ĐỒ DỰA TRÊN VỊ TRÍ CỦA PHÍM, KHÔNG PHẢI NHÃN VẬT "
+"LÝ CỦA NÓ. NẾU BẠN KHÔNG CÓ PHÍM ĐẶC BIỆT CHO PHÍM NÓNG, HÃY SỬ DỤNG PHÍM "
+"CHỌN. BỎ QUA TẤT CẢ CÁC PHÍM/STICKS BẠN KHÔNG CÓ BẰNG CÁCH GIỮ PHÍM BẤT KỲ. "
+"NHẤN PHÍM HƯỚNG NAM ĐỂ XÁC NHẬN KHI HOÀN TẤT."
+
+msgid "SHOW CONTROLLER NOTIFICATIONS"
+msgstr "HIỂN THỊ THÔNG BÁO BỘ ĐIỀU KHIỂN"
+
+msgid "SHOW CONTROLLER ACTIVITY"
+msgstr "HIỂN THỊ HOẠT ĐỘNG CỦA BỘ ĐIỀU KHIỂN"
+
+msgid "SHOW CONTROLLER BATTERY LEVEL"
+msgstr "HIỂN THỊ MỨC PIN BỘ ĐIỀU KHIỂN"
+
+msgid "BEHAVIOR"
+msgstr ""
+
+msgid "JOYSTICKS HOTKEYS"
+msgstr ""
+
+msgid "RESTRICT JOYSTICKS HOTKEYS TO EXIT"
+msgstr ""
+
+msgid "TRACKBALLS AND SPINNERS"
+msgstr ""
+
+msgid "LED HARDWARE"
+msgstr "PHẦN CỨNG LED"
+
+msgid "ENABLE LED"
+msgstr ""
+
+msgid "LED MODE"
+msgstr ""
+
+msgid "STATIC"
+msgstr ""
+
+msgid "RAINBOW"
+msgstr ""
+
+msgid "CHROMA"
+msgstr ""
+
+msgid "PULSE"
+msgstr ""
+
+msgid "BATTERY"
+msgstr ""
+
+msgid "BATTERY LEVELS"
+msgstr ""
+
+msgid "EDIT BATTERY LEVELS"
+msgstr ""
+
+msgid "COLOR PRESET"
+msgstr ""
+
+msgid "NUMBER OF LEVELS"
+msgstr ""
+
+#, c-format
+msgid "LEVEL %i"
+msgstr ""
+
+msgid "FROM BATTERY LEVEL"
+msgstr ""
+
+msgid "COLOR"
+msgstr ""
+
+msgid "EFFECT"
+msgstr ""
+
+msgid "FIXED"
+msgstr ""
+
+msgid "BLINK"
+msgstr ""
+
+msgid "CHARGER PLUGGED IN"
+msgstr ""
+
+msgid "PULSE LEVEL COLOR"
+msgstr ""
+
+msgid "LEVEL COLOR"
+msgstr ""
+
+msgid "BLINKING GREEN"
+msgstr ""
+
+msgid "PULSING GREEN"
+msgstr ""
+
+msgid "WHILE CHARGING"
+msgstr ""
+
+msgid "WHEN FULL"
+msgstr ""
+
+msgid "RESET TO DEFAULT"
+msgstr ""
+
+msgid "SOUTH"
+msgstr ""
+
+msgid "EAST"
+msgstr ""
+
+msgid "NORTH"
+msgstr ""
+
+msgid "WEST"
+msgstr ""
+
+msgid "D-PAD UP"
+msgstr ""
+
+msgid "D-PAD DOWN"
+msgstr ""
+
+msgid "D-PAD LEFT"
+msgstr ""
+
+msgid "D-PAD RIGHT"
+msgstr ""
+
+msgid "LEFT SHOULDER"
+msgstr ""
+
+msgid "RIGHT SHOULDER"
+msgstr ""
+
+msgid "LEFT TRIGGER"
+msgstr ""
+
+msgid "RIGHT TRIGGER"
+msgstr ""
+
+msgid "LEFT STICK PRESS"
+msgstr ""
+
+msgid "RIGHT STICK PRESS"
+msgstr ""
+
+msgid "NO DEVICE FOUND (JAMMASD, IPAC...)"
+msgstr ""
+
+msgid "DECLARE A NEW GLOBAL HOTKEY"
+msgstr ""
+
+msgid "YOU'VE 4 SECONDS TO PRESS EXACTLY 2 TIMES THE GLOBAL HOTKEY"
+msgstr ""
+
+msgid "NO GLOBAL HOTKEY DETECTED"
+msgstr ""
+
+msgid "MORE THAN ONE GLOBAL HOTKEY DETECTED"
+msgstr ""
+
+msgid "DECLARE A NEW TRACKBALL"
+msgstr ""
+
+msgid "DECLARE A NEW SPINNER"
+msgstr ""
+
+msgid "TRACKBALLS"
+msgstr ""
+
+msgid "USER DEFINED"
+msgstr ""
+
+msgid "DO YOU WANT TO REMOVE THIS TRACKBALL"
+msgstr ""
+
+msgid "SPINNERS"
+msgstr ""
+
+msgid "DO YOU WANT TO REMOVE THIS SPINNER"
+msgstr ""
+
+msgid "YOU'VE 8 SECONDS TO MOVE THE DEVICE AS MUCH AS POSSIBLE"
+msgstr ""
+
+msgid "BORDER SIZE"
+msgstr "KÍCH CỠ VIỀN"
+
+msgid "THIN"
+msgstr "MỎNG"
+
+msgid "MEDIUM"
+msgstr "VỪA"
+
+msgid "BIG"
+msgstr "LỚN"
+
+msgid "BORDER MODE"
+msgstr "CHẾ ĐỘ VIỀN"
+
+msgid "NORMAL"
+msgstr "BÌNH THƯỜNG"
+
+msgid "IN GAME ONLY"
+msgstr "CHỈ TRONG TRÒ CHƠI"
+
+msgid "HIDDEN"
+msgstr "ẨN"
+
+msgid "BORDER COLOR"
+msgstr "MÀU VIỀN"
+
+msgid "BORDER RATIO"
+msgstr "TỶ LỆ VIỀN"
+
+msgid "CAMERA CONTRAST"
+msgstr "TƯƠNG PHẢN CAMERA"
+
+msgid "Daytime/Bright Sunlight (40)"
+msgstr "Ban ngày/Ánh nắng (40)"
+
+msgid "Default (50)"
+msgstr "Mặc định (50)"
+
+msgid "Dim Display/Evening (60)"
+msgstr "Màn hình mờ/Buổi tối (60)"
+
+msgid "CAMERA BRIGHTNESS"
+msgstr "ĐỘ SÁNG CAMERA"
+
+msgid "Daytime/Bright Sunlight (80)"
+msgstr "Ban ngày/Ánh nắng (80)"
+
+msgid "Default (100)"
+msgstr "Mặc định (100)"
+
+msgid "Dim Display/Evening (120)"
+msgstr "Màn hình mờ/Buổi tối (120)"
+
+msgid "CAMERA EXPOSURE"
+msgstr "TIẾP XÚC CAMERA"
+
+msgid "Projector/CRT (-5)"
+msgstr "Máy chiếu/CRT (-5)"
+
+msgid "Projector/CRT (-6)"
+msgstr "Máy chiếu/CRT (-6)"
+
+msgid "Default (-7)"
+msgstr "Mặc định (-7)"
+
+msgid "Other (-8)"
+msgstr "Khác (-8)"
+
+msgid "Other (-9)"
+msgstr "Khác (-9)"
+
+msgid "RECOIL"
+msgstr "GIẢM"
+
+msgid "GUN"
+msgstr "SÚNG"
+
+msgid "MACHINE GUN"
+msgstr "SÚNG MÁY"
+
+msgid "QUIET GUN"
+msgstr "SÚNG CÁCH ÂM"
+
+msgid "QUIET MACHINE GUN"
+msgstr "SÚNG MÁY CÁCH ÂM"
+
+msgid "JOYSTICK"
+msgstr "CẦN ĐIỀU KHIỂN"
+
+msgid "MOUSE ONLY"
+msgstr "CHỈ CHUỘT"
+
+msgid "HAND"
+msgstr "TAY"
+
+msgid "LEFT"
+msgstr "TRÁI"
+
+msgid "RIGHT"
+msgstr "PHẢI"
+
+msgid "GAME MEDIA"
+msgstr "GAME MEDIA"
+
+msgid "VIEW GAME MANUAL"
+msgstr "XEM HƯỚNG DẪN TRÒ CHƠI"
+
+msgid "VIEW GAME MAGAZINE"
+msgstr "XEM TẠP CHÍ TRÒ CHƠI"
+
+msgid "VIEW GAME MAP"
+msgstr "XEM BẢN ĐỒ TRÒ CHƠI"
+
+msgid "VIEW FULLSCREEN VIDEO"
+msgstr "XEM VIDEO TOÀN MÀN HÌNH"
+
+msgid "VIEW GAME MEDIA"
+msgstr "XEM GAME MEDIA"
+
+msgid "GAME"
+msgstr "TRÒ CHƠI"
+
+msgid "OPEN"
+msgstr "MỞ"
+
+msgid "START A NETPLAY GAME"
+msgstr "BẮT ĐẦU TRÒ CHƠI NETPLAY"
+
+msgid "START GAME"
+msgstr "BẮT ĐẦU TRÒ CHƠI"
+
+msgid "HOST A NETPLAY GAME"
+msgstr "TỔ CHỨC TRÒ CHƠI NETPLAY"
+
+msgid "PUBLICLY ANNOUNCE GAME"
+msgstr "PUBLICLY ANNOUNCE GAME"
+
+msgid "PLAYER PASSWORD"
+msgstr "MẬT KHẨU NGƯỜI CHƠI"
+
+msgid "VIEWER PASSWORD"
+msgstr "MẬT KHẨU NGƯỜI XEM"
+
+msgid "FIND SIMILAR GAMES..."
+msgstr "TÌM TRÒ CHƠI TƯƠNG TỰ…"
+
+msgid "DOWNLOAD FROM ROMM"
+msgstr ""
+
+msgid "GAME DOWNLOADED"
+msgstr ""
+
+msgid "DELETE ITEM"
+msgstr "XÓA MỤC"
+
+msgid "DELETE GAME"
+msgstr "XÓA TRÒ CHƠI"
+
+msgid "NFC"
+msgstr ""
+
+msgid "WRITE AN NFC TAG FOR THIS GAME"
+msgstr ""
+
+#, c-format
+msgid ""
+"IN ORDER TO WRITE THE LAUNCH COMMAND FOR\n"
+"'%s'\n"
+"PRESS THE WRITE BUTTON AND THEN PLACE AN NFC TAG ON THE WRITER"
+msgstr ""
+
+msgid "WRITE"
+msgstr ""
+
+msgid "PLACE A TAG ON THE WRITER..."
+msgstr ""
+
+msgid "THE TAG WAS WRITTEN SUCCESSFULLY"
+msgstr ""
+
+#, c-format
+msgid "REMOVE FROM %s"
+msgstr "XÓA TỪ %s"
+
+#, c-format
+msgid "ADD TO %s"
+msgstr "THÊM VÀO %s"
+
+msgid "FAVORITES"
+msgstr "ƯA THÍCH"
+
+msgid "ADD TO CUSTOM COLLECTION..."
+msgstr "THÊM VÀO BỘ SƯU TẬP TÙY CHỈNH…"
+
+msgid "ADVANCED GAME OPTIONS"
+msgstr "LỰA CHỌN TRÒ CHƠI NÂNG CAO"
+
+msgid "EDIT FOLDER METADATA"
+msgstr "CHỈNH SỬA THƯ MỤC METADATA"
+
+msgid "EDIT THIS GAME'S METADATA"
+msgstr "CHỈNH METADATA CỦA TRÒ CHƠI NÀY"
+
+msgid "ADD COMBINATION KEY"
+msgstr "THÊM PHÍM TỔ HỢP"
+
+msgid "DO NOT TURN OFF THIS DEVICE"
+msgstr ""
+
+msgid "MIGRATION IN PROGRESS"
+msgstr ""
+
+msgid "STARTING..."
+msgstr ""
+
+msgid "BATOCERA HAS BEEN INSTALLED TO THE INTERNAL STORAGE."
+msgstr ""
+
+msgid "SHUT DOWN, THEN REMOVE THE SD CARD BEFORE STARTING AGAIN."
+msgstr ""
+
+msgid "SHUT DOWN"
+msgstr ""
+
+msgid "LATER"
+msgstr ""
+
+msgid "check the system/logs directory"
+msgstr ""
+
+msgid "dim"
+msgstr "mờ"
+
+msgid "black"
+msgstr "đen"
+
+msgid "random video"
+msgstr "video ngẫu nhiên"
+
+msgid "slideshow"
+msgstr "trình chiếu"
+
+msgid "suspend"
+msgstr "trì hoãn"
+
+msgid "start & end"
+msgstr "bắt đầu & kết thúc"
+
+msgid "systems"
+msgstr "hệ thống"
+
+msgid "random"
+msgstr "ngẫu nhiên"
+
+msgid "START SCREENSAVER AFTER"
+msgstr "BẮT ĐẦU BẢO VỆ MÀN HÌNH SAU"
+
+msgid "SCREENSAVER TYPE"
+msgstr "LOẠI BẢO VỆ MÀN HÌNH"
+
+msgid "STOP MUSIC ON SCREENSAVER"
+msgstr "DỪNG NHẠC TRÊN BẢO VỆ MÀN HÌNH"
+
+msgid "RANDOM VIDEO SCREENSAVER SETTINGS"
+msgstr "CÀI ĐẶT VIDEO BẢO VỆ MÀN HÌNH NGẪU NHIÊN"
+
+msgid "VIDEO DURATION (SECS)"
+msgstr "THỜI LƯỢNG VIDEO (GIÂY)"
+
+msgid "USE OMX PLAYER FOR SCREENSAVER"
+msgstr "SỬ DỤNG OMX PLAYER CHO BẢO VỆ MÀN HÌNH"
+
+msgid "SHOW GAME INFO"
+msgstr "HIỂN THỊ THÔNG TIN TRÒ CHƠI"
+
+msgid "SHOW DATE TIME"
+msgstr ""
+
+msgid "DATE FORMAT"
+msgstr ""
+
+msgid "TIME FORMAT"
+msgstr ""
+
+msgid "USE MARQUEE AS GAME INFO"
+msgstr "SỬ DỤNG MARQUEE LÀM THÔNG TIN TRÒ CHƠI"
+
+msgid "DECORATION SET USED"
+msgstr "BỘ TRANG TRÍ ĐƯỢC SỬ DỤNG"
+
+msgid "STRETCH VIDEOS"
+msgstr "KÉO DÃN VIDEO"
+
+msgid "MUTE VIDEO AUDIO"
+msgstr "TẮT ÂM THANH VIDEO"
+
+msgid "SCREENSAVER CONTROLS"
+msgstr "ĐIỀU KHIỂN BẢO VỆ MÀN HÌNH"
+
+msgid "USE CUSTOM VIDEOS"
+msgstr "SỬ DỤNG VIDEO TÙY CHỈNH"
+
+msgid "CUSTOM VIDEO DIRECTORY"
+msgstr "THƯ MỤC VIDEO TÙY CHỈNH"
+
+msgid "USE VIDEOS IN SUBFOLDERS OF CUSTOM DIRECTORY"
+msgstr "SỬ DỤNG VIDEO TRONG THƯ MỤC CON CỦA THƯ MỤC TÙY CHỈNH"
+
+msgid "CUSTOM VIDEO FILE EXTENSIONS"
+msgstr "MỞ RỘNG TỆP TIN VIDEO TÙY CHỈNH"
+
+msgid "SLIDESHOW SCREENSAVER SETTINGS"
+msgstr "CÀI ĐẶT BẢO VỆ MÀN HÌNH TRÌNH CHIẾU"
+
+msgid "IMAGE DURATION (SECS)"
+msgstr "THỜI GIAN HÌNH (GIÂY)"
+
+msgid "STRETCH IMAGES"
+msgstr "KÉO DÃN HÌNH ẢNH"
+
+msgid "USE CUSTOM IMAGES"
+msgstr "SỬ DỤNG HÌNH ẢNH TÙY CHỈNH"
+
+msgid "CUSTOM IMAGE DIRECTORY"
+msgstr "THƯ MỤC HÌNH ẢNH TÙY CHỈNH"
+
+msgid "USE IMAGES IN SUBFOLDERS OF CUSTOM DIRECTORY"
+msgstr "SỬ DỤNG HÌNH ẢNH TRONG THƯ MỤC CON CỦA THƯ MỤC TÙY CHỈNH"
+
+msgid "CUSTOM IMAGE FILE EXTENSIONS"
+msgstr "MỞ RỘNG TẬP TIN HÌNH ẢNH TÙY CHỈNH"
+
+msgid "FILTER GAMELIST BY"
+msgstr "LỌC DANH SÁCH TRÒ CHƠI THEO"
+
+msgid "RESET ALL FILTERS"
+msgstr "ĐẶT LẠI TẤT CẢ CÁC BỘ LỌC"
+
+msgid "FIND GAMES"
+msgstr "TÌM TRÒ CHƠI"
+
+msgid "A FOLDER WITH THIS NAME ALREADY EXISTS"
+msgstr ""
+
+msgid "A FILE WITH THIS NAME ALREADY EXISTS"
+msgstr ""
+
+msgid "AUTHORIZATION REJECTED, PAIR THIS DEVICE AGAIN"
+msgstr ""
+
+msgid "DOWNLOAD FAILED"
+msgstr ""
+
+msgid "INSTALLATION FAILED"
+msgstr ""
+
+msgid "THIS GAME IS NOT AVAILABLE ON ROMM"
+msgstr ""
+
+msgid "THIS DEVICE IS NOT PAIRED WITH ROMM"
+msgstr ""
+
+msgid "UNABLE TO CREATE FOLDER"
+msgstr ""
+
+msgid "THIS GAME IS NOT IN ROMM"
+msgstr ""
+
+msgid "ROMM IS NOT CONFIGURED"
+msgstr ""
+
+msgid "LAST SYNC"
+msgstr ""
+
+msgid "ROMM LIBRARY"
+msgstr ""
+
+msgid "CANCELLED"
+msgstr ""
+
+msgid "SYNC INTERRUPTED"
+msgstr ""
+
+msgid "MEDIA DOWNLOADED AGAIN"
+msgstr ""
+
+msgid "SYNCHRONIZATION CANCELLED"
+msgstr ""
+
+msgid "NOT CONFIGURED"
+msgstr ""
+
+msgid "SERVER UNREACHABLE"
+msgstr ""
+
+msgid "INVALID SERVER RESPONSE"
+msgstr ""
+
+msgid "SYNC FAILED"
+msgstr ""
+
+msgid "SYNCHRONIZING GAMES"
+msgstr ""
+
+msgid "UPDATING GAMES"
+msgstr ""
+
+msgid "UNABLE TO WRITE THE LIBRARY CACHE"
+msgstr ""
+
+msgid "SYNC INCOMPLETE"
+msgstr ""
+
+msgid "ROMM LIBRARY UPDATED"
+msgstr ""
+
+msgid "ROMM COLLECTIONS UPDATED"
+msgstr ""
+
+msgid "DOWNLOADING MEDIA"
+msgstr ""
+
+msgid "ROMM MEDIA DOWNLOADED"
+msgstr ""
+
+msgid "AUTO SAVE"
+msgstr "TỰ ĐỘNG LƯU"
+
+msgid "Local files"
+msgstr ""
+
+msgid "DO YOU WANT TO SWITCH THE SCREEN ?"
+msgstr "BẠN CÓ MUỐN CHUYỂN MÀN HÌNH?"
+
+msgid "INVALID CONTENT"
+msgstr "NỘI DUNG KHÔNG HỢP LỆ"
+
+msgid ""
+"A valid account is required. Please register an account on https://"
+"retroachievements.org"
+msgstr ""
+"Cần có một tài khoản hợp lệ. Hãy đăng ký một tài khoản trên https://"
+"retroachievements.org"
+
+msgid "GENRE"
+msgstr "THỂ LOẠI"
+
+msgid "TAG"
+msgstr ""
+
+msgid "FAMILY"
+msgstr "GIA ĐÌNH"
+
+msgid "PLAYERS"
+msgstr "NGƯỜI CHƠI"
+
+msgid "PUBLISHER/DEVELOPER"
+msgstr "NHÀ SẢN XUẤT/NGƯỜI PHÁT TRIỂN"
+
+msgid "RATING"
+msgstr "XẾP HẠNG"
+
+msgid "YEAR"
+msgstr "NĂM"
+
+msgid "REGION"
+msgstr "KHU VỰC"
+
+msgid "KIDGAME"
+msgstr "TRÒ CHƠI TRẺ EM"
+
+msgid "ALREADY PLAYED"
+msgstr "ĐÃ CHƠI"
+
+msgid "HAS ACHIEVEMENTS"
+msgstr "CÓ THÀNH TÍCH"
+
+msgid "VERTICAL"
+msgstr "CHIỀU DỌC"
+
+msgid "LIGHTGUN"
+msgstr "SÚNG NHẸ"
+
+msgid "STEERING WHEEL"
+msgstr "VÔ LĂNG"
+
+msgid "TRACKBALL"
+msgstr "BI LĂN"
+
+msgid "SPINNER"
+msgstr "XOAY"
+
+msgid "DOWNLOADED"
+msgstr ""
+
+msgid "HAVING MEDIAS"
+msgstr "CÓ PHƯƠNG TIỆN"
+
+msgid "MISSING MEDIAS"
+msgstr "THIẾU PHƯƠNG TIỆN"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "this game's name"
+msgstr "tên của trò chơi này"
+
+msgid "Description"
+msgstr "Mô tả"
+
+msgid "this game's description"
+msgstr "mô tả của trò chơi này"
+
+msgid "enter game genre"
+msgstr "nhập thể loại trò chơi"
+
+msgid "Tags"
+msgstr ""
+
+msgid "tags"
+msgstr ""
+
+msgid "Sort name"
+msgstr ""
+
+msgid "enter game sort name"
+msgstr ""
+
+msgid "emulator"
+msgstr "giả lập"
+
+msgid "core"
+msgstr "nhân"
+
+msgid "Image"
+msgstr "Hình ảnh"
+
+msgid "enter path to image"
+msgstr "nhập đường dẫn tới Hình ảnh"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "enter path to video"
+msgstr "nhập đường dẫn đến Video"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "enter path to logo"
+msgstr "nhập đường dẫn đến Logo"
+
+msgid "Box"
+msgstr "Hộp"
+
+msgid "enter path to box"
+msgstr "nhập đường dẫn đến Hộp"
+
+msgid "Fan art"
+msgstr "Fan art"
+
+msgid "enter path to fan art"
+msgstr "nhập đường dẫn đến Fan art"
+
+msgid "Title shot"
+msgstr "Hình tiêu đề"
+
+msgid "enter path to title shot"
+msgstr "nhập đường dẫn đến Hình tiêu đề"
+
+msgid "Manual"
+msgstr "Hướng dẫn sử dụng"
+
+msgid "enter path to manual"
+msgstr "nhập đường dẫn đến hướng dẫn sử dụng"
+
+msgid "Magazine"
+msgstr "Tạp chí"
+
+msgid "enter path to magazine"
+msgstr "nhập đường dẫn đến tạp chí"
+
+msgid "Map"
+msgstr "Bản đồ"
+
+msgid "enter path to map"
+msgstr "nhập đường dẫn đến bản đồ"
+
+msgid "Bezel (16:9)"
+msgstr "Viền (16:9)"
+
+msgid "enter path to bezel (16:9)"
+msgstr "nhập đường dẫn đến viền (16:9)"
+
+msgid "Cartridge"
+msgstr "Băng trò chơi"
+
+msgid "enter path to cartridge"
+msgstr "nhập đường dẫn đến băng trò chơi"
+
+msgid "Alt BoxArt"
+msgstr "Hình hộp thay thế"
+
+msgid "enter path to alt boxart"
+msgstr "nhập đường dẫn đến hình hộp thay thế"
+
+msgid "Box backside"
+msgstr "Mặt sau hộp"
+
+msgid "enter path to box background"
+msgstr "nhập đường dẫn đến mặt sau hộp"
+
+msgid "Wheel"
+msgstr "Vòng quay"
+
+msgid "enter path to wheel"
+msgstr "nhập đường dẫn đến vòng quay"
+
+msgid "Mix"
+msgstr "Kết hợp"
+
+msgid "enter path to mix"
+msgstr "nhập đường dẫn đến kết hợp"
+
+msgid "enter rating"
+msgstr "nhập đánh giá"
+
+msgid "Release date"
+msgstr "Ngày phát hành"
+
+msgid "enter release date"
+msgstr "nhập ngày phát hành"
+
+msgid "this game's developer"
+msgstr "nhà phát triển trò chơi này"
+
+msgid "this game's publisher"
+msgstr "nhà xuất bản trò chơi này"
+
+msgid "Game family"
+msgstr "Trò chơi cho gia đình"
+
+msgid "this game's game family"
+msgstr "trò chơi cho gia đình này"
+
+msgid "Genres"
+msgstr "Thể loại"
+
+msgid "enter game genres"
+msgstr "nhập thể loại trò chơi"
+
+msgid "Arcade system"
+msgstr "Hệ thống Arcade"
+
+msgid "this game's arcade system"
+msgstr "hệ thống arcade của trò chơi này"
+
+msgid "this game's number of players"
+msgstr "số người chơi của trò chơi này"
+
+msgid "enter favorite"
+msgstr "nhập ưa thích"
+
+msgid "Hidden"
+msgstr "Ẩn"
+
+msgid "enter hidden"
+msgstr "nhập ẩn"
+
+msgid "Kidgame"
+msgstr "Trò chơi cho trẻ em"
+
+msgid "enter kidgame"
+msgstr "nhập trò chơi cho trẻ em"
+
+msgid "Play count"
+msgstr "Lượt chơi"
+
+msgid "enter number of times played"
+msgstr "nhập số lần chơi"
+
+msgid "enter last played date"
+msgstr "nhập ngày chơi mới nhất"
+
+msgid "Crc32"
+msgstr "Crc32"
+
+msgid "Crc32 checksum"
+msgstr "Kiểm tra Crc32"
+
+msgid "Md5"
+msgstr "Md5"
+
+msgid "Md5 checksum"
+msgstr "Kiểm tra Md5"
+
+msgid "how long the game has been played in total (seconds)"
+msgstr "tổng thời gian chơi (giây)"
+
+msgid "Languages"
+msgstr "Ngôn ngữ"
+
+msgid "this game's languages"
+msgstr "ngôn ngữ của trò chơi này"
+
+msgid "Region"
+msgstr "Khu vực"
+
+msgid "this game's region"
+msgstr "khu vực của trò chơi này"
+
+msgid "Cheevos Hash"
+msgstr "Cheevos Hash"
+
+msgid "Cheevos checksum"
+msgstr "Kiểm tra Cheevos"
+
+msgid "Cheevos Game ID"
+msgstr "Cheevos Game ID"
+
+msgid "Screenscraper Game ID"
+msgstr "Screenscraper Game ID"
+
+msgid "MultiDisk"
+msgstr ""
+
+#, c-format
+msgid "%s connected"
+msgstr "%s đã kết nối"
+
+#, c-format
+msgid "%s disconnected"
+msgstr "%s đã ngắt kết nối"
+
+msgid "MOVE CURSOR"
+msgstr "DI CHUYỂN CON TRỎ"
+
+msgid "EDIT"
+msgstr "CHỈNH SỬA"
+
+msgid "ENABLED"
+msgstr "BẬT"
+
+msgid "CHANGE"
+msgstr "THAY ĐỔI"
+
+msgid "WORKING..."
+msgstr "ĐANG LÀM VIỆC…"
+
+msgid "accept"
+msgstr "chấp nhận"
+
+msgid "SELECT ALL"
+msgstr "CHỌN TẤT CẢ"
+
+msgid "select all"
+msgstr "chọn tất cả"
+
+msgid "SELECT NONE"
+msgstr "KHÔNG CHỌN"
+
+msgid "select none"
+msgstr "không chọn"
+
+#, c-format
+msgid "%d d"
+msgstr "%d ngày"
+
+#, c-format
+msgid "%d h"
+msgstr "%d giờ"
+
+#, c-format
+msgid "%d mn"
+msgstr "%d phút"
+
+#, c-format
+msgid "%d sec"
+msgstr "%d giây"
+
+msgid "SHIFTS FOR UPPER, LOWER, AND SPECIAL"
+msgstr "SHIFT ĐỂ VIẾT HOA, THƯỜNG, VÀ ĐẶC BIỆT"
+
+msgid "ALT GR"
+msgstr "ALT GR"
+
+msgid "SHIFT"
+msgstr "SHIFT"
+
+msgid "SPACE"
+msgstr "KHOẢNG TRẮNG"
+
+msgid "CONFIGURING"
+msgstr "CẤU HÌNH"
+
+msgid "KEYBOARD"
+msgstr "BÀN PHÍM"
+
+msgid "CEC"
+msgstr "CEC"
+
+#, c-format
+msgid "GAMEPAD %i"
+msgstr "GAMEPAD %i"
+
+msgid "HOLD ANY BUTTON TO SKIP"
+msgstr "GIỮ BẤT KỲ NÚT NÀO ĐỂ BỎ QUA"
+
+msgid "-NOT DEFINED-"
+msgstr "-KHÔNG XÁC ĐỊNH-"
+
+msgid ""
+"NO HOTKEY BUTTON HAS BEEN ASSIGNED. THIS IS REQUIRED FOR EXITING GAMES WITH "
+"A CONTROLLER. DO YOU WANT TO USE THE SELECT BUTTON AS YOUR HOTKEY?"
+msgstr ""
+"KHÔNG CÓ PHÍM NÓNG NÀO ĐƯỢC GÁN. ĐIỀU NÀY BẮT BUỘC ĐỂ THOÁT TRÒ CHƠI BẰNG BỘ "
+"ĐIỀU KHIỂN. BẠN CÓ MUỐN SỬ DỤNG NÚT CHỌN LÀM PHÍM NÓNG KHÔNG?"
+
+msgid "SET SELECT AS HOTKEY"
+msgstr "ĐẶT NÚT CHỌN LÀM PHÍM NÓNG"
+
+msgid "DO NOT ASSIGN HOTKEY"
+msgstr "KHÔNG GÁN PHÍM NÓNG"
+
+msgid "PRESS ANYTHING"
+msgstr "NHẤN PHÍM BẤT KỲ"
+
+msgid "ALREADY TAKEN"
+msgstr "ĐÃ ĐƯỢC CHỌN"
+
+msgid "WELCOME"
+msgstr "CHÀO MỪNG"
+
+msgid "NO GAMEPADS DETECTED"
+msgstr "KHÔNG PHÁT HIỆN GAMEPAD NÀO"
+
+msgid "HOLD A BUTTON ON YOUR DEVICE TO CONFIGURE IT."
+msgstr "GIỮ NÚT A TRÊN THIẾT BỊ CỦA BẠN ĐỂ CẤU HÌNH NÓ."
+
+msgid "PRESS ESC TO CANCEL."
+msgstr "NHẤN ESC ĐỂ HỦY."
+
+msgid "PRESS ESC OR A HOTKEY TO CANCEL."
+msgstr "NHẤN ESC HOẶC PHÍM NÓNG A ĐỂ HỦY."
+
+msgid "DISCARD CHANGES"
+msgstr "HỦY THAY ĐỔI"
+
+msgid ""
+"CALIBRATING GUN\n"
+"Fire on targets to calibrate"
+msgstr ""
+"HIỆU CHỈNH SÚNG\n"
+"Bắn vào mục tiêu để hiệu chỉnh"
+
+msgid "Reloaded the games list..."
+msgstr ""
+
+msgid "GAME DRIVE DETECTED"
+msgstr ""
+
+msgid "DEVICE"
+msgstr ""
+
+msgid "MODEL"
+msgstr ""
+
+msgid "SIZE"
+msgstr ""
+
+msgid "MOUNT"
+msgstr ""
+
+msgid "Merge games from this drive partition now?"
+msgstr ""
+
+msgid "(This will also apply on future boots)"
+msgstr ""
+
+msgid "Merge requested... Please wait."
+msgstr ""
+
+msgid "MERGE FAILED"
+msgstr ""
+
+msgid "Please check the logs."
+msgstr ""
+
+msgid "NO, IGNORE THIS TIME"
+msgstr ""
+
+msgid "NO, IGNORE FOREVER"
+msgstr ""
+
+msgid "Adding drive to ignore list..."
+msgstr ""
+
+msgid "YES, MERGE DRIVE"
+msgstr ""
+
+msgid "NEW DRIVE DETECTED"
+msgstr ""
+
+msgid "Format and prepare this drive for game storage?"
+msgstr ""
+
+msgid "(ALL EXISTING DATA WILL BE ERASED)"
+msgstr ""
+
+msgid "Starting format process..."
+msgstr ""
+
+msgid "FORMAT FAILED"
+msgstr ""
+
+msgid "YES, FORMAT & MERGE"
+msgstr ""
+
+msgid "NO, IGNORE"
+msgstr ""
+
+msgid "SCREEN READER ENABLED"
+msgstr "BẬT TRÌNH ĐỌC MÀN HÌNH"
+
+msgid "SCREEN READER DISABLED"
+msgstr "TẮT TRÌNH ĐỌC MÀN HÌNH"
+
+#, c-format
+msgid "%s IS OFFLINE"
+msgstr ""
+
+#, c-format
+msgid "%s : NOTHING TO PLAY IN THIS PLAYLIST"
+msgstr ""
+
+#, c-format
+msgid "%s IS NOT ANSWERING"
+msgstr ""
+
+#~ msgid "START NEW GAME"
+#~ msgstr "BẮT ĐẦU TRÒ CHƠI MỚI"
+
+#~ msgid "START NEW AUTO SAVE"
+#~ msgstr "BẮT ĐẦU MỚI TỰ ĐỘNG LƯU"
+
+#~ msgid "Also turns on the emulator's native FPS counter, if available."
+#~ msgstr "Đồng thời hiển thị bộ đếm FPS của trình mô phỏng nếu có."
+
+#~ msgid "STOP LAUNCHING THIS GAME AT STARTUP"
+#~ msgstr "DỪNG CHẠY TRÒ CHƠI NÀY KHI KHỞI ĐỘNG"
+
+#~ msgid "ENABLE PUBLIC WEB API ACCESS"
+#~ msgstr "BẬT TRUY CẬP API WEB PUBLIC"
+
+#, c-format
+#~ msgid "Allow public web access API using %s"
+#~ msgstr "Cho phép truy cập public web Api thông qua %s"
+
+#~ msgid "FIND ALL GAMES WITH NETPLAY/ACHIEVEMENTS"
+#~ msgstr "TÌM TẤT CẢ NHỮNG TRÒ CHƠI CÓ NETPLAY/THÀNH TỰU"
+
+#~ msgid "MENU FONT SCALE"
+#~ msgstr "MENU TỶ LỆ PHÔNG CHỮ"
+
+#~ msgid "FONT SCALE"
+#~ msgstr "TỶ LỆ PHÔNG CHỮ"
+
+#~ msgid "THEME FONT SCALE"
+#~ msgstr "GIAO DIỆN TỶ LỆ PHÔNG CHỮ"
+
+#~ msgid "FULL SCREEN MENUS"
+#~ msgstr "GIAO DIỆN TOÀN MÀN HÌNH"
+
+#~ msgid "FORCE SMALL SCREEN THEMING"
+#~ msgstr "FORCE SMALL SCREEN THEMING"
+
+#~ msgid ""
+#~ "Switches to short-press North for Savestates & long-press South button "
+#~ "for Game Options"
+#~ msgstr ""
+#~ "Chuyển đổi thành giữ ngắn phím Bắc để truy cập Lưu game và giữ dài phím "
+#~ "Nam để truy cập Tùy chọn game"
+
+#~ msgid "GUN MOVE TOLERENCE"
+#~ msgstr "GUN MOVE TOLERENCE"
+
+#~ msgid "KODI SETTINGS"
+#~ msgstr "CÀI ĐẶT KODI"
+
+#~ msgid "ENABLE KODI"
+#~ msgstr "KÍCH HOẠT KODI"
+
+#~ msgid "LAUNCH KODI AT BOOT"
+#~ msgstr "KHỞI CHẠY KODI KHI KHỞI ĐỘNG MÁY"
+
+#~ msgid "SHOW SAVESTATE ICON"
+#~ msgstr "HIỂN THỊ BIỂU TƯỢNG ĐIỂM LƯU"
+
+#~ msgid "SHOW RETROACHIEVEMENTS ICON"
+#~ msgstr "HIỂN THỊ BIỂU TƯỢNG RETROACHIEVEMENTS"
+
+#~ msgid "SHOW GUN ICON"
+#~ msgstr "HIỂN THỊ BIỂU TƯỢNG SÚNG"
+
+#~ msgid "SHOW WHEEL ICON"
+#~ msgstr "HIỂN THỊ BIỂU TƯỢNG BÁNH XE"
+
+#~ msgid "SHOW TRACKBALL ICON"
+#~ msgstr "HIỂN THỊ BIỂU TƯỢNG BI LĂN"
+
+#~ msgid "SHOW SPINNER ICON"
+#~ msgstr "HIỂN THỊ BIỂU TƯỢNG XOAY"
+
+#~ msgid "LAUNCH THIS GAME AT STARTUP"
+#~ msgstr "KHỞI CHẠY TRÒ CHƠI NÀY KHI KHỞI ĐỘNG"
+
+#~ msgid "DRAW GUN CROSSHAIR"
+#~ msgstr "Hiện tâm súng"
+
+#~ msgid "SINDEN GUN SETTINGS"
+#~ msgstr "CÀI ĐẶT SÚNG SINDEN"
+
+#~ msgid "WIIMOTE GUN SETTINGS"
+#~ msgstr "CÀI ĐẶT SÚNG WIIMOTE"
+
+#~ msgid "STEAMDECK MOUSE/GUN SETTINGS"
+#~ msgstr "CÀI ĐẶT CHUỘT/SÚNG STEAMDECK"
+
+#~ msgid "BLUETOOTH"
+#~ msgstr "BLUETOOTH"
+
+#~ msgid "ENABLE BLUETOOTH"
+#~ msgstr "BẬT BLUETOOTH"
+
+#~ msgid "PAIR BLUETOOTH PADS AUTOMATICALLY"
+#~ msgstr "KẾT NỐI BLUETOOTH PADS TỰ ĐỘNG"
+
+#~ msgid "PAIR A BLUETOOTH DEVICE MANUALLY"
+#~ msgstr "KẾT NỐI THIẾT BỊ BLUETOOTH THỦ CÔNG"
+
+#~ msgid "default"
+#~ msgstr "mặc định"
+
+#~ msgid "RETROARCH MENU DRIVER"
+#~ msgstr "RETROARCH MENU DRIVER"
+
+#~ msgid "AUTO SAVE/LOAD ON GAME LAUNCH"
+#~ msgstr "TỰ ĐỘNG LƯU/NẠP KHI KHỞI ĐỘNG TRÒ CHƠI"
+
+#~ msgid "SHOW CONTROLLER OVERLAYS"
+#~ msgstr "HIỂN LỚP PHỦ BỘ ĐIỀU KHIỂN"
+
+#~ msgid "CUSTOM .PNG IMAGE"
+#~ msgstr "ẢNH .PNG TÙY CHỈNH"
+
+#~ msgid "OVERLAY CORNER"
+#~ msgstr "GÓC PHỦ"
+
+#~ msgid "COLORIZATION"
+#~ msgstr "MÀU SẮC"
+
+#~ msgid "FULL BOOT"
+#~ msgstr "FULL BOOT"
+
+#~ msgid "EMULATED WIIMOTES"
+#~ msgstr "MÔ PHỎNG WIIMOTES"
+
+#~ msgid "CHANGE SCREEN LAYOUT"
+#~ msgstr "THAY ĐỔI BỐ CỤC MÀN HÌNH"
+
+#~ msgid "LARGE SCREEN"
+#~ msgstr "MÀN HÌNH LỚN"
+
+#~ msgid "SIDE BY SIDE"
+#~ msgstr "BÊN CẠNH"
+
+#~ msgid "INTERNAL RESOLUTION"
+#~ msgstr "INTERNAL RESOLUTION"
+
+#~ msgid "CURRENT CORE IS NOT COMPATIBLE"
+#~ msgstr "LÕI HIỆN TẠI KHÔNG TƯƠNG THÍCH"
+
+#~ msgid "COMPATIBLE CORE(S)"
+#~ msgstr "CÁC LÕI TƯƠNG THÍCH"
+
+#~ msgid "VIEW THIS GAME'S ACHIEVEMENTS"
+#~ msgstr "XEM THÀNH TÍCH CỦA TRÒ CHƠI NÀY"
+
+#, c-format
+#~ msgid "%i SELECTED"
+#~ msgid_plural "%i SELECTED"
+#~ msgstr[0] "ĐÃ CHỌN %i"
+
+#, c-format
+#~ msgid "%d year ago"
+#~ msgid_plural "%d years ago"
+#~ msgstr[0] "%d năm trước"
+
+#, c-format
+#~ msgid "%d day ago"
+#~ msgid_plural "%d days ago"
+#~ msgstr[0] "%d ngày trước"
+
+#, c-format
+#~ msgid "%d hour ago"
+#~ msgid_plural "%d hours ago"
+#~ msgstr[0] "%d giờ trước"
+
+#, c-format
+#~ msgid "%d minute ago"
+#~ msgid_plural "%d minutes ago"
+#~ msgstr[0] "%d phút trước"
+
+#, c-format
+#~ msgid "%d second ago"
+#~ msgid_plural "%d seconds ago"
+#~ msgstr[0] "%d giây trước"
+
+#~ msgctxt "joystick"
+#~ msgid "NORTH"
+#~ msgstr "BẮC"
+
+#~ msgctxt "joystick"
+#~ msgid "SOUTH"
+#~ msgstr "NAM"
+
+#~ msgctxt "joystick"
+#~ msgid "EAST"
+#~ msgstr "ĐÔNG"
+
+#~ msgctxt "joystick"
+#~ msgid "WEST"
+#~ msgstr "TÂY"
+
+#~ msgctxt "joystick"
+#~ msgid "START"
+#~ msgstr "BẮT ĐẦU"
+
+#~ msgctxt "joystick"
+#~ msgid "SELECT"
+#~ msgstr "CHỌN"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD UP"
+#~ msgstr "D-PAD TRÊN"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD DOWN"
+#~ msgstr "D-PAD DƯỚI"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD LEFT"
+#~ msgstr "D-PAD TRÁI"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD RIGHT"
+#~ msgstr "D-PAD PHẢI"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG UP"
+#~ msgstr "ANALOG TRÁI TRÊN"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG DOWN"
+#~ msgstr "ANALOG TRÁI DƯỚI"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG LEFT"
+#~ msgstr "ANALOG TRÁI TRÁI"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG RIGHT"
+#~ msgstr "ANALOG TRÁI PHẢI"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG UP"
+#~ msgstr "ANALOG PHẢI TRÊN"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG DOWN"
+#~ msgstr "ANALOG PHẢI DƯỚI"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG LEFT"
+#~ msgstr "ANALOG PHẢI TRÁI"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG RIGHT"
+#~ msgstr "ANALOG PHẢI PHẢI"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT SHOULDER"
+#~ msgstr "VAI TRÁI"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT SHOULDER"
+#~ msgstr "VAI PHẢI"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT TRIGGER"
+#~ msgstr "NÚT BẤM TRÁI"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT TRIGGER"
+#~ msgstr "NÚT BẤM PHẢI"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT STICK PRESS"
+#~ msgstr "NHẤN STICK TRÁI"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT STICK PRESS"
+#~ msgstr "NHẤN STICK PHẢI"
+
+#~ msgctxt "joystick"
+#~ msgid "HOTKEY"
+#~ msgstr "PHÍM NÓNG"
+
+#, c-format
+#~ msgid "HOLD FOR %iS TO SKIP"
+#~ msgid_plural "HOLD FOR %iS TO SKIP"
+#~ msgstr[0] "GIỮ %i ĐỂ BỎ QUA"
+
+#, c-format
+#~ msgid "%i GAMEPAD DETECTED"
+#~ msgid_plural "%i GAMEPADS DETECTED"
+#~ msgstr[0] "ĐÃ PHÁT HIỆN %i GAMEPAD"
+
+#, c-format
+#~ msgid "%i COLLECTION"
+#~ msgid_plural "%i COLLECTIONS"
+#~ msgstr[0] "%i BỘ SƯU TẬP"
+
+#, c-format
+#~ msgid "%i ITEM"
+#~ msgid_plural "%i ITEMS"
+#~ msgstr[0] "%i MỤC"
+
+#, c-format
+#~ msgid "%i GAME"
+#~ msgid_plural "%i GAMES"
+#~ msgstr[0] "%i TRÒ CHƠI"
+
+#, c-format
+#~ msgid "This folder contains %i game, including: %s"
+#~ msgid_plural "This folder contains %i games, including: %s"
+#~ msgstr[0] "Thư mục này chứa %i trò chơi, bao gồm: %s"
+
+#, c-format
+#~ msgid "This collection contains %i game: %s"
+#~ msgid_plural "This collection contains %i games, including: %s"
+#~ msgstr[0] "Bộ sưu tập này chứa %i trò chơi: %s"
+
+#~ msgctxt "game_options"
+#~ msgid "SHARP-BILINEAR-SIMPLE"
+#~ msgstr "SHARP-BILINEAR-SIMPLE"
+
+#~ msgctxt "game_options"
+#~ msgid "SCANLINES"
+#~ msgstr "SCANLINES"
+
+#~ msgctxt "game_options"
+#~ msgid "RETRO"
+#~ msgstr "RETRO"
+
+#~ msgctxt "game_options"
+#~ msgid "ENHANCED"
+#~ msgstr "ENHANCED"
+
+#~ msgctxt "game_options"
+#~ msgid "CURVATURE"
+#~ msgstr "CURVATURE"
+
+#~ msgctxt "game_options"
+#~ msgid "ZFAST"
+#~ msgstr "ZFAST"
+
+#~ msgctxt "game_options"
+#~ msgid "FLATTEN-GLOW"
+#~ msgstr "FLATTEN-GLOW"
+
+#~ msgctxt "game_options"
+#~ msgid "RGA SCALING"
+#~ msgstr "RGA SCALING"
+
+#~ msgid "up/down"
+#~ msgstr "lên/xuống"
+
+#~ msgid ""
+#~ "Load latest savestate on game launch and savestate when exiting game."
+#~ msgstr ""
+#~ "Nạp trạng thái lưu mới nhất khi khởi chạy trò chơi và lưu khi thoát khỏi "
+#~ "trò chơi."
+
+#~ msgid "FANART"
+#~ msgstr "FANART"
+
+#~ msgid "BUILD IMAGE CACHE"
+#~ msgstr "TẠO BỘ NHỚ ĐỆM CHO HÌNH ẢNH"
+
+#~ msgid "Building image cache"
+#~ msgstr "Đang tạo bộ nhớ đệm cho hình ảnh"
+
+#~ msgid "BY HARDWARE TYPE"
+#~ msgstr "THEO LOẠI PHẦN CỨNG"
+
+#~ msgid "SCRAPER SETTINGS"
+#~ msgstr "CÀI ĐẶT LẤY DỮ LIỆU"
+
+#~ msgid "THE USER INTERFACE MODE IS NOW UNLOCKED"
+#~ msgstr "ĐÃ MỞ KHÓA GIAO DIỆN NGƯỜI DÙNG"
+
+#~ msgid "SHOW NETPLAY OPTIONS WHEN LAUNCHING GAME"
+#~ msgstr "HIỂN THỊ TUỲ CHỌN NETPLAY KHI KHỞI CHẠY TRÒ CHƠI"
+
+#~ msgid "Allows choice of online, offline, or joining another game."
+#~ msgstr "Cho phép chọn trực tuyến, ngoại tuyến, hoặc tham gia trò chơi khác."
+
+#~ msgid "Select a game lobby to create or join"
+#~ msgstr "Chọn một sảnh trò chơi để tạo hoặc tham gia"
+
+#~ msgid "PLAY ONLINE AS HOST"
+#~ msgstr "CHƠI TRỰC TUYẾN NHƯ CHỦ PHÒNG"
+
+#~ msgid "PLAY OFFLINE"
+#~ msgstr "CHƠI NGOẠI TUYẾN"
+
+#~ msgid "JOIN EXISTING GAME"
+#~ msgstr "THAM GIA TRÒ CHƠI HIỆN CÓ"
+
+#~ msgid "MATRIX"
+#~ msgstr "MA TRẬN"
+
+#~ msgid "rgb dmd order"
+#~ msgstr "rgb dmd order"
+
+#~ msgid "SAVING METADATAS. PLEASE WAIT..."
+#~ msgstr "ĐANG LƯU SIÊU DỮ LIỆU. VUI LÒNG CHỜ…"
+
+#~ msgid "FORGET A BLUETOOTH DEVICE"
+#~ msgstr "QUÊN THIẾT BỊ BLUETOOTH"
+
+#~ msgid "model"
+#~ msgstr "Model"

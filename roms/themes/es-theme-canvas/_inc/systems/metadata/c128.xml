@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Commodore 128</systemName>
+      <systemDescription>The Commodore 128 is an 8-bit home computer released in 1985. It is capable of running C64 software and CP/M, and features 128 KB of RAM and a 80-column VDC display.</systemDescription>
+      <systemManufacturer>Commodore</systemManufacturer>
+      <systemReleaseYear>1985</systemReleaseYear>
+      <systemReleaseDate>1985-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 1985</systemReleaseDateFormated>
+      <systemHardwareType>Computer</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>1E40AF</systemColor>
+      <systemColorPalette1>60A5FA</systemColorPalette1>
+      <systemColorPalette2>F87171</systemColorPalette2>
+      <systemColorPalette3>0F172A</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

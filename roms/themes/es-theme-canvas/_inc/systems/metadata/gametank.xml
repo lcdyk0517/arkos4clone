@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>GameTank</systemName>
+      <systemDescription>GameTank is an open-source 8-bit game console designed by the GameTank community, featuring a custom GPU and cartridge system for homebrew games.</systemDescription>
+      <systemManufacturer>GameTank Team</systemManufacturer>
+      <systemReleaseYear>2022</systemReleaseYear>
+      <systemReleaseDate>2022-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2022</systemReleaseDateFormated>
+      <systemHardwareType>Console</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>0E9F6E</systemColor>
+      <systemColorPalette1>34D399</systemColorPalette1>
+      <systemColorPalette2>FBBF24</systemColorPalette2>
+      <systemColorPalette3>052E22</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

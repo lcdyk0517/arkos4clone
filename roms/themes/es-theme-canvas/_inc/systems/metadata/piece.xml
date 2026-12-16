@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>P/ECE</systemName>
+      <systemDescription>The P/ECE is a handheld game and application device released in Japan by Aquaplus. It used small cartridge-style media and a monochrome display.</systemDescription>
+      <systemManufacturer>Aquaplus</systemManufacturer>
+      <systemReleaseYear>2001</systemReleaseYear>
+      <systemReleaseDate>2001-10-01</systemReleaseDate>
+      <systemReleaseDateFormated>October 1, 2001</systemReleaseDateFormated>
+      <systemHardwareType>Portable</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>0F766E</systemColor>
+      <systemColorPalette1>2DD4BF</systemColorPalette1>
+      <systemColorPalette2>FDE047</systemColorPalette2>
+      <systemColorPalette3>062C2A</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

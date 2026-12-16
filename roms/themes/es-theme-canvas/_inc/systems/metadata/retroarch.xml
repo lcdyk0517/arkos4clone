@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>RetroArch</systemName>
+      <systemDescription>RetroArch is a modular frontend for libretro cores, providing a consistent interface for emulators, game engines and media applications on many platforms.</systemDescription>
+      <systemManufacturer>Libretro Team</systemManufacturer>
+      <systemReleaseYear>2010</systemReleaseYear>
+      <systemReleaseDate>2010-05-01</systemReleaseDate>
+      <systemReleaseDateFormated>May 1, 2010</systemReleaseDateFormated>
+      <systemHardwareType>Emulator</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>334155</systemColor>
+      <systemColorPalette1>E11D48</systemColorPalette1>
+      <systemColorPalette2>38BDF8</systemColorPalette2>
+      <systemColorPalette3>0F172A</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

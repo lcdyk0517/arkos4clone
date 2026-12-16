@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>HBMame</systemName>
+      <systemDescription>HBMame is a variant of MAME dedicated to homebrew arcade games, hacks and unofficial ROM modifications, extending the standard MAME game list.</systemDescription>
+      <systemManufacturer>HBMame Team</systemManufacturer>
+      <systemReleaseYear>2000</systemReleaseYear>
+      <systemReleaseDate>2000-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2000</systemReleaseDateFormated>
+      <systemHardwareType>Emulator</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>5B60B7</systemColor>
+      <systemColorPalette1>00ADEF</systemColorPalette1>
+      <systemColorPalette2>FACC15</systemColorPalette2>
+      <systemColorPalette3>231F20</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

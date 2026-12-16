@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>LÖVE 2D</systemName>
+      <systemDescription>LÖVE is a free and open-source framework for making 2D games in Lua. Games are packaged as .love archives and run on many platforms through the LÖVE runtime.</systemDescription>
+      <systemManufacturer>LÖVE Team</systemManufacturer>
+      <systemReleaseYear>2008</systemReleaseYear>
+      <systemReleaseDate>2008-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2008</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>E50914</systemColor>
+      <systemColorPalette1>F97316</systemColorPalette1>
+      <systemColorPalette2>FACC15</systemColorPalette2>
+      <systemColorPalette3>2B0B0B</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

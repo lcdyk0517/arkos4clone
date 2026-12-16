@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Sega Pico</systemName>
+      <systemDescription>Sega Pico is an educational video game console based on Mega Drive hardware, aimed at young children and using storybook cartridges with touch and button interaction.</systemDescription>
+      <systemManufacturer>Sega</systemManufacturer>
+      <systemReleaseYear>1993</systemReleaseYear>
+      <systemReleaseDate>1993-06-01</systemReleaseDate>
+      <systemReleaseDateFormated>June 1, 1993</systemReleaseDateFormated>
+      <systemHardwareType>Console</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>E53935</systemColor>
+      <systemColorPalette1>FB8C00</systemColorPalette1>
+      <systemColorPalette2>FDD835</systemColorPalette2>
+      <systemColorPalette3>3E2723</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Trackball Games</systemName>
+      <systemDescription>Arcade games designed for trackball controls, collected automatically from supported arcade systems.</systemDescription>
+      <systemManufacturer>Various</systemManufacturer>
+      <systemReleaseYear>Various</systemReleaseYear>
+      <systemReleaseDate>Various</systemReleaseDate>
+      <systemReleaseDateFormated>Various</systemReleaseDateFormated>
+      <systemHardwareType>Collection</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>0EA5E9</systemColor>
+      <systemColorPalette1>38BDF8</systemColorPalette1>
+      <systemColorPalette2>FDE047</systemColorPalette2>
+      <systemColorPalette3>0C1B33</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

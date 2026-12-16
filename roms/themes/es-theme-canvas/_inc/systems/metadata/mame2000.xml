@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>MAME 2000</systemName>
+      <systemDescription>MAME 2000 is an older MAME libretro core based on the MAME 0.37b5 codebase, providing lightweight emulation of many classic arcade games.</systemDescription>
+      <systemManufacturer>MAME Team</systemManufacturer>
+      <systemReleaseYear>2000</systemReleaseYear>
+      <systemReleaseDate>2000-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2000</systemReleaseDateFormated>
+      <systemHardwareType>Emulator</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>5B60B7</systemColor>
+      <systemColorPalette1>00ADEF</systemColorPalette1>
+      <systemColorPalette2>84849C</systemColorPalette2>
+      <systemColorPalette3>231F20</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

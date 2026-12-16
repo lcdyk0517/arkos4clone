@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Dreamcast VMU</systemName>
+      <systemDescription>The Visual Memory Unit (VMU) is the memory card and miniature handheld device for the Dreamcast, featuring a monochrome LCD and buttons for downloadable mini-games.</systemDescription>
+      <systemManufacturer>Sega</systemManufacturer>
+      <systemReleaseYear>1998</systemReleaseYear>
+      <systemReleaseDate>1998-11-27</systemReleaseDate>
+      <systemReleaseDateFormated>November 27, 1998</systemReleaseDateFormated>
+      <systemHardwareType>Portable</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>0E7490</systemColor>
+      <systemColorPalette1>22D3EE</systemColorPalette1>
+      <systemColorPalette2>F0ABFC</systemColorPalette2>
+      <systemColorPalette3>082F49</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

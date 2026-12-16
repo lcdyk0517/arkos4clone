@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>KiriKiri 2</systemName>
+      <systemDescription>KiriKiri (Kirikiri 2) is a popular Japanese script engine and runtime used for visual novels and adventure games on Windows.</systemDescription>
+      <systemManufacturer>W.Dee / KiriKiri Project</systemManufacturer>
+      <systemReleaseYear>2004</systemReleaseYear>
+      <systemReleaseDate>2004-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2004</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>7C3AED</systemColor>
+      <systemColorPalette1>A78BFA</systemColorPalette1>
+      <systemColorPalette2>F472B6</systemColorPalette2>
+      <systemColorPalette3>1E1033</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

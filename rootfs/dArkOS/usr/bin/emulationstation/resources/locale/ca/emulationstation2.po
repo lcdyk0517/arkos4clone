@@ -1,0 +1,5446 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: emulationstation\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-12-15 23:48+0100\n"
+"PO-Revision-Date: 2026-12-08 23:44+0100\n"
+"Last-Translator: pedrobarbosa\n"
+"Language-Team: \n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Loco-Source-Locale: es_ES\n"
+"X-Generator: Poedit 3.9\n"
+"X-Loco-Parser: loco_parse_po\n"
+
+msgid "UPDATE AVAILABLE"
+msgstr "ACTUALITZACIÓ DISPONIBLE"
+
+msgid ""
+"WARNING: THE EMULATOR/CORE CURRENTLY SET DOES NOT SUPPORT THIS GAME'S FILE "
+"FORMAT.\n"
+"DO YOU WANT TO LAUNCH IT ANYWAY?"
+msgstr ""
+"ADVERTÈNCIA: L'EMULADOR/NUCLI ACTUAL NO ADMET AQUEST FORMAT D'ARXIU DE JOC.\n"
+"VOL INTENTAR INICIAR-LO DE TOTES FORMES?"
+
+msgid "YES"
+msgstr "SÍ"
+
+msgid "NO"
+msgstr "NO"
+
+msgid ""
+"WARNING: THE SYSTEM HAS MISSING BIOS FILE(S) AND THE GAME MAY NOT WORK "
+"CORRECTLY.\n"
+"DO YOU WANT TO LAUNCH IT ANYWAY?"
+msgstr ""
+"ADVERTÈNCIA: EL SISTEMA NO TÉ TOTS ELS ARXIUS DE BIOS I EL JOC POT NO "
+"FUNCIONAR CORRECTAMENT.\n"
+"VOL INICIAR-LO DE TOTES FORMES?"
+
+msgid "Preloading UI"
+msgstr "Pre-carregant IU"
+
+msgid "Loading theme"
+msgstr "Carregant tema"
+
+msgid "Loading gamelists"
+msgstr "Carregant llistes de jocs"
+
+msgid "Loading..."
+msgstr "Carregant…"
+
+msgid "MENU"
+msgstr "MENÚ"
+
+msgid "SYSTEM INFO"
+msgstr "INFORMACIÓ DEL SISTEMA"
+
+msgid "ERROR: EVERY SYSTEM IS HIDDEN, RE-DISPLAYING ALL OF THEM NOW"
+msgstr "ERROR: CADA SISTEMA ESTÀ OCULT; RE-MOSTRANT-LOS TOTS ARA"
+
+msgid "OK"
+msgstr "ACCEPTA"
+
+msgid "QUICK SEARCH"
+msgstr "CERCA RÀPIDA"
+
+msgid "YOU ARE NOT CONNECTED TO A NETWORK"
+msgstr "NO ESTÀS CONNECTAT A CAP XARXA"
+
+msgid "GO TO LETTER"
+msgstr "ANAR A LLETRA"
+
+msgid "COLLECTIONS"
+msgstr "COL·LECCIONS"
+
+msgid "GO TO MANUFACTURER"
+msgstr "ANAR A FABRICANT"
+
+msgid "GO TO HARDWARE"
+msgstr "ANAR A HARDWARE"
+
+msgid "GO TO DECADE"
+msgstr "ANAR A DÈCADA"
+
+msgid "Unknown"
+msgstr "Desconegut"
+
+msgid "CONFIGURATION"
+msgstr "CONFIGURACIÓ"
+
+msgid "SELECT"
+msgstr "SELECCIONAR"
+
+msgid "NETPLAY"
+msgstr "NETPLAY"
+
+msgid "SEARCH"
+msgstr "CERCAR"
+
+msgid "RANDOM"
+msgstr "ALEATORI"
+
+msgid "NAVIGATION BAR"
+msgstr "BARRA DE NAVEGACIÓ"
+
+msgid "FILES"
+msgstr "ARXIUS"
+
+msgid "FILTER GAMES BY TEXT"
+msgstr "FILTRAR JOCS PER TEXT"
+
+msgid "Games similar to"
+msgstr "Jocs similar a"
+
+msgid "SYSTEM"
+msgstr "SISTEMA"
+
+msgid "CHOOSE"
+msgstr "TRIAR"
+
+msgid "BACK"
+msgstr "ENRERE"
+
+msgid "SAVESTATES (HOLD)"
+msgstr "ESTATS DESATS (MANTENIR)"
+
+msgid "GAME OPTIONS (HOLD)"
+msgstr "OPCIONS DEL JOC (MANTENIR)"
+
+msgid "OPTIONS"
+msgstr "OPCIONS"
+
+msgid "GAME OPTIONS"
+msgstr "OPCIONS DEL JOC"
+
+msgid "FAVORITE"
+msgstr "FAVORIT"
+
+msgid "SAVESTATES"
+msgstr "ESTATS DESATS"
+
+#, c-format
+msgid "Back to %s"
+msgstr "Tornar a %s"
+
+msgid "No Entries Found"
+msgstr "No s'ha trobat cap entrada"
+
+msgid "Rating"
+msgstr "Valoració"
+
+msgid "Released"
+msgstr "Publicat"
+
+msgid "Developer"
+msgstr "Desenvolupador"
+
+msgid "Publisher"
+msgstr "Distribuïdor"
+
+msgid "Genre"
+msgstr "Gènere"
+
+msgid "Players"
+msgstr "Jugadors"
+
+msgid "Last played"
+msgstr "Jugat per últim cop"
+
+msgid "Times played"
+msgstr "Nombre de vegades que s'ha jugat"
+
+msgid "Game time"
+msgstr "Temps jugat"
+
+msgid "Favorite"
+msgstr "Preferit"
+
+msgid "Full"
+msgstr "Completa"
+
+msgid "Kiosk"
+msgstr "Exposició"
+
+msgid "Kid"
+msgstr "Per a nens"
+
+msgid "Basic"
+msgstr "Bàsic"
+
+msgid "DOWNLOADING"
+msgstr "DESCARREGANT"
+
+msgid "THEME INSTALLED SUCCESSFULLY"
+msgstr "TEMA INSTAL·LAT SATISFACTÒRIAMENT"
+
+msgid "AN ERROR OCCURRED"
+msgstr "S'HA PRODUÏT UN ERROR"
+
+msgid "THEME UNINSTALLED SUCCESSFULLY"
+msgstr "TEMA DESINSTAL·LAT SATISFACTÒRIAMENT"
+
+msgid "BEZELS INSTALLED SUCCESSFULLY"
+msgstr "MOTLLURES INSTAL·LADES SATISFACTÒRIAMENT"
+
+msgid "BEZELS UNINSTALLED SUCCESSFULLY"
+msgstr "MOTLLURES DESINSTAL·LADES SATISFACTÒRIAMENT"
+
+msgid "PACKAGE INSTALLED SUCCESSFULLY"
+msgstr "PAQUET INSTAL·LAT SATISFACTÒRIAMENT"
+
+msgid "PACKAGE REMOVED SUCCESSFULLY"
+msgstr "PAQUET DESINSTAL·LAT SATISFACTÒRIAMENT"
+
+msgid "Collections"
+msgstr "Coleccions"
+
+msgid "THE EMULATOR EXITED UNEXPECTEDLY"
+msgstr "LA EMULACIÓ S'HA INTERROMPUT DE MANERA INESPERADA"
+
+msgid "BAD COMMAND LINE ARGUMENTS"
+msgstr "ARGUMENTS DE LÍNIA DE COMANDES NO VÀLIDS"
+
+msgid "INVALID CONFIGURATION"
+msgstr "CONFIGURACIÓ NO VÀLIDA"
+
+msgid "UNKNOWN EMULATOR"
+msgstr "EMULADOR DESCONEGUT"
+
+msgid "EMULATOR IS MISSING"
+msgstr "EMULADOR INEXISTENT"
+
+msgid "CORE IS MISSING"
+msgstr "NUCLI INEXISTENT"
+
+msgid "UKNOWN ERROR"
+msgstr "ERROR DESCONEGUT"
+
+msgid "SCROLL"
+msgstr "DESPLAÇAR"
+
+msgid "ZOOM"
+msgstr "ZOOM"
+
+msgid "CLOSE"
+msgstr "TANCAR"
+
+msgid "all games"
+msgstr "tots el jocs"
+
+msgid "last played"
+msgstr "últim jugat"
+
+msgid "favorites"
+msgstr "favorits"
+
+msgid "2 players"
+msgstr "2 jugadors"
+
+msgid "4 players"
+msgstr "4 jugadors"
+
+msgid "never played"
+msgstr "mai jugat"
+
+msgid "RetroAchievements"
+msgstr "Trofeus"
+
+msgid "arcade"
+msgstr "arcade"
+
+msgid "vertical arcade"
+msgstr "arcade vertical"
+
+msgid "lightgun games"
+msgstr "jocs de pistola lightgun"
+
+# Maybe Wheel is like "roulette"?
+msgid "wheel games"
+msgstr "jocs de volant"
+
+msgid "trackball games"
+msgstr "jocs de trackball"
+
+msgid "spinner games"
+msgstr "jocs de spinner"
+
+msgid "collections"
+msgstr "col·leccions"
+
+#, c-format
+msgid "Added '%s' to '%s'"
+msgstr "Agregat ‘%s’ a ‘%s’"
+
+#, c-format
+msgid "Removed '%s' from '%s'"
+msgstr "Eliminat ‘%s’ de ‘%s’"
+
+msgid "This collection is empty."
+msgstr "Aquesta col·lecció està buida."
+
+#. TRANSLATION: number of developpers / various developpers
+msgid "None"
+msgstr "Cap"
+
+msgid "Various"
+msgstr "Diversos"
+
+msgid "Extracting"
+msgstr "Extraient"
+
+msgid "Interlaced"
+msgstr "Entrellaçat"
+
+msgid "SEARCHING RETROACHIEVEMENTS"
+msgstr "CERCANT TROFEUS"
+
+msgid "SEARCHING NETPLAY GAMES"
+msgstr "CERCANT JOCS NETPLAY"
+
+msgid "INDEXING COMPLETED"
+msgstr "INDEXAT COMPLETAT"
+
+msgid "UPDATE GAMELISTS TO APPLY CHANGES."
+msgstr "ACTUALITZA LES LLISTES DE JOCS PER A APLICAR ELS CANVIS."
+
+msgid "GAME HASHING IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "LA VALIDACIÓ DE JOCS S'ESTÀ REALITZANT. VOL ATURAR-LA?"
+
+msgid "NO GAMES FIT THAT CRITERIA."
+msgstr "NO HI HA CAP JOC QUE COMPLEIXI AQUESTS CRITERIS."
+
+msgid "FINISHED"
+msgstr "FINALITZAT"
+
+msgid "SLOW"
+msgstr "LENT"
+
+msgid "NOT WORKING"
+msgstr "NO FUNCIONA"
+
+msgid "BUGGY"
+msgstr "BUGUEJAT"
+
+msgid "LIKED"
+msgstr "AGRADAT"
+
+msgid "DISLIKED"
+msgstr "NO AGRADAT"
+
+msgid "Searching"
+msgstr "Cercant"
+
+msgid "NO GAMES FOUND - SKIP"
+msgstr "NO S'HA TROBAT CAP JOC - OMET"
+
+msgid "RETRY"
+msgstr "TORNA-HO A INTENTAR"
+
+msgid "SKIP"
+msgstr "OMETRE"
+
+msgid "CANCEL"
+msgstr "CANCEL·LAR"
+
+msgid "Downloading"
+msgstr "Descarregant"
+
+msgid "SEARCH FOR"
+msgstr "CERCA PER"
+
+msgid "ACCEPT RESULT"
+msgstr "ACCEPTA EL RESULTAT"
+
+msgid "FILENAME, ASCENDING"
+msgstr "NOM DEL FITXER, ASCENDENT"
+
+msgid "FILENAME, DESCENDING"
+msgstr "NOM DEL FITXER, DESCENDENT"
+
+msgid "RATING, ASCENDING"
+msgstr "VALORACIÓ, ASCENDENT"
+
+msgid "RATING, DESCENDING"
+msgstr "VALORACIÓ, DESCENDENT"
+
+msgid "TIMES PLAYED, ASCENDING"
+msgstr "NOMBRE DE VEGADES JUGAT, ASCENDENT"
+
+msgid "TIMES PLAYED, DESCENDING"
+msgstr "NOMBRE DE VEGADES JUGAT, DESCENDENT"
+
+msgid "LAST PLAYED, ASCENDING"
+msgstr "JUGAT PER ÚLTIMA VEGADA, ASCENDENT"
+
+msgid "LAST PLAYED, DESCENDING"
+msgstr "JUGAT PER ÚLTIMA VEGADA, DESCENDENT"
+
+msgid "NUMBER PLAYERS, ASCENDING"
+msgstr "NOMBRE DE JUGADORS, ASCENDENT"
+
+msgid "NUMBER PLAYERS, DESCENDING"
+msgstr "NOMBRE DE JUGADORS, DESCENDENT"
+
+msgid "RELEASE DATE, ASCENDING"
+msgstr "DATA DE PUBLICACIÓ, ASCENDENT"
+
+msgid "RELEASE DATE, DESCENDING"
+msgstr "DATA DE PUBLICACIÓ, DESCENDENT"
+
+msgid "GENRE, ASCENDING"
+msgstr "GÈNERE, ASCENDENT"
+
+msgid "GENRE, DESCENDING"
+msgstr "GÈNERE, DESCENDENT"
+
+msgid "DEVELOPER, ASCENDING"
+msgstr "DESENVOLUPADOR, ASCENDENT"
+
+msgid "DEVELOPER, DESCENDING"
+msgstr "DESENVOLUPADOR, DESCENDENT"
+
+msgid "PUBLISHER, ASCENDING"
+msgstr "DISTRIBUÏDOR, ASCENDENT"
+
+msgid "PUBLISHER, DESCENDING"
+msgstr "DISTRIBUÏDOR, DESCENDENT"
+
+msgid "SYSTEM, ASCENDING"
+msgstr "SISTEMA, ASCENDENT"
+
+msgid "SYSTEM, DESCENDING"
+msgstr "SISTEMA, DESCENDENT"
+
+msgid "FILE CREATION DATE, ASCENDING"
+msgstr "DATA DE CREACIÓ DE L'ARXIU, ASCENDENT"
+
+msgid "FILE CREATION DATE, DESCENDING"
+msgstr "DATA DE CREACIÓ DE L'ARXIU, DESCENDENT"
+
+msgid "GAME TIME, ASCENDING"
+msgstr "TEMPS DE JOC, ASCENDENT"
+
+msgid "GAME TIME, DESCENDING"
+msgstr "TEMPS DE JOC, DESCENDENT"
+
+msgid "SYSTEM, RELEASE YEAR, ASCENDING"
+msgstr "SISTEMA, ANY DE PUBLICACIÓ, ASCENDENT"
+
+msgid "SYSTEM, RELEASE YEAR, DESCENDING"
+msgstr "SISTEMA, ANY DE PUBLICACIÓ, DESCENDENT"
+
+msgid "RELEASE YEAR, SYSTEM, ASCENDING"
+msgstr "ANY DE PUBLICACIÓ, SISTEMA, ASCENCENT"
+
+msgid "RELEASE YEAR, SYSTEM, DESCENDING"
+msgstr "ANY DE PUBLICACIÓ, SISTEMA, DESCENDENT"
+
+msgid "A,AN,THE"
+msgstr "EL,LA"
+
+msgid "INVALID CREDENTIALS"
+msgstr "CREDENCIALS NO VÀLIDES"
+
+msgid "SCRAPING"
+msgstr "OBTENINT INFORMACIÓ DELS JOCS"
+
+msgid "SCRAPE FAILED"
+msgstr "L’OBTENCIÓ D’INFORMACIÓ DE JOCS HA FALLAT"
+
+msgid "SCRAPING FINISHED"
+msgstr "OBTENCIÓ D’INFORMACIÓ DE JOCS FINALITZADA"
+
+msgid "Loading system config..."
+msgstr "Carregant configuració de sistema…"
+
+msgid "QUIT"
+msgstr "SORTIR"
+
+msgid "SAVING METADATA. PLEASE WAIT..."
+msgstr "DESANT METADADES. SI US PLAU, ESPERA…"
+
+msgid "Checking for latest upgrade script..."
+msgstr "Comprovant l’últim script d’actualització…"
+
+msgid "SCANNING BLUETOOTH"
+msgstr "ESCANEJANT BLUETOOTH"
+
+msgid "Searching for devices..."
+msgstr "Buscant comandaments…"
+
+msgid "BLUETOOTH SCAN IS ALREADY RUNNING."
+msgstr "L’ESCANEIG BLUETOOTH JA ESTÀ ACTIU."
+
+msgid "FORMATTING DEVICE"
+msgstr "FORMATANT DISPOSITIU"
+
+msgid "Formatting"
+msgstr "Formatant"
+
+msgid "A REBOOT IS REQUIRED TO COMPLETE THE OPERATION"
+msgstr "CAL REINICIAR PER A COMPLETAR L’OPERACIÓ"
+
+msgid "A DRIVE IS ALREADY BEING FORMATTED."
+msgstr "LA UNITAT JA S'ESTÀ FORMATANT."
+
+msgid "THEMES DOWNLOADER"
+msgstr "GESTOR DE TEMES"
+
+msgid "SELECT THEMES TO INSTALL/REMOVE"
+msgstr "SELECCIONAR TEMES A INSTAL·LAR/ELIMINAR"
+
+msgid "All"
+msgstr "Tots"
+
+msgid "Installed"
+msgstr "Instal·lat"
+
+msgid "Available"
+msgstr "Disponible"
+
+msgid "No items"
+msgstr "No hi ha cap element en aquesta vista"
+
+msgid "PLEASE WAIT"
+msgstr "ESPERI SI US PLAU"
+
+msgid "UPDATE"
+msgstr "ACTUALITZAR"
+
+#, c-format
+msgid "'%s' ADDED TO DOWNLOAD QUEUE"
+msgstr "‘%s’ S’HA AFEGIT A LA CUA DE DESCÀRREGUES"
+
+msgid "REMOVE"
+msgstr "DESINSTAL·LAR"
+
+msgid "INSTALL"
+msgstr "INSTAL·LAR"
+
+msgid "CURRENT THEME"
+msgstr "TEMA ACTUAL"
+
+#, c-format
+msgid "CURRENTLY IN DOWNLOAD QUEUE"
+msgstr "ACTUALMENT A LA CUA DE DESCÀRREGUES"
+
+msgid "EDIT METADATA"
+msgstr "EDICIÓ DE METADADES"
+
+msgid "Emulator"
+msgstr "Emulador"
+
+msgid "Core"
+msgstr "Nucli"
+
+msgid "AUTO"
+msgstr "AUTOMÀTIC"
+
+msgid "TAGS"
+msgstr "ETIQUETES"
+
+msgid "GENRES"
+msgstr "GÈNERES"
+
+msgid "SAVE"
+msgstr "DESAR"
+
+msgid "SCRAPE"
+msgstr "OBTENIR INFORMACIÓ"
+
+msgid ""
+"THIS WILL DELETE THE ACTUAL GAME FILE(S)!\n"
+"ARE YOU SURE?"
+msgstr ""
+"AIXÒ ELIMINARÀ L’ARXIU(S) DEL JOC ACTUAL!\n"
+"ESTÀS SEGUR?"
+
+msgid "DELETE"
+msgstr "ESBORRAR"
+
+msgid ""
+"SOME FILES YOU LINKED ARE LOCATED OUTSIDE THE GAMELIST PATH.\n"
+"DO YOU WANT TO USE A COPY OF THESE FILES RELATIVE TO THE GAMELIST ?"
+msgstr ""
+"ALGUNS DELS ARXIUS QUE HA VINCULAT ESTÀN UBICATS FORA DE LA RUTA DE LLISTES "
+"DE JOCS.\n"
+"VOL USAR UNA CÒPIA D'AQUESTS ARXIUS RELATIVA A LA MATEIXA?"
+
+msgid "SAVE CHANGES?"
+msgstr "VOLEU DESAR ELS CANVIS?"
+
+msgid "INSTALLING"
+msgstr "INTAL·LANT"
+
+msgid "SYNCING FROM ROMM"
+msgstr "SINCRONITZANT AMB ROMM"
+
+msgid "GAMES"
+msgstr "JOCS"
+
+msgid "GAMES DOWNLOADED"
+msgstr "JOCS DESCARREGATS"
+
+msgid "FAILED DOWNLOADS"
+msgstr "DESCÀRREGUES FALLIDES"
+
+msgid "DOWNLOAD CANCELLED"
+msgstr "DESCÀRREGA CANCEL·LADA"
+
+msgid "CHECKING BIOS FILES..."
+msgstr "COMPROVANT ARXIUS DE BIOS…"
+
+msgid "BIOS FROM ROMM"
+msgstr "BIOS DES DE ROMM"
+
+msgid "BIOS FILES DOWNLOADED FROM ROMM"
+msgstr "ARXIUS BIOS DESCARREGATS DES DE ROMM"
+
+msgid "FAVORITE SONGS"
+msgstr "CANÇONS FAVORITES"
+
+msgid "Unable to download"
+msgstr "No ha estat possible la descàrrega"
+
+msgid "File not found"
+msgstr "Arxiu no trobat"
+
+msgid "Unsupported document"
+msgstr "Document no suportat"
+
+msgid "ON"
+msgstr "ACTIU"
+
+msgid "OFF"
+msgstr "INACTIU"
+
+msgid "Nothing playing"
+msgstr ""
+
+msgid "LIVE"
+msgstr ""
+
+msgid "CONTROL CENTER"
+msgstr "CENTRE DE CONTROL"
+
+msgid "CONNECT TO NETPLAY"
+msgstr "CONNECTAR A NETPLAY"
+
+msgid "Select a game lobby to join"
+msgstr "Seleccionar una sala de joc per unir-se"
+
+msgid "REFRESH"
+msgstr "ACTUALITZAR"
+
+msgid "FAILED"
+msgstr "HA FALLAT"
+
+msgid "LAUNCH"
+msgstr "INICIAR"
+
+msgid "UNKNOWN ROM VERSION"
+msgstr "VERSIÓ DESCONEGUDA DE LA ROM"
+
+msgid "DIFFERENT ROM"
+msgstr "LA ROM ÉS DIFERENT"
+
+msgid "SAME ROM"
+msgstr "LA ROM ÉS IGUAL"
+
+msgid "UNAVAILABLE CORE"
+msgstr "NUCLI NO DISPONIBLE"
+
+msgid "LAN GAMES"
+msgstr "JOCS DE XARXA LOCAL"
+
+msgid "AVAILABLE GAMES"
+msgstr "JOCS DISPONIBLES"
+
+msgid "ONLINE GAMES"
+msgstr "JOCS ONLINE"
+
+msgid "UNAVAILABLE GAMES"
+msgstr "JOCS NO DISPONIBLES"
+
+msgid "NO GAMES FOUND"
+msgstr "NO S'HA TROBAT JOCS"
+
+msgid "JOIN GAME"
+msgstr "UNIR-SE A LA PARTIDA"
+
+msgid "WATCH GAME"
+msgstr "UNIR-SE COM A ESPECTADOR"
+
+msgid "PARIS"
+msgstr "PARIS"
+
+msgid "OSAKA"
+msgstr "OSAKA"
+
+msgid "SEOUL"
+msgstr "SEÜL"
+
+msgid "NETPLAY SETTINGS"
+msgstr "AJUSTOS DE NETPLAY"
+
+msgid "SETTINGS"
+msgstr "CONFIGURACIÓ"
+
+msgid "ENABLE NETPLAY"
+msgstr "HABILITAR NETPLAY"
+
+msgid "NICKNAME"
+msgstr "SOBRENOM"
+
+msgid "PORT"
+msgstr "PORT"
+
+msgid "AUTOMATICALLY CREATE LOBBY"
+msgstr "CREAR LOBBY AUTOMÀTICAMENT"
+
+msgid "Automatically creates a Netplay lobby when starting a game."
+msgstr "Crea automàticament un lobby Netplay quan comença el joc."
+
+msgid "SHOW RELAY SERVER GAMES ONLY"
+msgstr "MOSTRAR NOMÉS JOCS RETRANSMITITS"
+
+msgid "Relay server games have a higher chance of successful entry."
+msgstr "Els jocs retransmitits tenen més probabilitats d’accedir."
+
+msgid "SHOW UNAVAILABLE GAMES"
+msgstr "MOSTRAR JOCS NO DISPONIBLES"
+
+msgid "Show rooms for games not present on this machine."
+msgstr "Mostrar sales de jocs no presents a Batocera."
+
+msgid "GAME INDEXES"
+msgstr "ÍNDEXS DE JOC"
+
+msgid "INDEX NEW GAMES AT STARTUP"
+msgstr "INDEXAR JOCS NOUS EN INICIAR EL SISTEMA"
+
+msgid "INDEX GAMES"
+msgstr "INDEXAR JOCS"
+
+msgid "USE RELAY SERVER"
+msgstr "USAR SERVIDOR REPETIDOR"
+
+msgid "NONE"
+msgstr "NORMAL"
+
+msgid "NEW YORK"
+msgstr "NOVA YORK"
+
+msgid "MADRID"
+msgstr "MADRID"
+
+msgid "MONTREAL"
+msgstr "MONTREAL"
+
+msgid "SAO PAULO"
+msgstr "SAO PAULO"
+
+msgid "CUSTOM"
+msgstr "PERSONALITZAT"
+
+msgid "CUSTOM RELAY SERVER"
+msgstr "SERVIDOR DE RETRANSMISSIÓ PERSONALITZAT"
+
+msgid "BACKUP USER DATA"
+msgstr "CREAR BACKUP DE L’ESPAI D’USUARI"
+
+msgid "TARGET DEVICE"
+msgstr "DISPOSITIU DE DESTINACIÓ"
+
+msgid "NO DEVICE FOUND"
+msgstr "DISPOSITIU NO TROBAT"
+
+msgid "START"
+msgstr "COMENÇA"
+
+msgid "PAIR WITH ROMM"
+msgstr "EMPARELLAR AMB ROMM"
+
+msgid "CONTACTING THE SERVER..."
+msgstr "CONTACTANT AMB EL SERVIDOR…"
+
+msgid "THE PAIRING REQUEST WAS DENIED"
+msgstr "LA PETICIÓ D’EMPARELLAMENT HA ESTAT DENEGADA"
+
+msgid "THE PAIRING CODE EXPIRED"
+msgstr "EL CODI D’EMPARELLAMENT HA EXPIRAT"
+
+msgid "SCAN THE CODE WITH YOUR PHONE, OR OPEN"
+msgstr "ESCANEJA EL CODI AMB EL TEU MÒBIL, O OBRE"
+
+msgid "WAITING FOR APPROVAL..."
+msgstr "ESPERANT APROVACIÓ…"
+
+msgid "PAIRED WITH ROMM"
+msgstr "EMPARELLAT AMB ROMM"
+
+msgid "PAIRING FAILED"
+msgstr "EMPARELLAMENT FALLIT"
+
+msgid "GAME COLLECTION SETTINGS"
+msgstr "CONFIGURACIÓ DE COL·LECCIONS DE JOCS"
+
+msgid "COLLECTIONS TO DISPLAY"
+msgstr "COL·LECCIONS A MOSTRAR"
+
+msgid "SYSTEMS DISPLAYED"
+msgstr "SISTEMES MOSTRATS"
+
+msgid "GROUPED SYSTEMS"
+msgstr "SISTEMES AGRUPATS"
+
+msgid "CREATE CUSTOM COLLECTION"
+msgstr "CREAR COL·LECCIÓ PERSONALITZADA"
+
+msgid "New Collection Name"
+msgstr "Nom de la nova col·lecció"
+
+msgid "ENTER NAME"
+msgstr "INTRODUEIXI EL NOM"
+
+msgid "CREATE FROM THEME"
+msgstr "CREAR A PARTIR DEL TEMA"
+
+msgid "CREATE NEW EDITABLE COLLECTION"
+msgstr "CREAR NOVA COL·LECCIÓ EDITABLE"
+
+msgid "CREATE NEW DYNAMIC COLLECTION"
+msgstr "CREAR NOVA COL·LECCIÓ DINÀMICA"
+
+msgid "SORT COLLECTIONS AND SYSTEMS"
+msgstr "ORGANITZAR COL·LECCIONS I SISTEMES"
+
+msgid "ALPHABETICALLY"
+msgstr "ALFABÈTICAMENT"
+
+msgid "BY MANUFACTURER"
+msgstr "PER MARCA"
+
+msgid "BY HARDWARE TYPE THEN ALPHABETICALLY"
+msgstr "PER TIPUS DE MAQUINARI. LLAVORS, ALFABÈTICAMENT"
+
+msgid "BY HARDWARE TYPE THEN YEAR"
+msgstr "PER TIPUS DE MAQUINARI. LLAVORS, PER ANY"
+
+msgid "BY MANUFACTURER AND TYPE"
+msgstr "PER FABRICANT I TIPUS"
+
+msgid "BY RELEASE YEAR"
+msgstr "PER ANY DE LLANÇAMENT"
+
+msgid "SORT SYSTEMS"
+msgstr "ORDENAR SISTEMES"
+
+msgid "START ON SYSTEM"
+msgstr "INICIAR BATOCERA DIRECTAMENT EN UN SISTEMA"
+
+msgid "RESTORE LAST SELECTED"
+msgstr "ON HO VAS DEIXAR"
+
+msgid "START ON GAMELIST"
+msgstr "INICIAR A LA GAMELIST"
+
+msgid "GROUP CUSTOM COLLECTIONS"
+msgstr "COL·LECCIONS PERSONALITZADES GRUP"
+
+msgid "UNTHEMED"
+msgstr "SENS TEMÀTICA"
+
+msgid "SHOW SYSTEM NAME IN COLLECTIONS"
+msgstr "MOSTRAR EL NOM DEL SISTEMA A LES COL·LECCIONS"
+
+msgid "SHOW GAMES OF HIDDEN SYSTEMS IN COLLECTIONS"
+msgstr "MOSTRAR JOCS OCULTS A COL·LECCIONS"
+
+msgid "SHOW EMPTY SYSTEMS"
+msgstr "MOSTRAR SISTEMES BUITS"
+
+msgid "DON'T SHOW GROUPS WITH ONLY ONE SYSTEM"
+msgstr "NO MOSTRAR GRUPS AMB UN SOL SISTEMA"
+
+msgid "UPDATE GAMELISTS"
+msgstr "ACTUALITZAR LLISTES DE JOCS"
+
+msgid "SELECT COLLECTIONS"
+msgstr "SELECCIONAR COL·LECCIONS"
+
+msgid "AUTOMATIC COLLECTIONS"
+msgstr "COL·LECCIONS AUTOMÀTIQUES"
+
+msgid "PER GENRE"
+msgstr "PER GÈNERE"
+
+msgid "ARCADE SYSTEMS"
+msgstr "SISTEMES ARCADE"
+
+msgid "AUTOMATIC GAME COLLECTIONS"
+msgstr "COL·LECCIONS DE JOCS AUTOMÀTIQUES"
+
+msgid "EDITABLE COLLECTIONS"
+msgstr "COL·LECCIONS EDITABLES"
+
+msgid "DYNAMIC COLLECTIONS"
+msgstr "COL·LECCIONS DINÀMIQUES"
+
+msgid "CUSTOM GAME COLLECTIONS"
+msgstr "COL·LECCIONS DE JOCS PERSONALITZADES"
+
+msgid "BLUETOOTH DEVICE LIST"
+msgstr "LLISTA DE DISPOSITIUS BLUETOOTH"
+
+msgid "REMOVE ALL"
+msgstr "DESVINCULAR TOT"
+
+msgid "NO BLUETOOTH DEVICES FOUND"
+msgstr "NO S’HA TROBAT CAP DISPOSITIU BLUETOOTH"
+
+msgid " (Connected)"
+msgstr " (Connectat)"
+
+msgid "BLUETOOTH DEVICES HAVE BEEN DELETED."
+msgstr "ELS DISPOSITIUS BLUETOOTH S'HAN ELIMINAT."
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO REMOVE '%s' ?"
+msgstr "ESTEU SEGURS DE VOLER ELIMINAR ‘%s’?"
+
+msgid "GAMES TO INDEX"
+msgstr "JOCS A INDEXAR"
+
+msgid "ALL"
+msgstr "TOTS"
+
+msgid "ONLY MISSING"
+msgstr "NOMÉS NO TROBATS"
+
+msgid "SYSTEMS INCLUDED"
+msgstr "SISTEMES INCLOSOS"
+
+msgid "INFORMATION"
+msgstr "INFORMACIÓ"
+
+msgid "VERSION"
+msgstr "VERSIÓ"
+
+msgid "USER DISK USAGE"
+msgstr "OCUPACIÓ DEL DISC D’USUARI"
+
+msgid "SYSTEM DISK USAGE"
+msgstr "OCUPACIÓ DEL DISC DE SISTEMA"
+
+msgid "DISK USAGE"
+msgstr "ÚS DEL DISC"
+
+msgid "VIDEO DRIVER"
+msgstr "CONTROLADOR DE VIDEO"
+
+msgid "Vulkan Driver Name"
+msgstr "Nom de controlador Vulkan"
+
+msgid "Vulkan Driver Version"
+msgstr "Versió de controlador Vulkan"
+
+msgid "Vulkan API Version"
+msgstr ""
+
+msgid "SYNCING SAVES WITH ROMM..."
+msgstr "SINCRONITZANT DESATS AMB ROMM…"
+
+msgid "ROMM NOT REACHED: LOCAL SAVE USED"
+msgstr "NO ES POT CONNECTAR AMB ROMM. S’USA DESAT LOCAL"
+
+msgid "SAVES NOT SYNCED WITH ROMM"
+msgstr "DESATS NO SINCRONITZATS AMB ROMM"
+
+msgid ""
+"This in-game save was made outside hardcore mode on this device. Play it in "
+"hardcore mode anyway?"
+msgstr ""
+"Aquest desat de joc va estar fet fora del mode hardcore en aquest "
+"dispositiu. Vols jugar-lo en mode hardcore de totes formes?"
+
+#, c-format
+msgid ""
+"This in-game save was made outside hardcore mode on %s. Play it in hardcore "
+"mode anyway?"
+msgstr ""
+"Aquest desat de joc va estar fet fora del mode hardcore en %s. Vols jugar-lo "
+"en mode hardcore de totes formes?"
+
+msgid "PLAY"
+msgstr "JUGAR"
+
+msgid "another device"
+msgstr "un altre dispositiu"
+
+#, c-format
+msgid ""
+"This session replaced the autosave from %s without starting from it. Which "
+"autosave do you keep?"
+msgstr ""
+"Aquesta sessió reemplaça l’auto-desat des de %s sense començar en ell. Quin "
+"auto-desat vols mantindre?"
+
+msgid "THIS SESSION'S"
+msgstr "D’AQUESTA SESSIÓ"
+
+msgid "THE OTHER ONE"
+msgstr "L’ALTRE"
+
+msgid "THE SAVE COULD NOT BE SYNCED WITH ROMM."
+msgstr "EL DESAT NO POT SER SINCRONITZAT AMB ROMM."
+
+msgid "PLAY ANYWAY"
+msgstr "JUGAR IGUALMENT"
+
+msgid "REPLACE A HARDCORE SAVE?"
+msgstr "SOBREESCRIURE UN DESAT HARDCORE?"
+
+msgid "SAVE CONFLICT"
+msgstr "DESAT AMB CONFLICTE"
+
+msgid "REPLACE THE HARDCORE SAVE"
+msgstr "SOBREESCRIU EL DESAT HARDCORE"
+
+msgid "The hardcore save stays in RomM's history."
+msgstr "El desat hardcore es manté en l’històric de RomM."
+
+msgid "USE THE CLOUD SAVE"
+msgstr "USAR EL DESAT AL NÚVOL"
+
+#, c-format
+msgid "From %s. Yours is kept as a backup."
+msgstr "Des de %s. El teu es manté com a còpia de seguretat."
+
+msgid "KEEP THIS DEVICE'S SAVE"
+msgstr "MANTENIR AQUEST DESAT DE DISPOSITIU"
+
+msgid "It becomes the latest; the other one stays in history."
+msgstr "Es torna l’últim; l’altre es manté en l’històric."
+
+msgid "KEEP BOTH"
+msgstr "MANTENIR AMBDÓS"
+
+msgid "This device's save goes on in a channel of its own."
+msgstr "El desat de dispositius va en un canal propi."
+
+#, c-format
+msgid "From %s."
+msgstr "Des de %s."
+
+msgid "PLAY WITHOUT SYNCING"
+msgstr "JUGAR SENSE SINCRONITZAR"
+
+msgid "ZOOM OUT"
+msgstr "ALLUNYAR"
+
+msgid "ZOOM IN"
+msgstr "APROPAR"
+
+msgid "MOVE"
+msgstr "MOURE"
+
+msgid "CONTENT DOWNLOADER"
+msgstr "GESTOR DE CONTINGUT DESCARREGABLE"
+
+msgid "SELECT CONTENT TO INSTALL/REMOVE"
+msgstr "SELECCIONAR CONTINGUT A INSTAL·LAR O ELIMINAR"
+
+msgid "UPDATE INSTALLED CONTENT"
+msgstr "ACTUALITZAR CONTINGUT INSTAL·LAT"
+
+msgid "MISC"
+msgstr "MISC"
+
+msgid "UNINSTALLATION ADDED TO QUEUE"
+msgstr "DESISNTAL·LACIÓ AFEGIDA A LA CUA"
+
+msgid "read-only filesystem"
+msgstr ""
+
+msgid "no space left"
+msgstr ""
+
+msgid "permission denied"
+msgstr ""
+
+msgid "a file with this name already exists"
+msgstr ""
+
+msgid "name not allowed on this filesystem"
+msgstr ""
+
+msgid "name too long"
+msgstr ""
+
+msgid "I/O error"
+msgstr ""
+
+msgid "unknown error"
+msgstr ""
+
+msgid "SD2 card is not mounted"
+msgstr ""
+
+msgid "SD2 card is mounted read-only"
+msgstr ""
+
+msgid "Not enough free space on SD2 card"
+msgstr ""
+
+msgid "SD2 card is not writable"
+msgstr ""
+
+msgid "Internal /roms is missing"
+msgstr ""
+
+msgid "Nothing could be created on SD2 card"
+msgstr ""
+
+msgid "UNKNOWN"
+msgstr ""
+
+msgid "INPUT"
+msgstr "ENTRADA"
+
+msgid "fade"
+msgstr "esvaïment"
+
+msgid "fast fade"
+msgstr "esvaïment ràpid"
+
+msgid "slide"
+msgstr "lliscat"
+
+msgid "fast slide"
+msgstr "lliscat ràpid"
+
+msgid "fade & slide"
+msgstr "esvair i lliscar"
+
+msgid "instant"
+msgstr "instantani"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "Architecture"
+msgstr "Arquitectura"
+
+msgid "Disk format"
+msgstr "Sistema d’arxius"
+
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgid "Available memory"
+msgstr "Memòria disponible"
+
+msgid "Battery"
+msgstr "Bateria"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Cpu model"
+msgstr "Processador"
+
+msgid "Cpu number"
+msgstr "Nuclis del processador"
+
+msgid "Cpu max frequency"
+msgstr "Freqüència màxima del processador"
+
+msgid "Cpu feature"
+msgstr "Característiques de processador"
+
+msgid "Available Memory"
+msgstr "Memòria disponible"
+
+msgid "Display Resolution"
+msgstr "Resolució de pantalla"
+
+msgid "Display Refresh Rate"
+msgstr "Freqüència de mostratge de pantalla"
+
+msgid "OpenGL Driver Version"
+msgstr "Versió de controlador OpenGL"
+
+msgid "Data Partition Format"
+msgstr "Format de partició de dades"
+
+msgid "Data Partition Available Space"
+msgstr "Espai lliure a la partició de dades"
+
+msgid "Network IP Address"
+msgstr "Adreça IP de xarxa"
+
+msgid "UEFI Boot"
+msgstr "Arrencada UEFI"
+
+msgid "Secure Boot"
+msgstr "Arrencada segura"
+
+msgid "VENDOR"
+msgstr "FABRICANT"
+
+msgid "RENDERER"
+msgstr "RENDERITZADOR"
+
+msgid "SHADERS"
+msgstr "FILTRES"
+
+msgid "INTERNAL"
+msgstr "INTERN"
+
+msgid "ANY EXTERNAL"
+msgstr "CUALSEVOL EXTERN"
+
+msgid "maximum 1920x1080"
+msgstr "màxim 1920x1080"
+
+msgid "maximum 640x480"
+msgstr "màxim 640x480"
+
+msgid "MAIN MENU"
+msgstr "MENÚ PRINCIPAL"
+
+msgid "dArkOS3562 SETTINGS"
+msgstr ""
+
+msgid "KODI MEDIA CENTER"
+msgstr "CENTRE MULTIMÈDIA KODI"
+
+msgid "GAME SETTINGS"
+msgstr "AJUSTOS DE JOC"
+
+msgid "USER INTERFACE SETTINGS"
+msgstr "AJUSTOS D'INTERFÍCIE D'USUARI"
+
+msgid "SOUND SETTINGS"
+msgstr "PARÀMETRES DE SO"
+
+msgid "NETWORK SETTINGS"
+msgstr "PARÀMETRES DE XARXA"
+
+msgid "CONFIGURE INPUT"
+msgstr "CONFIGUREU L'ENTRADA"
+
+msgid "SCRAPER"
+msgstr "OBTENIR INFORMACIÓ DE JOCS"
+
+msgid "SYSTEM SETTINGS"
+msgstr "PARÀMETRES DEL SISTEMA"
+
+msgid "UNLOCK USER INTERFACE MODE"
+msgstr "DESBLOQUEJAR MODE D'INTERFÍCIE D'USUARI"
+
+msgid "ARE YOU SURE YOU WANT TO CONFIGURE THE INPUT?"
+msgstr "ESTEU SEGURS DE VOLER CONFIGURAR EL DISPOSITIU D'ENTRADA?"
+
+msgid "go back"
+msgstr "anar enrere"
+
+msgid "THIS FUNCTION IS DISABLED WHILE THE SCRAPER IS RUNNING"
+msgstr "AQUESTA FUNCIÓ ESTÀ DESHABILITADA MENTRE S'OBTENEN DADES"
+
+msgid "ENTER THE CODE NOW TO UNLOCK"
+msgstr "INTRODUÏU EL CODI DE DESBLOQUEIG"
+
+msgid "SERVICES"
+msgstr "SERVEIS"
+
+msgid "DMD"
+msgstr "DMD"
+
+msgid "SERVER"
+msgstr "SERVIDOR"
+
+msgid "DISABLED"
+msgstr "DESACTIVAT"
+
+msgid "DMDSERVER (for real dmd)"
+msgstr "DMDSERVER (per a dmd real)"
+
+msgid "SIMULATOR (for web dmd)"
+msgstr "SIMULADOR (per a web dmd)"
+
+msgid "dmd server"
+msgstr "servidor dmd"
+
+msgid "FORMAT"
+msgstr "FORMAT"
+
+msgid "dmd matrix size"
+msgstr "tamany matriu dmd"
+
+msgid "BRIGHTNESS"
+msgstr "BRILLANTOR"
+
+msgid "DMDSERVER stopped"
+msgstr "DMDSERVER parat"
+
+msgid "DMDSERVER restarted"
+msgstr "DMDSERVER reiniciat"
+
+msgid "DMDSERVER started"
+msgstr "DMDSERVER encès"
+
+msgid "MULTISCREENS"
+msgstr "MULTIPLES PANTALLES"
+
+msgid "BACKGLASS / INFORMATION SCREEN"
+msgstr "BACKGLASS / PANTALLA D’INFORMACIÓ"
+
+msgid "THEME"
+msgstr "TEMA"
+
+msgid "VIDEO OUTPUT"
+msgstr "SORTIDA DE VÍDEO"
+
+msgid "VIDEO MODE"
+msgstr "MODE DE VÍDEO"
+
+msgid "Sets the display's resolution."
+msgstr "Estableix la resolució de pantalla."
+
+msgid "ROTATION"
+msgstr "ROTACIÓ"
+
+msgid "0 DEGREES"
+msgstr "0 GRAUS"
+
+msgid "90 DEGREES"
+msgstr "90 GRAUS"
+
+msgid "180 DEGREES"
+msgstr "180 GRAUS"
+
+msgid "270 DEGREES"
+msgstr "270 GRAUS"
+
+msgid "SCREEN ROTATION"
+msgstr "ROTACIÓ DE LA PANTALLA"
+
+msgid "DMD SCREEN"
+msgstr "PANTALLA DMD"
+
+msgid "FRONTEND DEVELOPER OPTIONS"
+msgstr "OPCIONS DE DESENVOLUPADOR D'INTERFÍCIE"
+
+msgid "VIDEO OPTIONS"
+msgstr "OPCIONS DE VIDEO"
+
+msgid "VRAM LIMIT"
+msgstr "LÍMIT VRAM"
+
+msgid "SHOW FRAMERATE"
+msgstr "MOSTRA ELS FOTOGRAMES PER SEGON"
+
+msgid "Show the frontend frame rate counter."
+msgstr ""
+
+msgid "VSYNC"
+msgstr "SINCRONITZACIÓ VERTICAL"
+
+msgid "ANTI-ALIASING (MSAA)"
+msgstr "ANTI-ALIASING (MSAA)"
+
+msgid "FPS LIMIT"
+msgstr "LÍMIT D’FPS"
+
+msgid "OVERSCAN"
+msgstr "SOBRE-EXPLORACIÓ"
+
+msgid "GRAPHICS CARD"
+msgstr ""
+
+msgid ""
+"The card that EmulationStation and games render on. The screen stays on the "
+"card it is plugged into."
+msgstr ""
+
+msgid "USE OMX PLAYER (HARDWARE ACCELERATED)"
+msgstr "USAR REPRODUCTOR OMX (ACCELERAT PER MAQUINARI)"
+
+msgid "TOOLS"
+msgstr "EINES"
+
+msgid "LOG LEVEL"
+msgstr "NIVELL DE REGISTRE"
+
+msgid "CREATE A SUPPORT FILE"
+msgstr "CREAR UN ARXIU DE SUPORT"
+
+msgid ""
+"CREATE A SUPPORT FILE? IT INCLUDES LOGS, CONFIGURATION FILES AND SYSTEM "
+"INFORMATION (PASSWORDS ARE MASKED)."
+msgstr ""
+
+msgid "CREATE A SUPPORT FILE? THIS INCLUDES ALL DATA IN YOUR SYSTEM FOLDER."
+msgstr ""
+"CREAR UN ARXIU DE SUPORT? AIXÒ INCLOU TOTES LES DADES DEL VOSTRE DIRECTORI "
+"DE SISTEMA."
+
+msgid "SUPPORT FILE CREATED IN SAVES FOLDER"
+msgstr "ARXIU DE SUPORT CREAT A LA CARPETA SAVES"
+
+msgid "SUPPORT FILE CREATION FAILED"
+msgstr "CREACIÓ D’ARXIU DE SUPORT FALLIDA"
+
+msgid "FORMAT A DISK"
+msgstr "FORMATAR UN DISC"
+
+msgid "CLEAN GAMELISTS & REMOVE UNUSED MEDIA"
+msgstr "NETEJAR LLISTES DE JOCS I ELIMINAR CONTINGUTS NO USATS"
+
+msgid "Remove unused entries, and clean references to missing medias."
+msgstr ""
+"Elimineu les entrades no utilitzades i netegeu les referències als mitjans "
+"que falten."
+
+msgid "ARE YOU SURE?"
+msgstr "ESTÀS SEGUR?"
+
+msgid "Cleaning"
+msgstr "Netejant"
+
+msgid "RESET GAMELISTS USAGE DATA"
+msgstr "RESTABLEIX LES DADES D'ÚS DE LES LLISTES DE JOCS"
+
+msgid "Reset values of GameTime, PlayCount and LastPlayed metadata."
+msgstr ""
+"Restablir valors de Temps jugat, Nombre de vegades que s’ha jugat i Jugat "
+"per últim cop."
+
+msgid "RESET FILE EXTENSIONS"
+msgstr "REINICIAR EXTENSIONS D'ARXIU"
+
+msgid "Reset customized file extensions filters to default."
+msgstr "Restablir filtres d’extensió d’arxiu per defecte."
+
+msgid "REDETECT ALL GAMES' LANG/REGION"
+msgstr "RE-DETECTAR TOTS ELS IDIOMES/REGIONS DELS JOCS"
+
+msgid "CLEAR CACHES"
+msgstr "NETEJAR MEMÒRIA CAU"
+
+msgid "DATA MANAGEMENT"
+msgstr "ADMINISTRADOR DE DADES"
+
+msgid "IGNORE MULTI-FILE DISK CONTENT (CUE/GDI/CCD/M3U)"
+msgstr "IGNORAR CONTINGUT MULTI-ARXIU (CUE/GDI/CCD/M3U)"
+
+msgid "ENABLE GAME FILTERING"
+msgstr "HABILITAR FILTRAT DE JOCS"
+
+msgid ""
+"Whether to show or hide game filtering related settings in the view options."
+msgstr ""
+"Mostrar o ocultar ajustos relacionats amb el filtrat de jocs a les opcions "
+"de visualització."
+
+msgid "SAVE METADATA ON EXIT"
+msgstr "DESAR METADADES AL TANCAR"
+
+msgid "PARSE GAMELISTS ONLY"
+msgstr "INTERPRETAR NOMÉS LLISTES DE JOCS"
+
+msgid "Debug tool: Don't check if the ROMs actually exist. Can cause problems!"
+msgstr ""
+"Eina de depuració: No comprovar si les ROMs realment existeixen. Pot causar "
+"problemes!"
+
+msgid "SEARCH FOR LOCAL ART"
+msgstr "CERCAR ART LOCAL"
+
+msgid ""
+"If no image is specified in the gamelist, try to find media with the same "
+"filename to use."
+msgstr ""
+"Si no hi ha imatge especificada a la gamelist, prova de trobar continguts "
+"amb el mateix nom d'arxiu."
+
+msgid "USER INTERFACE"
+msgstr "INTERFÍCIE D'USUARI"
+
+msgid "CAROUSEL TRANSITIONS"
+msgstr "CARRUSEL DE TRANSICIONS"
+
+msgid "QUICK SYSTEM SELECT"
+msgstr "SELECCIÓ RÀPIDA DEL SISTEMA"
+
+msgid "QUICK JUMP LETTER"
+msgstr "LLETRA DE SALT RÀPID"
+
+msgid "ON-SCREEN KEYBOARD"
+msgstr "TECLAT EN PANTALLA"
+
+msgid "HIDE EMULATIONSTATION WHEN RUNNING A GAME"
+msgstr "AMAGAR EMULATIONSTATION MENTRE S’EXECUTA UN JOC"
+
+msgid "COMPLETE QUIT MENU"
+msgstr "MENÚ SORTIR COMPLET"
+
+msgid "SWITCH CONFIRM & CANCEL BUTTONS IN EMULATIONSTATION"
+msgstr "INTERCANVIAR ELS BOTONS SUD I EST A EMULATIONSTATION"
+
+msgid "Switches the South and East buttons' functionality"
+msgstr "Intercanvia la funcionalitat dels botons Sud i Est"
+
+msgid "ACCESS GAME OPTIONS WITH NORTH BUTTON"
+msgstr "ACCEDIR A LES OPCIONS DE JOC AMB EL BOTÓ NORD"
+
+msgid ""
+"Access game options with the North button instead of long-pressing South."
+msgstr ""
+
+msgid "CONTROL EMULATIONSTATION WITH FIRST JOYSTICK ONLY"
+msgstr "CONTROLAR EMULATIONSTATION NOMÉS AMB EL PRIMER COMANDAMENT"
+
+msgid "RIGHT ANALOG STICK CHANGES VOLUME"
+msgstr "LA PALANCA ANALÒGICA DRETA AJUSTA EL VOLUM"
+
+msgid "Move the right stick up/down to raise or lower the audio volume."
+msgstr "Mou la palanca dreta amunt/avall per apujar o abaixar el volum."
+
+msgid "ENABLE PS3 CONTROLLER SUPPORT"
+msgstr "HABILITAR SUPORT DE COMANDAMENT DE PS3"
+
+msgid "Might have negative impact on security."
+msgstr "Podria arribar a ser insegur."
+
+msgid "ENABLE HID JOYSTICK DRIVERS"
+msgstr "HABILITAR CONTROLADORS DE PALANCA HID"
+
+msgid "SHOW NETWORK INDICATOR"
+msgstr "MOSTRAR INDICADOR DE XARXA"
+
+msgid "OPTIMIZATIONS"
+msgstr "OPTIMITZACIONS"
+
+msgid "PRELOAD UI ELEMENTS ON BOOT"
+msgstr "PRECÀRREGA D'ELEMENTS D'IU EN INICIAR EL SISTEMA"
+
+msgid ""
+"Reduces lag when entering gamelists from the system menu, increases boot time"
+msgstr ""
+"Redueix la latència quan s'introdueixen llistes de jocs des del menú de "
+"sistema; incrementa el temps d'arrencada"
+
+msgid "PRELOAD METADATA MEDIA ON BOOT"
+msgstr "PRE-CARREGAR METADADES DE CONTINGUTS EN INICIAR EL SISTEMA"
+
+msgid ""
+"Reduces lag when scrolling through a fully scraped gamelist, increases boot "
+"time"
+msgstr ""
+"Redueix la latència de desplaçament a una gamelist amb tots els continguts; "
+"incrementa el temps d'arrencada"
+
+msgid "DIRECTORY DEPTH TO INDEX"
+msgstr "PROFUNDITAT DE CARPETES A INDEXAR"
+
+msgid "UNLIMITED"
+msgstr "IL·LIMITAT"
+
+msgid ""
+"Maximum depth scanned inside each ROM folder, to ignore subfolders with many "
+"files."
+msgstr ""
+"Profunditat màxima a escanejar dins de cada carpeta de ROM, per ignorar les "
+"subcarpetes amb molts arxius."
+
+msgid "THREADED LOADING"
+msgstr "CÀRREGA PER FILS"
+
+msgid "ASYNC IMAGE LOADING"
+msgstr "CÀRREGA D'IMATGES ASÍNCRONA"
+
+msgid "OPTIMIZE IMAGES VRAM USE"
+msgstr "OPTIMITZAR L'ÚS DE LA VRAM PER IMATGES"
+
+msgid "OPTIMIZE VIDEO VRAM USAGE"
+msgstr "OPTIMIZAR L'ÚS DE LA VRAM PER A VIDEO"
+
+msgid "USE FILESYSTEM CACHE"
+msgstr "USAR LA MEMÒRIA CAU DEL SISTEMA D’ARXIUS"
+
+msgid "REBOOT REQUIRED TO APPLY THE NEW CONFIGURATION"
+msgstr "PER A APLICAR LA NOVA CONFIGURACIÓ ES REQUEREIX REINICIAR"
+
+msgid "UPDATES & DOWNLOADS"
+msgstr "ACTUALITZACIONS I DESCÀRREGUES"
+
+msgid "DOWNLOADS"
+msgstr "DESCÀRREGUES"
+
+msgid "THEMES"
+msgstr "TEMES"
+
+msgid "THE BEZEL PROJECT"
+msgstr "THE BEZEL PROJECT (MOTLLURES)"
+
+msgid "SOFTWARE UPDATES"
+msgstr "ACTUALIZACIONS"
+
+msgid "CHECK FOR UPDATES"
+msgstr "COMPROVAR ACTUALITZACIONS"
+
+msgid "UPDATE TYPE"
+msgstr "TIPUS D'ACTUALITZACIÓ"
+
+msgid "ARCHITECTURE UPDATE"
+msgstr "ACTUALITZACIÓ D’ARQUITECTURA"
+
+msgid "APPLY UPDATE"
+msgstr "APLICAR ACTUALITZACIÓ"
+
+msgid "START UPDATE"
+msgstr "INICIA L'ACTUALITZACIÓ"
+
+msgid "UPDATER IS ALREADY RUNNING"
+msgstr "L'ACTUALITZADOR ENCARA S'ESTÀ EXECUTANT"
+
+msgid "START LOCAL MEDIA UPDATE"
+msgstr "ACTUALITZAR MITJANÇANT DISPOSITIU LOCAL"
+
+msgid "REALLY UPDATE FROM LOCAL MEDIA?"
+msgstr "SEGUR QUE VOLS ACTUALITZAR DES DE DISPOSITIU LOCAL?"
+
+msgid "SOFTWARE UPDATES VIA TORRENT"
+msgstr "ACTUALITZACIONS VIA TORRENT"
+
+msgid "SHARE UPDATES VIA TORRENT"
+msgstr "COMPARTIR ACTUALITZACIONS VIA TORRENT"
+
+msgid "Torrent update service started"
+msgstr "S’ha iniciat el servei d’actualització Torrent"
+
+msgid "Torrent update service stopped"
+msgstr "S’ha aturat el servei d’actualització Torrent"
+
+msgid "START UPDATE FROM TORRENT FILE"
+msgstr "INICIAR ACTUALITZACIÓ DES D’ARXIU TORRENT"
+
+msgid "REALLY UPDATE FROM TORRENT FILE ?"
+msgstr "REALMENT VOLS ACTUALITZAR D’ARXIU TORRENT?"
+
+msgid "DOWNLOAD STATUS"
+msgstr "ESTAT DE LA DESCÀRREGA"
+
+msgid "LANGUAGE"
+msgstr "IDIOMA"
+
+msgid "LANGUAGE (REGION)"
+msgstr "IDIOMA (REGIÓ)"
+
+msgid "SELECT YOUR TIME ZONE"
+msgstr "SELECCIONA LA TEVA ZONA HORÀRIA"
+
+msgid "TIME ZONE"
+msgstr "ZONA HORÀRIA"
+
+msgid "SHOW CLOCK IN 12-HOUR FORMAT"
+msgstr "MOSTRAR RELLOTGE EN FORMAT 12H"
+
+msgid "POWER SAVING MODE"
+msgstr "MODE D'ESTALVI ENERGÈTIC"
+
+msgid "DEFAULT"
+msgstr "PER DEFECTE"
+
+msgid "ENHANCED"
+msgstr "MILLORAT"
+
+msgid "INSTANT"
+msgstr "INSTANTANI"
+
+msgid "Reduces power consumption when idle (useful for handhelds)."
+msgstr ""
+"Redueix el consum d'energía quan està inactiu (útil per a dispositius amb "
+"bateria)."
+
+msgid "SCREEN READER (TEXT TO SPEECH)"
+msgstr "LECTOR DE PANTALLA (DICTAT DE TEXT)"
+
+msgid "USER INTERFACE MODE"
+msgstr "MODE D'INTERFÍCIE D'USUARI"
+
+msgid "Lock down certain config menus for use with guest users/kids."
+msgstr ""
+"Limitar certs menús de configuració per a ser usat per nens o convidats."
+
+msgid ""
+"You are changing the user interface to a restricted mode:\n"
+"This will hide most menu options to prevent changes to the system.\n"
+"To unlock and return to the full user interface, enter this code:"
+msgstr ""
+"Esteu canviant la interfície d'usuari d'un mode restringit:\n"
+"Això ocultarà més opcions de menú per a prevenir canvis al sistema.\n"
+"Per a desbloquejar i tornar a la interfície d'usuari completa, insereixi "
+"aquest codi:"
+
+msgid "Do you want to proceed?"
+msgstr "Vol procedir?"
+
+msgid "HARDWARE"
+msgstr "MAQUINARI"
+
+msgid "BATTERY CHARGING"
+msgstr "CARREGANT BATERIA"
+
+msgid "FAST"
+msgstr "RÀPIDA"
+
+msgid "STANDARD"
+msgstr "NORMAL"
+
+msgid "LONG LIFE"
+msgstr "ESTALVI DE VIDA ÚTIL"
+
+#, c-format
+msgid "Long life charges to about 80% to slow battery wear."
+msgstr ""
+"Estalvi de vida últil carrega al voltant del 80% per a reduïr el desgast de "
+"la bateria."
+
+msgid "Sets the display's resolution for emulationstation."
+msgstr "Estableix la resolució de pantalla per emulestation."
+
+msgid "AUDIO OUTPUT"
+msgstr "SORTIDA D'ÀUDIO"
+
+msgid "AUDIO PROFILE"
+msgstr "PERFIL D'ÀUDIO"
+
+msgid "Available options can change depending on current audio output."
+msgstr ""
+"Les opcions disponibles poden canviar depenent de la sortida d'àudio actual."
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "Allows HDR content such as Moonlight HDR streams to the display."
+msgstr "Permet el streaming HDR amb Moonlight HDR."
+
+msgid "VARIABLE REFRESH RATE"
+msgstr "FREQÜÈNCIA DE MOSTRATGE VARIABLE (VRR)"
+
+msgid ""
+"Lets the display follow the frame rate. Turn off if the screen flickers."
+msgstr ""
+"Permet que la pantalla s'ajusti a la freqüència de fotogrames. Desactiva-ho "
+"si la pantalla parpelleja."
+
+msgid "BOOT SPLASH"
+msgstr "PANTALLA DE PRESENTACIÓ"
+
+msgid "DEFAULT VIDEO/USER SET SPLASH"
+msgstr "VIDEO PER DEFECTE/IMATGE DE PRESENTACIÓ D'USUARI"
+
+msgid "SILENT VIDEO/USER SET SPLASH"
+msgstr "SILENCIAR VIDEO/IMATGE DE PRESENTACIÓ D'USUARI"
+
+msgid "BATOCERA SPLASH IMAGE"
+msgstr "IMATGE DE PRESENTACIÓ DE BATOCERA"
+
+msgid "SPLASH SETTING"
+msgstr "AJUSTOS D'IMATGE DE PRESENTACIÓ"
+
+msgid "MISSING BIOS CHECK"
+msgstr "BIOS QUE FALTEN"
+
+msgid "CHECK BIOS FILES BEFORE RUNNING A GAME"
+msgstr "COMPROVAR ARXIUS DE BIOS ABANS D’INICIAR UN JOC"
+
+msgid "MULTIMEDIA KEYS"
+msgstr "TECLES MULTIMÈDIA"
+
+msgid "BUTTON LED COLOR"
+msgstr "COLOR DE L'INDICADOR DE BOTÓ"
+
+msgid "off"
+msgstr "inactiu"
+
+msgid "red"
+msgstr "vermell"
+
+msgid "green"
+msgstr "verd"
+
+msgid "blue"
+msgstr "blau"
+
+msgid "white"
+msgstr "blanc"
+
+msgid "purple"
+msgstr "púrpura"
+
+msgid "yellow"
+msgstr "groc"
+
+msgid "cyan"
+msgstr "cian"
+
+msgid "POWER LED COLOR"
+msgstr "COLOR DE L'INDICADOR D’ENCESA"
+
+msgid "heartbeat"
+msgstr "batec"
+
+msgid "on"
+msgstr "actiu"
+
+msgid "OVERCLOCK"
+msgstr "OVERCLOCK"
+
+msgid "STORAGE"
+msgstr "EMMAGATZEMATGE"
+
+msgid "STORAGE DEVICE"
+msgstr "DISPOSITIU D'EMMAGATZEMATGE"
+
+msgid "INSTALL ON A NEW DISK"
+msgstr "INSTAL·LACIÓ EN UN NOU DISC"
+
+msgid "EJECT AN EXTRA DISK"
+msgstr "EXTREURE DISC EXTRA"
+
+msgid "EXTRA DRIVE FILESYSTEM TYPE"
+msgstr "TIPUS DE SISTEMA DE FITXERS DE LA UNITAT EXTRA"
+
+msgid "ADVANCED"
+msgstr "AVANÇAT"
+
+msgid "SECURITY"
+msgstr "SEGURETAT"
+
+msgid "ENFORCE SECURITY"
+msgstr "FES COMPLIR LA SEGURETAT"
+
+msgid "Require a password for accessing the network share."
+msgstr ""
+"Es requereix una contrasenya per a accedir al recurs compartit de la xarxa."
+
+msgid "ROOT PASSWORD"
+msgstr "CONTRASENYA DE ROOT"
+
+msgid "CPU SECURITY MITIGATIONS"
+msgstr "MITIGACIONS DE SEGURETAT DE LA CPU"
+
+msgid ""
+"Disabling mitigations may improve performance on some systems at the cost of "
+"reduced protection against certain CPU vulnerabilities."
+msgstr ""
+"Desactivar les mitigacions pot millorar el rendiment en alguns sistemes a "
+"costa de reduïr la protecció contra vulnerabilitats de CPU."
+
+msgid "LATENCY REDUCTION"
+msgstr "REDUCCIÓ DE LATÈNCIA"
+
+msgid "RUN-AHEAD FRAMES"
+msgstr "PRE-AVANÇAR QUADRES"
+
+msgid "High numbers can result in visible jitter."
+msgstr "Nombres alts poden derivar en fluctuació visible."
+
+msgid "USE SECOND INSTANCE FOR RUN-AHEAD"
+msgstr "USAR UNA SEGONA INSTÀNCER PER A PRE-AVANÇAR QUADRES"
+
+msgid "Can prevent audio skips on button presses."
+msgstr "Pot prevenir salts d'àudio al pulsar botons."
+
+msgid "AUTOMATIC FRAME DELAY"
+msgstr "RETARD AUTOMÀTIC DE QUADRES"
+
+msgid "AUTO FRAME DELAY"
+msgstr "RETARD AUTOMÀTIC DE QUADRES"
+
+msgid ""
+"Automatically decrease frame delay temporarily to prevent frame drops. Can "
+"introduce stuttering."
+msgstr ""
+"Decrementa automàticament el retard de quadres de manera temporal per a "
+"evitar ometre'ls. Pot produïr aturades."
+
+msgid "VARIABLE REFRESH RATE (G-SYNC, FREESYNC)"
+msgstr "FREQÜÈNCIA DE MOSTRATGE VARIABLE (G-SYNC; FREESYNC)"
+
+msgid ""
+"Don't deviate from core requested timing. G-Sync, FreeSync, HDMI 2.1 VRR."
+msgstr ""
+"No desviar-se de la freqüència sol·licitada pel nucli. G-Sync, FreeSync, "
+"HDMI 2.1 VRR."
+
+msgid "DECORATION SET"
+msgstr "CONJUNT DE DECORACIONS"
+
+msgid "Current setting"
+msgstr "Ajust actual"
+
+msgid "RETROACHIEVEMENTS"
+msgstr "TROFEUS"
+
+msgid "ACCOUNTS"
+msgstr "COMPTE"
+
+msgid "RETROACHIEVEMENTS SETTINGS"
+msgstr "AJUSTOS DE TROFEUS"
+
+msgid "BIOS SETTINGS"
+msgstr "AJUSTOS DE BIOS"
+
+msgid "AUTO SAVE/LOAD"
+msgstr "AUTO DESAR/CARREGAR"
+
+msgid "Load latest savestate on game launch and save state when exiting game."
+msgstr ""
+"Carrega el darrer estat desat del joc a l'iniciar-lo i el desa al sortir."
+
+msgid "INCREMENTAL SAVESTATES"
+msgstr "ESTATS DESATS INCREMENTALS"
+
+msgid "INCREMENT PER SAVE"
+msgstr "INCREMENT PER DESAT"
+
+msgid "Never overwrite old savestates, always make new ones."
+msgstr "No sobreescriure vells estats desats; sempre crear-n'hi de nous."
+
+msgid "INCREMENT SLOT"
+msgstr "INCREMENTAR RANURA"
+
+msgid "Increment slot on a new game."
+msgstr "Incrementar ranura a un nou joc."
+
+msgid "DO NOT INCREMENT"
+msgstr "NO INCREMENTAR"
+
+msgid "Use current slot on a new game."
+msgstr "Usar la ranura actual a un nou joc."
+
+msgid "SHOW SAVESTATE MANAGER"
+msgstr "MOSTRAR ADMINISTRADOR D'ESTATS DESATS"
+
+msgid "ALWAYS"
+msgstr "SEMPRE"
+
+msgid "IF NOT EMPTY"
+msgstr "SI NO ESTÀ BUIT"
+
+msgid "Display savestate manager before launching a game."
+msgstr "Mostrar administrador d'estat desat abans d’iniciar un joc."
+
+msgid "DEFAULT GLOBAL SETTINGS"
+msgstr "AJUSTOS GLOBALS PER DEFECTE"
+
+msgid "GAME ASPECT RATIO"
+msgstr "RELACIÓ D'ASPECTE ALS JOCS"
+
+msgid "Force the game to render in this aspect ratio."
+msgstr "Força el joc per a renderitzar-se en aquesta relació d'aspecte."
+
+msgid ""
+"Sets the display's resolution. Does not affect the rendering resolution."
+msgstr ""
+"Estableix la resolució de pantalla. No afecta a la resolució de "
+"renderització."
+
+msgid "SMOOTH GAMES (BILINEAR FILTERING)"
+msgstr "SUAVITZAR JOCS (FILTRE BILINEAR)"
+
+msgid "REWIND"
+msgstr "REBOBINA"
+
+msgid "Store past states to rewind to in realtime, if the core supports it."
+msgstr ""
+"Emmagatzemar estats passats al rebobinar en temps real, si el nucli ho "
+"soporta."
+
+msgid "INTEGER SCALING (PIXEL PERFECT)"
+msgstr "ESCALA SENCERA (PIXEL PERFECT)"
+
+msgid "SHADER SET"
+msgstr "SHADERS ESTABLERTS"
+
+msgid "VIDEO FILTER"
+msgstr "FILTRE DE VÍDEO"
+
+msgid "DECORATIONS"
+msgstr "DECORACIONS"
+
+msgid "STRETCH BEZELS (4K & ULTRAWIDE)"
+msgstr "ESTIRAR MOTLLURES (4K I ULTRAWIDE)"
+
+msgid "SHOW TATTOO OVER BEZEL"
+msgstr "MOSTRAR CALCOMANIA A DAMUNT DE LA MOTLLURA"
+
+msgid "SYSTEM CONTROLLERS"
+msgstr "CONTROLADORS DE SISTEMA"
+
+msgid "CUSTOM IMAGE"
+msgstr "IMATGE PERSONALITZADA"
+
+msgid "Show an image overlaid on top of the bezel."
+msgstr "Mostrar una imatge sobre-posada al damunt d’una motllura."
+
+msgid "TATTOO CORNER"
+msgstr "CANTONADA DE LA CALCOMANIA"
+
+msgid "NORTH WEST"
+msgstr "NORD-OEST"
+
+msgid "NORTH EAST"
+msgstr "NORD-EST"
+
+msgid "SOUTH EAST"
+msgstr "SUD-EST"
+
+msgid "SOUTH WEST"
+msgstr "SUD-OEST"
+
+msgid "CUSTOM .PNG IMAGE PATH"
+msgstr "RUTA D'IMATGE PERSONALITZADA .PNG"
+
+msgid "RESIZE TATTOO"
+msgstr "REDIMENSIONAR TATUATGE"
+
+msgid "Shrink/expand tattoo to fit within the bezel's border."
+msgstr ""
+"Contreure/expandir la calcomania per a ajustar-se al borde de la motllura."
+
+msgid "AI GAME TRANSLATION"
+msgstr "TRADUCCIÓ DEL JOC PER IA"
+
+msgid "ENABLE AI TRANSLATION SERVICE"
+msgstr "HABILITAR SERVEI DE TRADUCCIÓ IA"
+
+msgid "TARGET LANGUAGE"
+msgstr "IDIOMA DE DESTINACIÓ"
+
+msgid "AI TRANSLATION SERVICE URL"
+msgstr "URL DE SERVEI DE TRADUCCIÓ IA"
+
+msgid "PAUSE ON TRANSLATED SCREEN"
+msgstr "PAUSAR AL TRADUÏR UNA PANTALLA"
+
+msgid "AUTOCONFIGURE CONTROLLERS"
+msgstr "AUTOCONFIGURAR COMANDAMENTS"
+
+msgid "PER SYSTEM ADVANCED CONFIGURATION"
+msgstr "ADMINISTRACIÓ AVANÇADA PER SISTEMA"
+
+msgid "SCRAPER IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "S’ESTÀ OBTENINT INFORMACIÓ DELS JOCS. VOLS PARAR EL PROCÉS?"
+
+msgid "REALLY UPDATE GAMELISTS?"
+msgstr "REALMENT VOLS ACTUALITZAR LES LLISTES DE JOCS?"
+
+msgid "EMULATOR SETTINGS"
+msgstr "CONFIGURACIÓ DE L’EMULADOR"
+
+msgid "YOU MUST APPLY THE THEME BEFORE EDITING ITS CONFIGURATION"
+msgstr "HA D'APLICAR EL TEMA ABANS D'EDITAR LA SEVA CONFIGURACIÓ"
+
+msgid "THEME CONFIGURATION"
+msgstr "CONFIGURACIÓ DEL TEMA"
+
+msgid "VIEW CUSTOMIZATION"
+msgstr "MOSTRAR PERSONALITZACIÓ"
+
+msgid "GAMELIST STYLE"
+msgstr "ESTIL DE LA GAMELIST"
+
+msgid "GAMELIST VIEW STYLE"
+msgstr "ESTIL DE LA GAMELIST"
+
+msgid "automatic"
+msgstr "automàtic"
+
+msgid "basic"
+msgstr "bàsic"
+
+msgid "detailed"
+msgstr "detallat"
+
+msgid "DEFAULT GRID SIZE"
+msgstr "MIDA DE LA GRAELLA PER DEFECTE"
+
+msgid "GAMELIST THEME OPTIONS"
+msgstr "OPCIONS DEL TEMA DE LA GAMELIST"
+
+msgid "THEME OPTIONS"
+msgstr "OPCIONS DEL TEMA"
+
+msgid "DEFAULT VALUE"
+msgstr "VALOR PER DEFECTE"
+
+msgid "GAMELIST OPTIONS"
+msgstr "OPCIONS DE LA GAMELIST"
+
+msgid "SHOW FAVORITES ON TOP"
+msgstr "MOSTRAR FAVORITS PRIMER"
+
+msgid "SHOW HIDDEN FILES"
+msgstr "MOSTRAR ARXIUS OCULTS"
+
+msgid "SHOW FOLDERS"
+msgstr "MOSTRAR CARPETES"
+
+msgid "always"
+msgstr "sempre"
+
+msgid "never"
+msgstr "mai"
+
+msgid "having multiple games"
+msgstr "que tingui múltiples jocs"
+
+msgid "SHOW '..' PARENT FOLDER"
+msgstr "MOSTRAR CARPETA SUPERIOR '..'"
+
+msgid "ICONS"
+msgstr "ICONES"
+
+msgid "AFTER NAME"
+msgstr "NOM DESPRÉS"
+
+msgid "BEFORE NAME"
+msgstr "NOM ABANS"
+
+msgid "SHOW TAGS ICONS"
+msgstr "MOSTRAR ETIQUETES D’ICONA"
+
+msgid "SHOW REGION FLAG"
+msgstr "MOSTRAR BANDERA DE REGIÓ"
+
+msgid "SHOW MANUAL ICON"
+msgstr "MOSTRAR ICONA MANUAL"
+
+msgid "SHOW FILENAMES INSTEAD"
+msgstr "MOSTRAR NOM D’ARXIU ENLLOC DEL NOM DEL JOC"
+
+msgid "FILE EXTENSIONS"
+msgstr "EXTENSIONS D'ARXIU"
+
+msgid "RESET CUSTOMIZATIONS"
+msgstr "REINICIAR PERSONALITZACIONS"
+
+msgid "APPEARANCE"
+msgstr "ASPECTE"
+
+msgid "THEME SET"
+msgstr "TEMA ESTABLERT"
+
+msgid "video"
+msgstr "vídeo"
+
+msgid "grid"
+msgstr "graella"
+
+msgid "DISPLAY OPTIONS"
+msgstr "OPCIONS DE VISUALITZACIÓ"
+
+msgid "SCREENSAVER SETTINGS"
+msgstr "CONFIGURACIÓ DE L’ESTALVI DE PANTALLA"
+
+msgid "LIST TRANSITION"
+msgstr "TRANSICIÓ ENTRE LLISTES"
+
+msgid "auto"
+msgstr "automàtic"
+
+msgid "GAME LAUNCH TRANSITION"
+msgstr "TRANSICIÓ AL INICIAR UN JOC"
+
+msgid "GAME MEDIAS DURING FAST SCROLLING"
+msgstr "CONTINGUTS DE JOC DURANT EL DESPLAÇAMENT RÀPID"
+
+msgid "SHOW CLOCK"
+msgstr "MOSTRA EL RELLOTGE"
+
+msgid "ON-SCREEN HELP"
+msgstr "AJUDA EN PANTALLA"
+
+msgid "SHOW BATTERY STATUS"
+msgstr "MOSTRAR ESTAT DE LA BATERIA"
+
+msgid "ICON"
+msgstr "ICONA"
+
+msgid "ICON AND TEXT"
+msgstr "ICONA I TEXT"
+
+msgid "SHOW FOLDERS FIRST"
+msgstr "MOSTRAR CARPETES PRIMER"
+
+msgid "IGNORE LEADING ARTICLES WHEN SORTING"
+msgstr "IGNORAR ARTICLES DETERMINATS A L'ORDENAR"
+
+msgid "Ignore 'The' and 'A' if at the start."
+msgstr "Ignorar 'El' i 'Un' al principi del nom."
+
+msgid "VOLUME"
+msgstr "VOLUM"
+
+msgid "SYSTEM VOLUME"
+msgstr "VOLUM DEL SISTEMA"
+
+msgid "MUSIC VOLUME"
+msgstr "VOLUM DE LA MÚSICA"
+
+msgid "SHOW OVERLAY WHEN VOLUME CHANGES"
+msgstr "MOSTRAR SUPERPOSICIÓ AL CANVIAR EL VOLUM"
+
+msgid "MUSIC"
+msgstr "MÚSICA"
+
+msgid "FRONTEND MUSIC"
+msgstr "MÚSICA DEL FRONTAL"
+
+msgid "LOCAL FILES"
+msgstr ""
+
+msgid "MUSIC SOURCE"
+msgstr ""
+
+msgid "DISPLAY SONG TITLES"
+msgstr "MOSTRAR EL TÍTOL DE LES CANÇONS"
+
+msgid "SONG TITLE DISPLAY DURATION"
+msgstr "MOSTRAR DURADA AL NOM DE CANÇÓ"
+
+msgid "ONLY PLAY SYSTEM-SPECIFIC MUSIC FOLDER"
+msgstr "REPRODUÏR NOMÉS LA CARPETA ESPECÍFICA DEL SISTEMA"
+
+msgid "PLAY SYSTEM-SPECIFIC MUSIC"
+msgstr "REPRODUÏR MÚSICA ESPECÍFICA DEL SISTEMA"
+
+msgid "LOWER MUSIC WHEN PLAYING VIDEO"
+msgstr "ABAIXAR EL VOLUM AL REPRODUÏR VÍDEO"
+
+msgid "PLAY ONLY SONGS FROM YOUR FAVORITES PLAYLIST"
+msgstr "REPRODUEIX NOMÉS CANÇONS DE LA TEVA LLISTA DE FAVORITS"
+
+msgid "SELECTION OF FAVORITE SONGS"
+msgstr "SELECCIÓ DE CANÇONS FAVORITES"
+
+msgid "SOUNDS"
+msgstr "SONS"
+
+msgid "ENABLE NAVIGATION SOUNDS"
+msgstr "HABILITAR ELS SONS DE NAVEGACIÓ"
+
+msgid "ENABLE VIDEO PREVIEW AUDIO"
+msgstr "HABILITAR L'ÀUDIO A LES PREVISUALITZACIONS DE VÍDEO"
+
+msgid "ACCOUNT"
+msgstr "COMPTE"
+
+msgid "LINK ACCOUNT"
+msgstr ""
+
+msgid "THE SERVICE DID NOT ANSWER"
+msgstr ""
+
+msgid "LINKED AS"
+msgstr ""
+
+msgid "UNLINK ACCOUNT"
+msgstr ""
+
+msgid "UNLINK THIS ACCOUNT?"
+msgstr ""
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "PLAYLIST"
+msgstr ""
+
+msgid "NEXT TRACK"
+msgstr ""
+
+msgid "ALREADY CONNECTED"
+msgstr "JA CONNECTAT"
+
+msgid "CONNECTED"
+msgstr "CONNECTAT"
+
+#, c-format
+msgid "UNABLE TO CONNECT TO '%s'"
+msgstr "NO S’HA POGUT CONNECTAR AMB ‘%s’"
+
+msgid "WI-FI NETWORKS"
+msgstr "XARXES WI-FI"
+
+msgid "ADD A WI-FI NETWORK"
+msgstr "AFEGIR UNA XARXA WI-FI"
+
+msgid "WI-FI SSID"
+msgstr "SSID DEL WI-FI"
+
+msgid "WI-FI KEY"
+msgstr "CLAU DEL WI-FI"
+
+msgid "USE"
+msgstr "USAR"
+
+msgid "FORGET"
+msgstr "OBLIDAR"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO FORGET '%s' ?"
+msgstr "ESTÀS SEGUR DE VOLER OBLIDAR ‘%s’?"
+
+msgid "IP ADDRESS"
+msgstr "ADREÇA IP"
+
+msgid "NOT CONNECTED"
+msgstr "NO CONNECTAT"
+
+msgid "INTERNET STATUS"
+msgstr "ESTAT D'INTERNET"
+
+msgid "HOSTNAME"
+msgstr "NOM DE LA MÀQUINA"
+
+msgid "ENABLE WI-FI"
+msgstr "ACTIVAR WI-FI"
+
+msgid "WI-FI COUNTRY"
+msgstr "PAÍS DE LA WI-FI"
+
+msgid "N/A"
+msgstr "N/D"
+
+msgid "WI-FI ENABLED"
+msgstr "EL WI-FI ESTÀ ACTIU"
+
+msgid "WI-FI CONFIGURATION ERROR"
+msgstr "ERROR EN LA CONFIGURACIÓ DEL WI-FI"
+
+msgid "WIFI"
+msgstr ""
+
+msgid "ONLINE TOOLS"
+msgstr ""
+
+msgid "RETROARCH SAVE SETTINGS"
+msgstr ""
+
+msgid "DISPLAY SETTINGS"
+msgstr "AJUSTOS DE PANTALLA"
+
+msgid "DISPLAY MODE"
+msgstr ""
+
+msgid "INPUT CONTROL"
+msgstr ""
+
+msgid "JOYSTICK LED"
+msgstr ""
+
+msgid "POWER LED"
+msgstr ""
+
+msgid "BATTERYPLUS"
+msgstr ""
+
+msgid "FAN CONTROL"
+msgstr ""
+
+msgid "PERFORMANCE SETTINGS"
+msgstr ""
+
+msgid "ZRAM"
+msgstr ""
+
+msgid "ROMS SD CARD"
+msgstr ""
+
+msgid "CHOOSE SAVE BEFORE LAUNCH"
+msgstr ""
+
+msgid "Show RetroArch save state selection before launching a game."
+msgstr ""
+
+msgid "AUTO LOAD SAVE"
+msgstr ""
+
+msgid "Load quick save state automatically on game launch."
+msgstr ""
+
+msgid "AUTO SAVE STATE"
+msgstr ""
+
+msgid "Save quick save state automatically when exiting a game."
+msgstr ""
+
+msgid "ENABLE WIFI"
+msgstr ""
+
+msgid "WIFI LIST"
+msgstr ""
+
+msgid "HOTSPOT MANAGEMENT"
+msgstr ""
+
+msgid "NOT DETECTED"
+msgstr ""
+
+msgid "DETECTED"
+msgstr ""
+
+msgid "MOUNTED"
+msgstr ""
+
+msgid "NOT MOUNTED"
+msgstr ""
+
+msgid "SD CARD 2"
+msgstr ""
+
+msgid "SD1 + SD2 (DUAL)"
+msgstr ""
+
+msgid "SD2 ONLY"
+msgstr ""
+
+msgid "MAIN SD (SD1)"
+msgstr ""
+
+msgid "CURRENT MODE"
+msgstr ""
+
+msgid "ARE YOU SURE YOU WANT TO SWITCH THE ROMS SOURCE?"
+msgstr ""
+
+msgid "EMULATIONSTATION WILL RELOAD"
+msgstr ""
+
+msgid "USE MAIN SD CARD (SD1)"
+msgstr ""
+
+msgid "USE SD2 CARD ONLY"
+msgstr ""
+
+msgid "READ SD1 AND SD2 (DUAL)"
+msgstr ""
+
+msgid "SD2 CARD NOT DETECTED"
+msgstr ""
+
+msgid "MOUNTING SD2 CARD..."
+msgstr ""
+
+msgid "COULD NOT MOUNT SD2 CARD"
+msgstr ""
+
+msgid "FAILED TO PREPARE SD2 CARD"
+msgstr ""
+
+msgid "SD2 CARD IS EMPTY"
+msgstr ""
+
+msgid "FAILED TO APPLY SYSTEM CONFIG"
+msgstr ""
+
+msgid "MODE ALREADY ACTIVE"
+msgstr ""
+
+msgid "LED LIGHTING"
+msgstr ""
+
+msgid "LED EFFECT"
+msgstr ""
+
+msgid "LED BRIGHTNESS"
+msgstr "BRILLANTOR DEL LED"
+
+msgid "ZRAM SIZE"
+msgstr ""
+
+msgid "ZRAM ALGORITHM"
+msgstr ""
+
+msgid "ZRAM AUTO START"
+msgstr ""
+
+msgid "CPU MAX FREQ"
+msgstr ""
+
+msgid "CPU CORES"
+msgstr ""
+
+msgid "GPU MAX FREQ"
+msgstr ""
+
+msgid "DMC MAX FREQ"
+msgstr ""
+
+msgid "LOADER MANAGEMENT"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "EMMC LOADER"
+msgstr ""
+
+msgid "TF LOADER"
+msgstr ""
+
+msgid "UPDATE EMMC LOADER (920)"
+msgstr ""
+
+msgid "Back up the current eMMC loader before writing?"
+msgstr ""
+
+msgid "BACKUP"
+msgstr ""
+
+msgid ""
+"Confirm writing the selected loader to eMMC? A power loss during the write "
+"may brick the device."
+msgstr ""
+
+msgid "YES, WRITE"
+msgstr ""
+
+msgid "Done."
+msgstr ""
+
+msgid "NO BACKUP"
+msgstr ""
+
+msgid ""
+"Confirm writing the selected loader to eMMC WITHOUT backup? A power loss "
+"during the write may brick the device."
+msgstr ""
+
+msgid "RESTORE EMMC LOADER"
+msgstr ""
+
+msgid ""
+"Restore the eMMC loader from this backup? The current loader is backed up "
+"first. A power loss during the write may brick the device."
+msgstr ""
+
+msgid "YES, RESTORE"
+msgstr ""
+
+msgid "JOYSTICK SETTINGS"
+msgstr ""
+
+msgid "DEAD ZONE VALUE"
+msgstr ""
+
+msgid "CUSTOM DEAD ZONE"
+msgstr ""
+
+msgid "ENTER DEAD ZONE VALUE (10-1800)"
+msgstr ""
+
+msgid "VALUE OUT OF RANGE"
+msgstr ""
+
+msgid "SWAP A/B"
+msgstr ""
+
+msgid "SWAP X/Y"
+msgstr ""
+
+msgid "LINEAR TRIGGERS"
+msgstr ""
+
+msgid "JOYSTICK CALIBRATION"
+msgstr ""
+
+msgid "POWER"
+msgstr ""
+
+msgid "STATUS"
+msgstr "ESTAT"
+
+msgid "MODE"
+msgstr "MODE"
+
+msgid "BATTERY INFO"
+msgstr ""
+
+msgid "ENABLE BATTERYPLUS"
+msgstr ""
+
+msgid "BATTERY MODE"
+msgstr ""
+
+msgid "BatteryPlus Mode"
+msgstr ""
+
+msgid "Driver Mode"
+msgstr ""
+
+msgid "DELETE USAGE RECORDS"
+msgstr ""
+
+msgid "DELETE ALL BATTERY USAGE RECORDS? THIS WILL RESET CALIBRATION."
+msgstr ""
+
+msgid "RECORDS DELETED. SERVICE RESTARTED."
+msgstr ""
+
+msgid "BATTERY THRESHOLD"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "GLOBAL HOTKEYS"
+msgstr "DRECERES GLOBALS"
+
+msgid "RIGHT STICK X"
+msgstr ""
+
+msgid "RIGHT STICK Y"
+msgstr ""
+
+msgid "LEFT STICK X"
+msgstr ""
+
+msgid "LEFT STICK Y"
+msgstr ""
+
+msgid "DPAD X"
+msgstr ""
+
+msgid "DPAD Y"
+msgstr ""
+
+msgid "L3"
+msgstr ""
+
+msgid "R3"
+msgstr ""
+
+msgid "HOME"
+msgstr ""
+
+msgid "HAPPY1"
+msgstr ""
+
+msgid "R2"
+msgstr ""
+
+msgid "L2"
+msgstr ""
+
+msgid "L1"
+msgstr ""
+
+msgid "R1"
+msgstr ""
+
+msgid "HOTKEY"
+msgstr "BOTÓ DREÇERA"
+
+msgid "A"
+msgstr ""
+
+msgid "B"
+msgstr ""
+
+msgid "X"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "FAN TOGGLE"
+msgstr ""
+
+msgid "FAN SPEED"
+msgstr ""
+
+msgid "SWITCH HDMI RESOLUTION AND REBOOT?"
+msgstr ""
+
+msgid "INTERNAL PANEL"
+msgstr ""
+
+msgid "SWITCH TO INTERNAL PANEL AND REBOOT?"
+msgstr ""
+
+msgid "DISPLAY"
+msgstr ""
+
+msgid "SHOW OVERLAY WHEN BRIGHTNESS CHANGES"
+msgstr ""
+
+msgid "COLOR TEMPERATURE"
+msgstr ""
+
+msgid "PANEL CONTRAST"
+msgstr ""
+
+msgid "PANEL BLACK LEVEL"
+msgstr ""
+
+msgid "PANEL SATURATION"
+msgstr ""
+
+msgid "PANEL HUE"
+msgstr ""
+
+msgid "PANEL VERSION"
+msgstr ""
+
+msgid "PANEL ID"
+msgstr ""
+
+msgid "RESET TO DEFAULTS"
+msgstr ""
+
+msgid "QUICK ACCESS"
+msgstr "ACCÈS RÀPID"
+
+msgid "SKIP TO THE NEXT SONG"
+msgstr "SALTAR A LA SEGÜENT CANÇÓ"
+
+msgid "NOW PLAYING"
+msgstr "REPRODUÏNT ARA"
+
+msgid "REMOVE CURRENT SONG FROM THE FAVORITES PLAYLIST"
+msgstr "ESBORRAR LA CANÇÓ ACTUAL DE LA LLISTA DE FAVORITS"
+
+msgid "SAVE CURRENT SONG TO THE FAVORITES PLAYLIST"
+msgstr "DESAR LA CANÇÓ ACTUAL A LA LLISTA DE FAVORITS"
+
+msgid "LAUNCH SCREENSAVER"
+msgstr "INICIAR ESTALVI DE PANTALLA"
+
+msgid "VIEW USER MANUAL"
+msgstr "VEURE MANUAL D'USUARI"
+
+msgid "DISABLE PLANE MODE"
+msgstr "DESACTIVAR MODE AVIÓ"
+
+msgid "ENABLE PLANE MODE"
+msgstr "ACTIVAR MODE AVIÓ"
+
+msgid "RESTART EMULATIONSTATION"
+msgstr ""
+
+msgid "REALLY RESTART?"
+msgstr "ESTEU SEGUR QUE VOLEU REINICIAR?"
+
+msgid "RESTART SYSTEM"
+msgstr "REINICIAR EL SISTEMA"
+
+msgid "SUSPEND SYSTEM"
+msgstr "SUSPENDRE EL SISTEMA"
+
+msgid "REALLY SUSPEND ?"
+msgstr "ESTÀ SEGUR DE VOLER SUSPENDRE?"
+
+msgid "SHUTDOWN SYSTEM"
+msgstr "APAGAR EL SISTEMA"
+
+msgid "REALLY SHUTDOWN?"
+msgstr "ESTEU SEGUR DE VOLER APAGAR?"
+
+msgid "FAST SHUTDOWN SYSTEM"
+msgstr "APAGAR EL SISTEMA RÀPIDAMENT"
+
+msgid "Shutdown without saving metadata."
+msgstr "Apaga el sistema sense desar metadades."
+
+msgid "REALLY SHUTDOWN WITHOUT SAVING METADATA?"
+msgstr "ESTEU SEGUR QUE VOLEU APAGAR SENSE DESAR LES METADADES?"
+
+msgid "QUIT EMULATIONSTATION"
+msgstr "SORTIR D’EMULATIONSTATION"
+
+msgid "REALLY QUIT?"
+msgstr "ESTÀS SEGUR DE VOLER SORTIR?"
+
+msgid "EDIT PADTOKEY PROFILE"
+msgstr "EDITAR PERFIL COMANDAMENT-A-TECLA"
+
+msgid "CREATE PADTOKEY PROFILE"
+msgstr "CREAR PERFIL COMANDAMENT-A-TECLA"
+
+msgid "FORMAT DEVICE"
+msgstr "FORMATAR DISPOSITIU"
+
+msgid "DEVICE TO FORMAT"
+msgstr "DISPOSITIU A FORMATAR"
+
+msgid "FILE SYSTEM"
+msgstr "SISTEMA D'ARXIUS"
+
+msgid "FORMAT NOW"
+msgstr "FORMATAR ARA"
+
+msgid "SELECTED OPTIONS ARE INVALID"
+msgstr "LES OPCIONS SELECCIONADES NO SÓN VÀLIDES"
+
+msgid "ARE YOU SURE YOU WANT TO FORMAT THIS DRIVE?"
+msgstr "ESTÀ SEGUR DE VOLER FORMATAR AQUESTA UNITAT?"
+
+msgid "SAFELY EJECT A DISK"
+msgstr "EXTREURE UN DISC DE FORMA SEGURA"
+
+msgid "MERGED DRIVE"
+msgstr "UNITAT FUSIONADA"
+
+msgid "NO MERGED DRIVES FOUND"
+msgstr "NO S’HAN TROBAT UNITATS FUSIONADES"
+
+msgid "EJECT"
+msgstr "EXTREURE"
+
+msgid "NO DRIVE SELECTED"
+msgstr "CAP UNITAT SELECCIONADA"
+
+msgid "Ejecting..."
+msgstr "Extraient…"
+
+msgid "NOT PAIRED"
+msgstr "NO EMPARELLAT"
+
+msgid "PAIRED"
+msgstr "EMPARELLAT"
+
+msgid "PAIRED AS"
+msgstr "EMPARELLAT COM"
+
+msgid "ROMM"
+msgstr "ROMM"
+
+msgid "ALLOW SELF-SIGNED CERTIFICATE"
+msgstr "PERMETRE CERTIFICAT AUTO-SIGNAT"
+
+msgid "Only for HTTPS servers using a certificate you created yourself."
+msgstr "Només per a servidors HTTPS que tu mateix hagis creat."
+
+msgid "PAIR THIS DEVICE"
+msgstr "EMPARELLAR AQUEST DISPOSITIU"
+
+msgid "ENTER A PAIRING CODE"
+msgstr "ENTREU UN CODI D’EMPARELLAMENT"
+
+msgid "LIBRARY"
+msgstr "BIBLIOTECA"
+
+msgid "PAUSED"
+msgstr "PAUSAT"
+
+msgid "SYNCHRONIZING..."
+msgstr "SINCRONITZANT…"
+
+msgid "SYNC STATUS"
+msgstr "ESTAT DE LA SINCRONITZACIÓ"
+
+msgid "SYNCHRONIZE NOW"
+msgstr "SINCRONITZAR ARA"
+
+msgid "ROMM SYNCHRONIZATION STARTED"
+msgstr "LA SINCRONITZACIÓ DE ROMM HA COMENÇAT"
+
+msgid "ROMM SYNCHRONIZATION ALREADY RUNNING"
+msgstr "JA S’ESTÀ DUENT A TERME LA SINCRONITZACIÓ DE ROMM"
+
+msgid "APPLY LIBRARY CHANGES"
+msgstr "APLICAR CANVIS DE BIBLIOTECA"
+
+msgid "SYSTEMS"
+msgstr "SISTEMES"
+
+msgid "DOWNLOAD MISSING BIOS"
+msgstr "DESCARREGAR BIOS QUE FALTEN"
+
+msgid "MISSING BIOS FILES NOT ON ROMM"
+msgstr "ARXIUS DE BIOS QUE NO HI SON A ROMM"
+
+msgid "LIBRARY MANAGEMENT"
+msgstr "GESTOR DE BIBLIOTECA"
+
+msgid "Media, favorites, play time, cache"
+msgstr "Multimèdia, favorits, temps de joc, memòria cau"
+
+msgid "SERVER & ACCOUNT"
+msgstr "SERVIDOR I COMPTE"
+
+msgid "MEDIA"
+msgstr "MULTIMÈDIA"
+
+msgid "SYNC FROM LIBRARY"
+msgstr "SINCRONITZAR DES DE BIBLIOTECA"
+
+msgid "DOWNLOAD ALONG WITH ROM"
+msgstr "DESCARREGA JUNTAMENT AMB LA ROM"
+
+msgid "Besides the media synced from the library"
+msgstr "Juntament amb el multimèdia sincronitzat des de la biblioteca"
+
+msgid "IMAGE SHOWN"
+msgstr "IMATGE MOSTRADA"
+
+msgid "AUTOMATIC"
+msgstr "AUTOMÀTIC"
+
+msgid ""
+"Automatic: the cover, else the large cover, a screenshot, the title screen..."
+msgstr "Automàtic: la capsa; si no, la capsa gran, captura, pantalla de títol…"
+
+msgid "FAVORITES, PLAY TIME & SAVES"
+msgstr "FAVORITS, TEMPS DE JOC I ESTATS DESATS"
+
+msgid "SYNC FAVORITES"
+msgstr "SINCRONITZAR FAVORITS"
+
+msgid "Games in your RomM favorites are Batocera favorites."
+msgstr "Els jocs dels teus favorits de RomM també ho seran de Batocera."
+
+msgid "Send the play time of RomM games to RomM."
+msgstr "Enviar el temps de joc amb RomM."
+
+msgid "Pair this device again to allow it."
+msgstr "Torna a emparellar aquest dispositiu per autoritzar-lo."
+
+msgid "Refused by RomM: pair this device again."
+msgstr "Refusat per RomM: torna a emparellar el dispositiu."
+
+msgid "SYNC PLAY TIME"
+msgstr "SINCRONITZAR TEMPS DE JOC"
+
+msgid "SYNC SAVES"
+msgstr "SINCRONITZAR DESATS"
+
+msgid "Saves and save states follow you between devices through RomM."
+msgstr ""
+"Els desats i estats desats es mantindran entre dispositius a través de RomM."
+
+msgid "USED"
+msgstr "EMPRAT"
+
+msgid "MEDIA CACHE SIZE"
+msgstr "MEMÒRIA CAU DEL MULTIMÈDIA"
+
+msgid "CLEAN UP LOCAL CACHE"
+msgstr "NETEJAR LA MEMÒRIA CAU LOCAL"
+
+msgid "CLEANING UP..."
+msgstr "NETEJANT…"
+
+msgid "FILES REMOVED"
+msgstr "ARXIUS SUPRIMITS"
+
+msgid "SPACE FREED"
+msgstr "ESPAI LLIURAT"
+
+msgid "MAINTENANCE"
+msgstr "MANTENIMENT"
+
+msgid "FULL RESYNC"
+msgstr "RESINCRONITZACIÓ COMPLETA"
+
+msgid "UNPAIR THIS DEVICE"
+msgstr "DESEMPARELLAR AQUEST DISPOSITIU"
+
+msgid "ENTER THE SERVER ADDRESS FIRST."
+msgstr "INTRODUEIX L’ADREÇA DE SERVIDOR EN PRIMER LLOC."
+
+msgid "UNABLE TO REACH THE ROMM SERVER"
+msgstr "NO ES POT CONTACTAR AMB EL SERVIDOR ROMM"
+
+msgid "ROMM PAIRING CODE"
+msgstr "CODI D’EMPARELLAMENT ROMM"
+
+msgid "PAIRING..."
+msgstr "EMPARELLANT…"
+
+msgid "NO ROMM GAMES YET. SYNCHRONIZE FIRST."
+msgstr "ENCARA NO HI HAN JOCS ROMM. SINCRONITZA EN PRIMER LLOC."
+
+msgid "ROMM SYSTEMS"
+msgstr "SISTEMES ROMM"
+
+msgid "NO SYNCHRONIZATION IN PROGRESS"
+msgstr "NO S’ESTÀ DUENT A TERME CAP SINCRONITZACIÓ"
+
+msgid "CANCELLING..."
+msgstr "CANCEL·LANT…"
+
+msgid "SYNCHRONIZATION PAUSED"
+msgstr "SINCRONITZACIÓ PAUSADA"
+
+msgid "UNPAUSE SYNC"
+msgstr "REPRÉN LA SINCRONITZACIÓ"
+
+msgid "CANCEL SYNC"
+msgstr "CANCEL·LAR SINCRONITZACIÓ"
+
+msgid "SYNCHRONIZATION IN PROGRESS"
+msgstr "SINCRONITZACIÓ EN CURS"
+
+msgid "PAUSE SYNC"
+msgstr "PAUSAR SINCRONITZACIÓ"
+
+msgid "DOWNLOAD MEDIA AGAIN"
+msgstr "TORNAR A DESCARREGAR MULTIMÈDIA"
+
+msgid "A SYNCHRONIZATION IS RUNNING. TRY AGAIN WHEN IT IS OVER."
+msgstr "S’ESTÀ DUENT A TERME UNA SINCRONITZACIÓ. PROVA QUAN S’HAGI FINALITZAT."
+
+msgid "SELECT AT LEAST ONE MEDIA TYPE."
+msgstr "SELECCIONA COM A MÍNIM UN TIPUS DE MULTIMÈDIA."
+
+msgid ""
+"DOWNLOAD THE SELECTED MEDIA AGAIN FOR ALL ROMM GAMES NOT ON THIS DEVICE?"
+msgstr ""
+"TORNAR A DESCARREGAR EL MULTIMÈDIA SELECCIONAT PER A TOTS ELS JOCS NO "
+"PRESENTS AL DISPOSITIU?"
+
+msgid "DOWNLOADING MEDIA AGAIN"
+msgstr "TORNANT A DESCARREGAR EL MULTIMÈDIA"
+
+msgid "NO GAME DOWNLOADED FROM ROMM ON THIS DEVICE YET."
+msgstr "ENCARA NO HI HA JOCS DESCARREGATS DES DE ROMM."
+
+msgid "DOWNLOAD AGAIN"
+msgstr "TORNAR A DESCARREGAR"
+
+#, c-format
+msgid "FOR THE %d GAMES DOWNLOADED FROM ROMM?"
+msgstr "PER ALS %d JOCS DESCARREGADS DES DE ROMM?"
+
+msgid "DOWNLOADING MEDIA AGAIN IN THE BACKGROUND"
+msgstr "TORNANT A DESCARREGAR MULTIMÈDIA EN SEGON PLA"
+
+msgid "NO ROMM COLLECTIONS YET. SYNCHRONIZE FIRST."
+msgstr "ENCARA NO HI HA COL·LECCIONS. SINCRONITZA ABANS."
+
+msgid "ROMM COLLECTIONS"
+msgstr "COL·LECCIONS ROMM"
+
+msgid "DOWNLOAD SELECTED COLLECTIONS"
+msgstr "DESCARREGAR LES COL·LECCIONS SELECCIONADES"
+
+msgid "SELECT AT LEAST ONE COLLECTION."
+msgstr "SELECCIONA COM A MÍNIM UNA COL·LECCIÓ."
+
+msgid "ALL THE GAMES OF THESE COLLECTIONS ARE ALREADY ON THIS DEVICE."
+msgstr "JA TENS TOTS ELS JOCS D’AQUESTA COL·LECCIÓ EN AQUEST DISPOSITIU."
+
+msgid "DOWNLOAD"
+msgstr "DESCARREGAR"
+
+msgid "SMART COLLECTION"
+msgstr "COL·LECCIÓ INTEL·LIGENT"
+
+msgid "SERVER ADDRESS"
+msgstr "ADREÇA DE SERVIDOR"
+
+msgid "CHANGE THE ROMM SERVER?"
+msgstr "VOLS CANVIAR EL SERVIDOR ROMM?"
+
+#, c-format
+msgid ""
+"This device will be unpaired from %s and its library removed from the game "
+"lists. Downloaded games and saves are kept."
+msgstr ""
+"Aquest dispositiu serà desemparellat des de %s i la seva biblioteca serà "
+"esborrada de les llistes de jocs. Els jocs descarregats i desats es "
+"mantindran."
+
+msgid "CHANGE AND PAIR"
+msgstr "CANVIAR I EMPRARELLAR"
+
+msgid "REMOVING THE PREVIOUS LIBRARY..."
+msgstr "TREIENT DE LA BIBLIOTECA ANTERIOR…"
+
+msgid ""
+"UNPAIR THIS DEVICE FROM ROMM?\n"
+"DOWNLOADED GAMES ARE KEPT."
+msgstr ""
+"DESEMPARELLAR AQUEST DISPOSITIU DES DE ROMM?\n"
+"ELS JOCS DESCARREGATS ES MANTINDRAN."
+
+msgid "PAD TO KEYBOARD CONFIGURATION"
+msgstr "CONFIGURACIÓ DE COMANDAMENT A TECLAT"
+
+msgid "SELECT ACTIONS TO CHANGE"
+msgstr "SELECCIONA LES ACCIONS A CANVIAR"
+
+msgid "PLAYER 1"
+msgstr "JUGADOR 1"
+
+msgid "PLAYER 2"
+msgstr "JUGADOR 2"
+
+msgid "PLAYER 3"
+msgstr "JUGADOR 3"
+
+msgid "PLAYER 4"
+msgstr "JUGADOR 4"
+
+msgid "COMBINATIONS"
+msgstr "COMBINACIONS"
+
+msgid "MOUSE CURSOR"
+msgstr "CURSOR DE RATOLÍ"
+
+msgid "EMULATE MOUSE CURSOR"
+msgstr "EMULAR EL CURSOR DEL RATOLÍ"
+
+msgid "LEFT ANALOG STICK"
+msgstr "STICK ANALÒGIC ESQUERRE"
+
+msgid "RIGHT ANALOG STICK"
+msgstr "STICK ANALÒGIC DRET"
+
+msgid "EDIT DESCRIPTION"
+msgstr "EDITAR DESCRIPCIÓ"
+
+msgid "ARE YOU SURE YOU WANT TO DELETE THIS ITEM?"
+msgstr "ESTÀS SEGUR QUE VOLS ESBORRAR AQUEST ELEMENT?"
+
+msgid "DELETE MAPPING"
+msgstr "ELIMINA EL MAPATGE"
+
+msgid "USERNAME"
+msgstr "USUARI"
+
+msgid "PASSWORD"
+msgstr "CONTRASENYA"
+
+msgid "HARDCORE MODE"
+msgstr "MODE HARDCORE"
+
+msgid "Disable loading states, rewind and cheats for more points."
+msgstr "Deshabilitar càrrega d'estats, rebobinat i trucs per a més puntuació."
+
+msgid "LEADERBOARDS"
+msgstr "CLASSIFICACIONS"
+
+msgid "Compete in high-score and best time leaderboards (requires hardcore)."
+msgstr ""
+"Competeix en rècords i classificacions de millors temps (requereix mode "
+"hardcore)."
+
+msgid "VERBOSE MODE"
+msgstr "MODE DETALLAT"
+
+msgid "Show achievement progression on game launch and other notifications."
+msgstr ""
+"Mostra la progressió dels trofeus i altres notificacions al començament del "
+"joc."
+
+msgid "RICH PRESENCE"
+msgstr "PRESÈNCIA RICA"
+
+msgid "ENCORE MODE"
+msgstr "MODE BIS"
+
+msgid "Unlocked achievements can be earned again."
+msgstr "Poden guanyar-se trofeus ja assolits."
+
+msgid "AUTOMATIC SCREENSHOT"
+msgstr "CAPTURA DE PANTALLA AUTOMÀTICA"
+
+msgid "Automatically take a screenshot when an achievement is earned."
+msgstr "Pren una captura de pantalla automàticament quan es guanya un trofeu."
+
+msgid "CHALLENGE INDICATORS"
+msgstr "INDICADORS DE REPTES"
+
+msgid ""
+"Shows icons in the bottom right corner when eligible achievements can be "
+"earned."
+msgstr ""
+"Mostra icona a la cantonada inferior dreta quan es pot guanyar un trofeu."
+
+msgid "UNOFFICIAL ACHIEVEMENTS"
+msgstr "TROFEUS NO OFICIALS"
+
+msgid "Enable unlocking of unofficial achievements."
+msgstr "Habilitar desbloqueig de trofeus no oficials."
+
+msgid "RETROACHIEVEMENTS UNLOCK SOUND"
+msgstr "SO DE DESBLOQUEIG D’UN TROFEU"
+
+msgid "none"
+msgstr "cap"
+
+msgid "UNLOCK SOUND"
+msgstr "SO D’ASSOLIMENTS"
+
+msgid "SHOW RETROACHIEVEMENTS ENTRY IN MAIN MENU"
+msgstr "MOSTRAR TROFEUS AL MENÚ PRINCIPAL"
+
+msgid "View your RetroAchievements stats right from the main menu!"
+msgstr ""
+"Mostra les teves estadístiques de trofeus a la dreta del menú principal!"
+
+msgid "UNABLE TO ACTIVATE RETROACHIEVEMENTS:"
+msgstr "NO ES PODEN ACTIVAR ELS TROFEUS:"
+
+msgid "CURRENT"
+msgstr ""
+
+msgid "WIFI INTERFACE"
+msgstr ""
+
+msgid "NO WI-FI NETWORKS FOUND"
+msgstr "NO S’HA TROBAR CAP XARXA WI-FI"
+
+msgid "INPUT MANUALLY"
+msgstr "TECLEJAR MANUALMENT"
+
+msgid "WIFI SSID"
+msgstr ""
+
+msgid "CONNECTION FAILED"
+msgstr ""
+
+msgid "HOTSPOT FAILED"
+msgstr ""
+
+msgid "CLIENTS"
+msgstr ""
+
+msgid "SET A HOTSPOT PASSWORD FIRST"
+msgstr ""
+
+msgid "ENABLE HOTSPOT"
+msgstr ""
+
+msgid "HOTSPOT SSID"
+msgstr ""
+
+msgid "NOT SET"
+msgstr ""
+
+msgid "HOTSPOT PASSWORD"
+msgstr ""
+
+msgid "ENCRYPTION"
+msgstr ""
+
+msgid "WPA2"
+msgstr ""
+
+msgid "WPA2 + WPA3"
+msgstr ""
+
+msgid "OPEN NETWORK"
+msgstr ""
+
+msgid "CONNECTED DEVICES"
+msgstr ""
+
+msgid "HOTSPOT SSID CANNOT BE EMPTY"
+msgstr ""
+
+msgid "HOTSPOT SETTINGS SAVED"
+msgstr ""
+
+msgid "HOTSPOT STARTED"
+msgstr ""
+
+msgid "HOTSPOT STOPPED"
+msgstr ""
+
+msgid "KICK CLIENT"
+msgstr ""
+
+msgid "NO CLIENTS CONNECTED"
+msgstr ""
+
+msgid "CLIENT KICKED"
+msgstr ""
+
+msgid "SEARCHING WI-FI NETWORKS"
+msgstr "BUSCANT XARXES WI-FI"
+
+msgid "STEP 2: ROTATE BOTH STICKS FULL RANGE SLOWLY"
+msgstr ""
+
+msgid "PRESS OK TO START"
+msgstr ""
+
+msgid "CALIBRATION COMPLETE!"
+msgstr ""
+
+msgid "STEP 1: KEEP BOTH STICKS COMPLETELY STILL"
+msgstr ""
+
+msgid "CENTER SAMPLING COMPLETE!"
+msgstr ""
+
+msgid "PRESS OK TO START RANGE CALIBRATION"
+msgstr ""
+
+msgid "KEYBOARDTOPADS"
+msgstr "TECLATS"
+
+msgid "HOTKEYS"
+msgstr "DREÇERES"
+
+msgid "KEYS DEFINED BUT JOYSTICK NOT NAMED"
+msgstr "TECLES DEFINIDES, PERÒ COMANDAMENT NO NOMENAT"
+
+msgid "JOYSTICK NAMED BUT NO KEYS DEFINED"
+msgstr "COMANDAMENT NOMENAT, PERÒ SENSE TECLES DEFINIDES"
+
+msgid "UNPLUG AND REPLUG THE DEVICE TO APPLY"
+msgstr "DESCONNECTA I CONNECTA DE NOU EL DISPOSITIU PER APLICAR"
+
+msgid "JOYSTICK NAME"
+msgstr "NOM DEL COMANDAMENT"
+
+msgid "PRESS A KEY OR WAIT 4 SECONDS TO CLEAR"
+msgstr "PREM UNA TECLA, O ESPERA 4 SEGONS PER ESBORRAR"
+
+msgid "OVERLAYS"
+msgstr "SUPERPOSICIONS"
+
+msgid "BRIGHTNESS CYCLE"
+msgstr "CICLE DE BRILLANTOR"
+
+msgid "EXIT"
+msgstr "SORTIR"
+
+msgid "PAUSE"
+msgstr "PAUSA"
+
+msgid "COIN"
+msgstr "MONEDA"
+
+msgid "FAST FORWARD"
+msgstr "AVANÇ RÀPID"
+
+msgid "NEXT DISK"
+msgstr "DISC SEGÜENT"
+
+msgid "NEXT SLOT"
+msgstr "RANURA SEGÜENT"
+
+msgid "PREVIOUS SLOT"
+msgstr "RANURA ANTERIOR"
+
+msgid "RESET"
+msgstr "RESTABLIR"
+
+msgid "SAVE STATE"
+msgstr "DESAR ESTAT"
+
+msgid "RESTORE STATE"
+msgstr "CARREGAR ESTAT"
+
+msgid "SCREEN LAYOUT"
+msgstr "DISENY DE PANTALLA"
+
+msgid "SCREENSHOT"
+msgstr "CAPTURA"
+
+msgid "SWAP SCREEN"
+msgstr "INTERCANVIAR PANTALLES"
+
+msgid "TRANSLATION"
+msgstr "TRADUCCIÓ"
+
+msgid "VOLUME DOWN"
+msgstr "BAIXAR VOLUM"
+
+msgid "VOLUME UP"
+msgstr "PUJAR VOLUM"
+
+msgid "VOLUME MUTE"
+msgstr "SILENCIAR"
+
+msgid "START RECORDING"
+msgstr "INICIAR GRAVACIÓ"
+
+msgid "STOP RECORDING"
+msgstr "PARAR GRAVACIÓ"
+
+msgid "KEYBOARD TOGGLE"
+msgstr "ALTERNAR TECLATT"
+
+msgid "KEY ASSIGNED TWICE"
+msgstr "TECLA ASSIGNADA 2 COPS"
+
+#, c-format
+msgid "%d of %d softcore points"
+msgstr "%d de %d punts (softcore)"
+
+#, c-format
+msgid "%d of %d hardcore points"
+msgstr "%d de %d punts (hardcore)"
+
+#, c-format
+msgid "%d%% (%d of %d)"
+msgstr "%d%% (%d de %d)"
+
+msgid "Softcore points"
+msgstr "Punts (softcore)"
+
+msgid "Points (hardcore)"
+msgstr "Punts (hardcore)"
+
+msgid "Rank"
+msgstr "Posició"
+
+msgid "VIEW DETAILS"
+msgstr "VEURE DETALLS"
+
+msgid "FILE BROWSER"
+msgstr "EXAMINAR"
+
+msgid "PARENT FOLDER"
+msgstr "CARPETA PRINCIPAL"
+
+msgid "SCREENSHOTS FOLDER"
+msgstr "CARPETA DE CAPTURES DE PANTALLA"
+
+msgid "SELECT BEZELS TO INSTALL/REMOVE"
+msgstr "SELECCIONI LES MOTLLURES A INSTAL·LAR/ELIMINAR"
+
+msgid "Points"
+msgstr "Punts"
+
+msgid "Unlocked on"
+msgstr "Desbloquejat el"
+
+msgid "THIS GAME HAS NO ACHIEVEMENTS YET"
+msgstr "AQUEST JOC ENCARA NO TÉ TROFEUS"
+
+msgid "Achievements (softcore)"
+msgstr "Trofeus (softcore)"
+
+msgid "Achievements (hardcore)"
+msgstr "Trofeus (hardcore)"
+
+#, c-format
+msgid "%d%% complete"
+msgstr "%d%% completat"
+
+msgid "VIEW OPTIONS"
+msgstr "VEURE OPCIONS"
+
+msgid "NAVIGATION"
+msgstr "NAVEGACIÓ"
+
+msgid "OTHER FILTERS"
+msgstr "ALTRES FILTRES"
+
+msgid "SELECT RANDOM GAME"
+msgstr "SELECCIONAR JOC ALEATORI"
+
+msgid "JUMP TO GAME BEGINNING WITH THE LETTER"
+msgstr "ANAR AL JOC QUE COMENCI PER LA LLETRA"
+
+msgid "SORT GAMES BY"
+msgstr "ORDENA ELS JOCS PER"
+
+msgid "DYNAMIC COLLECTION"
+msgstr "COL·LECCIÓ DINÀMICA"
+
+msgid "EDIT DYNAMIC COLLECTION FILTERS"
+msgstr "EDITAR FILTRES DE COL·LECCIÓ DINÀMICA"
+
+msgid "CUSTOM COLLECTION"
+msgstr "COL·LECCIÓ PERSONALITZADA"
+
+msgid "DELETE COLLECTION"
+msgstr "ELIMINAR COL·LECCIÓ"
+
+msgid "COLLECTION"
+msgstr "COL·LECCIÓ"
+
+msgid "VIEW PAD TO KEYBOARD INFORMATION"
+msgstr "VEURE INFORMACIÓ DE COMANDAMENT A TECLAT"
+
+msgid "ADVANCED SYSTEM OPTIONS"
+msgstr "OPCIONS AVANÇADES DE SISTEMA"
+
+msgid "RESET FILTERS"
+msgstr "RESTABLIR FILTRES"
+
+msgid "REALLY UPDATE?"
+msgstr "ESTEU SEGUR QUE VOLEU ACTUALITZAR?"
+
+#, c-format
+msgid ""
+"YOU ARE CURRENTLY USING VERSION %s\n"
+"DO YOU WANT TO UPDATE TO VERSION %s?"
+msgstr ""
+"ESTEU USANT LA VERSIÓ %s\n"
+"VOLEU ACTUALITZAR A LA VERSIÓ %s?"
+
+#, c-format
+msgid ""
+"UNOFFICIAL SYSTEM MODIFICATIONS DETECTED.\n"
+"UPGRADING COULD BREAK YOUR SYSTEM.\n"
+"DO YOU WANT TO UPDATE TO VERSION %s?"
+msgstr ""
+"S’HAN DETECTAT MODIFICACIONS NO OFICIALS AL SISTEMA.\n"
+"ACTUALITZAR POT CORROMPRE EL SISTEMA.\n"
+"VOLEU ACTUALITZAR A LA VERSIÓ %s?"
+
+msgid "NETWORK CONNECTION NEEDED"
+msgstr "ES REQUEREIX CONNEXIÓ A LA XARXA"
+
+msgid "NO UPDATE AVAILABLE"
+msgstr "NO S'HA TROBAT CAP ACTUALITZACIÓ"
+
+#, c-format
+msgid "UPDATING %s"
+msgstr "ACTUALITZANT %s"
+
+msgid "UPDATE IS READY"
+msgstr "L’ACTUALITZACIÓ ESTÀ PREPARADA"
+
+msgid "REBOOT TO APPLY"
+msgstr "REINICIEU PER APLICAR"
+
+msgid "TARGET ARCHITECTURE"
+msgstr "ARQUITECTURA DE DESTINACIÓ"
+
+msgid "NETWORK REQUIRED"
+msgstr "ES REQUEREIX CONNEXIÓ A INTERNET"
+
+msgid "INVALID PARAMETERS"
+msgstr "VALORS NO VÀLIDS"
+
+msgid "THE INTERNAL STORAGE CANNOT BE INSTALLED TO"
+msgstr "NO ES POT INSTAL·LAR EN L’EMMAGATZEMATGE INTERN"
+
+msgid "THIS DISK CONTAINS ANDROID"
+msgstr "EL DISC CONTÉ ANDROID"
+
+msgid ""
+"BATOCERA WILL BE INSTALLED ALONGSIDE ANDROID, NOT REPLACE IT. THE ANDROID "
+"USERDATA PARTITION WILL BE SHRUNK AND WIPED: APPS, GAMES, PHOTOS AND ANY "
+"OTHER FILES STORED IN ANDROID WILL BE LOST. ANDROID ITSELF STAYS INSTALLED "
+"AND WILL START AS A NEWLY RESET DEVICE."
+msgstr ""
+"BATOCERA S'INSTAL·LARÀ DESPRÉS D’ANDROID, NO EL SOBREESCRIURÀ. LA PARTICIÓ "
+"D'USUARI D'ANDROID ES REDUIRÀ I S'ESBORRARÀ: ES PERDRAN APLICACIONS, JOCS, "
+"FOTOS I QUALSEVOL ALTRE FITXER EMMAGATZEMAT A ANDROID. ANDROID COM A TAL ES "
+"MANTINDRÀ INSTAL·LAT I COMENÇARÀ COM UN NOU DISPOSITIU RESETEJAT."
+
+msgid "BACK UP ANYTHING YOU WANT TO KEEP BEFORE CONTINUING."
+msgstr ""
+"FES CÒPIA DE SEGURETAT DE TOT EL QUE VULGUIS CONSERVAR ABANS DE CONTINUAR."
+
+msgid "CONTINUE?"
+msgstr "CONTINUAR?"
+
+msgid "INSTALL TO INTERNAL STORAGE"
+msgstr "INSTAL·LAR EN L’EMMAGATZEMATGE INTERN"
+
+msgid "ANDROID"
+msgstr "ANDROID"
+
+msgid "ANDROID STORAGE SIZE"
+msgstr "MIDA DE L’EMMAGATZEMATGE ANDROID"
+
+msgid "Android user data is erased, Batocera uses the rest."
+msgstr "Dades d’usuari Android esborrat; Batocera usa la resta."
+
+msgid "DATA"
+msgstr "DADES"
+
+msgid "COPY FROM THE SD CARD"
+msgstr "COPIAR DES DE LA TARGETA SD"
+
+msgid "EVERYTHING"
+msgstr "QUALSEVOL"
+
+msgid "SETTINGS AND BIOS ONLY"
+msgstr "NOMÉS CONFIGURACIÓ I BIOS"
+
+msgid "NOTHING"
+msgstr "RES"
+
+msgid "PLUG IN THE CHARGER BEFORE INSTALLING TO THE INTERNAL STORAGE."
+msgstr "ENDOLLA EL CARREGADOR ABANS D’INSTAL·LAR EN L’EMMAGATZEMATGE INTERN."
+
+msgid "THE SELECTED DATA DOES NOT FIT ON THE INTERNAL STORAGE."
+msgstr "LA SELECCIÓ NO HI CAP EN L’EMMAGATZEMATGE INTERN."
+
+msgid "START THE INSTALL?"
+msgstr "COMENÇAR LA INSTAL·LACIÓ?"
+
+msgid "SAVESTATE MANAGER"
+msgstr "ADMINISTRADOR D'ESTATS DE JOC"
+
+msgid "QUICK SAVE"
+msgstr ""
+
+msgid "SLOT"
+msgstr "RANURA"
+
+msgid "START FROM BEGINNING"
+msgstr ""
+
+msgid "COPY TO FREE SLOT"
+msgstr "COPIAR A UNA RANURA LLIURE"
+
+msgid "SCRAPING DATABASE"
+msgstr "BASE DE DADES D’INFORMACIÓ DE JOCS"
+
+msgid "SOURCE"
+msgstr "ORIGEN"
+
+msgid "SCRAPE FROM"
+msgstr "OBTENIR INFORMACIÓ DE"
+
+msgid "FILTERS"
+msgstr "FILTRES"
+
+msgid "GAMES TO SCRAPE FOR"
+msgstr "JOCS DELS QUE OBTENIR INFORMACIÓ"
+
+msgid "GAMES MISSING ANY MEDIA"
+msgstr "JOCS QUE MANQUEN D’ALGUN CONTINGUT"
+
+msgid "GAMES MISSING ALL MEDIA"
+msgstr "JOCS SENSE CAP CONTINGUT"
+
+msgid "IGNORE RECENTLY SCRAPED GAMES"
+msgstr "IGNORAR JOCS AMB CONTINGUTS OBTINGUTS RECENTMENT"
+
+msgid "LAST DAY"
+msgstr "DARRER DIA"
+
+msgid "LAST WEEK"
+msgstr "DARRERA SETMANA"
+
+msgid "LAST 15 DAYS"
+msgstr "DARRERS 15 DÍES"
+
+msgid "LAST MONTH"
+msgstr "DARRER MES"
+
+msgid "LAST 3 MONTHS"
+msgstr "DARRERS 3 MESOS"
+
+msgid "LAST YEAR"
+msgstr "DARRER ANY"
+
+msgid "SCRAPE NOW"
+msgstr "INICIAR L’OBTENCIÓ D’INFORMACIÓ"
+
+msgid "IMAGE SOURCE"
+msgstr "ORIGEN DE LA IMATGE"
+
+msgid "TITLE SCREENSHOT"
+msgstr "CAPTURA DEL TÍTOL"
+
+msgid "MIX V1"
+msgstr "MIX V1"
+
+msgid "MIX V2"
+msgstr "MIX V2"
+
+msgid "BOX 2D"
+msgstr "CAPSA 2D"
+
+msgid "BOX 3D"
+msgstr "CAPSA 3D"
+
+msgid "FAN ART"
+msgstr "FAN ART"
+
+msgid "BOX SOURCE"
+msgstr "ORIGEN DE LA CAPSA"
+
+msgid "LOGO SOURCE"
+msgstr "ORIGEN DEL LOGO"
+
+msgid "HD WHEEL"
+msgstr "RODA ALTA DEFINICIÓ"
+
+msgid "WHEEL"
+msgstr "RODA"
+
+msgid "MARQUEE"
+msgstr "MARQUESINA"
+
+msgid "PREFERED REGION"
+msgstr "REGIÓ PREFERENT"
+
+msgid "OVERWRITE NAMES"
+msgstr "SOBRESCRIURE NOMS"
+
+msgid "OVERWRITE DESCRIPTIONS"
+msgstr "SOBREESCRIURE DESCRIPCIONS"
+
+msgid "OVERWRITE MEDIAS"
+msgstr "SOBREESCRIURE ARXIUS MULTIMÈDIA"
+
+msgid "SCRAPE FOR"
+msgstr "OBTENIR CONTINGUTS DE"
+
+msgid "SHORT NAME"
+msgstr "NOM CURT"
+
+msgid "COMMUNITY RATING"
+msgstr "PUNTUACIÓ DE LA COMUNITAT"
+
+msgid "VIDEO"
+msgstr "VÍDEO"
+
+msgid "BEZEL (16:9)"
+msgstr "MOTLLURA (16:9)"
+
+msgid "BOX BACKSIDE"
+msgstr "CONTRACOBERTA DE LA CAPSA"
+
+msgid "MAP"
+msgstr "MAPA"
+
+msgid "MANUAL"
+msgstr "MANUAL"
+
+msgid "PADTOKEY SETTINGS"
+msgstr "AJUSTOS COMANDAMENT-A-TECLA"
+
+msgid "MANUAL SCRAPE"
+msgstr "OBTENCIÓ MANUAL D’INFORMACIÓ DE JOCS"
+
+msgid "INCLUDED SCRAPERS"
+msgstr "SERVIDORS D’INFORMACIÓ DE JOCS"
+
+msgid "SCREENSCRAPER"
+msgstr "SCREENSCRAPER"
+
+msgid "IGDB"
+msgstr "IGDB"
+
+msgid "CLIENT ID"
+msgstr "ID DE CLIENT"
+
+msgid "CLIENT SECRET"
+msgstr "CONTRASENYA DE CLIENT"
+
+msgid ""
+"WARNING: SOME OF YOUR SELECTED SYSTEMS DO NOT HAVE A PLATFORM SET. RESULTS "
+"MAY BE FOR DIFFERENT SYSTEMS!\n"
+"CONTINUE ANYWAY?"
+msgstr ""
+"AVÍS: ALGUN SISTEMA SELECCIONAT NO TÉ PLATAFORMA.\n"
+"ELS RESULTATS PODER SER DE DIFERENTS SISTEMES!\n"
+"VOLS CONTINUAR?"
+
+msgid "SCRAPING IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "OBTENCIÓ D’INFORMACIÓ EXECUTANT-SE. VOLS PARAR-LO?"
+
+#, c-format
+msgid "LINK %s ACCOUNT"
+msgstr ""
+
+msgid "STARTING THE SERVICE..."
+msgstr ""
+
+msgid "ENTER DETAILS"
+msgstr ""
+
+msgid "AND ENTER THE CODE"
+msgstr ""
+
+msgid "ACCOUNT LINKED"
+msgstr ""
+
+msgid "LINKING FAILED"
+msgstr ""
+
+msgid "DEVICE OPTIONS"
+msgstr "OPCIONS DE DISPOSITIU"
+
+msgid "DISCONNECT"
+msgstr "DESCONNECTAR"
+
+msgid "CONNECT"
+msgstr "CONNECTAR"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO CONNECT TO '%s' ?"
+msgstr "ESTÀS SEGUR DE VOLER CONNECTAR ‘%s’?"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO DISCONNECT '%s' ?"
+msgstr "ESTÀS SEGUR DE VOLER DESCONNECTAR ‘%s’?"
+
+msgid "PAIR A BLUETOOTH DEVICE"
+msgstr "APARELLAR UN DISPOSITIU BLUETOOTH"
+
+msgid "PAIR"
+msgstr "ENLLAÇAR"
+
+msgid "NO MISSING BIOS FILES"
+msgstr "NO FALTEN ARXIUS DE BIOS"
+
+msgid "Installed systems"
+msgstr "Sistemes instal·lats"
+
+msgid "refresh"
+msgstr "actualitzar"
+
+msgid "NO MISSING BIOS"
+msgstr "NO FALTEN BIOS"
+
+msgid "CONTROLLER SETTINGS"
+msgstr "AJUSTOS DE COMADAMENT"
+
+msgid "CONTROLLER & BLUETOOTH SETTINGS"
+msgstr "AJUSTOS DE COMANDAMENTS I BLUETOOTH"
+
+msgid "CONTROLLERS PRIORITY"
+msgstr "PRIORITAT DEL COMANDAMENT"
+
+msgid "PLAYER ASSIGNMENTS"
+msgstr "ASSIGNACIONS DE JUGADOR"
+
+#, c-format
+msgid "CONTROLLER #%i"
+msgstr "COMANDAMENT #%i"
+
+#, c-format
+msgid "P%i'S CONTROLLER"
+msgstr "COMANDAMENT DEL J%i"
+
+#, c-format
+msgid "GUN #%i"
+msgstr ""
+
+msgid "RED"
+msgstr "VERMELL"
+
+msgid "ORANGE"
+msgstr "TARONJA"
+
+msgid "YELLOW"
+msgstr "GROC"
+
+msgid "GREEN"
+msgstr "VERD"
+
+msgid "CYAN"
+msgstr "CIAN"
+
+msgid "BLUE"
+msgstr "BLAU"
+
+msgid "PURPLE"
+msgstr "PORPRA"
+
+msgid "PINK"
+msgstr "ROSA"
+
+msgid "WHITE"
+msgstr "BLANC"
+
+msgid "CONTROLLER MAPPING"
+msgstr "MAPATGE DE COMANDAMENTS"
+
+msgid ""
+"YOU ARE GOING TO MAP A CONTROLLER. MAP BASED ON THE BUTTON'S POSITION, NOT "
+"ITS PHYSICAL LABEL. IF YOU DO NOT HAVE A SPECIAL BUTTON FOR HOTKEY, USE THE "
+"SELECT BUTTON. SKIP ALL BUTTONS/STICKS YOU DO NOT HAVE BY HOLDING ANY "
+"BUTTON. PRESS THE SOUTH BUTTON TO CONFIRM WHEN DONE."
+msgstr ""
+"ES FARÀ EL MAPATGE D'UN COMANDAMENT. AQUEST ES BASA EN LA POSICIÓ DELS "
+"BOTONS, NO EN LA SEVA ETIQUETA FÍSICA. SI NO DISPOSA D'UN BOTÓ ESPECIAL PER "
+"A USAR-LO DE DREÇERA, USI EL BOTÓ SELECT. OMITI TOTS ELS BOTONS O PALANQUES "
+"QUE NO DISPOSI MANTENINT QUALSEVOL BOTÓ. PREMI EL BOTÓ SUD PER A CONFIRMAR "
+"QUAN ACABI."
+
+msgid "SHOW CONTROLLER NOTIFICATIONS"
+msgstr "MOSTRAR NOTIFICACIONS DE COMANDAMENT"
+
+msgid "SHOW CONTROLLER ACTIVITY"
+msgstr "MOSTRAR L'ACTIVITAT DEL COMANDAMENT"
+
+msgid "SHOW CONTROLLER BATTERY LEVEL"
+msgstr "MOSTRAR EL NIVELL DE BATERIA DEL COMANDAMENT"
+
+msgid "BEHAVIOR"
+msgstr "COMPORTAMENT"
+
+msgid "JOYSTICKS HOTKEYS"
+msgstr "DRECERES DEL COMANDAMENT"
+
+msgid "RESTRICT JOYSTICKS HOTKEYS TO EXIT"
+msgstr "RESTRINGIR DRECERES DELS COMANDAMENTS PER SORTIR"
+
+msgid "TRACKBALLS AND SPINNERS"
+msgstr "TRACKBALLS I SPINNERS"
+
+msgid "LED HARDWARE"
+msgstr "LED DE MAQUINARI"
+
+msgid "ENABLE LED"
+msgstr "HABILITAR LED"
+
+msgid "LED MODE"
+msgstr "MODE LED"
+
+msgid "STATIC"
+msgstr "ESTÀTIC"
+
+msgid "RAINBOW"
+msgstr "ARC DE SANT MARTÍ"
+
+msgid "CHROMA"
+msgstr "CHROMA"
+
+msgid "PULSE"
+msgstr "PULSE"
+
+msgid "BATTERY"
+msgstr "BATERIA"
+
+msgid "BATTERY LEVELS"
+msgstr "NIVELLS DE BATERIA"
+
+msgid "EDIT BATTERY LEVELS"
+msgstr "EDITAR ELS NIVELLS DE BATERIA"
+
+msgid "COLOR PRESET"
+msgstr "PRESELECCIÓ DE COLOR"
+
+msgid "NUMBER OF LEVELS"
+msgstr "NOMBRE DE NIVELLS"
+
+#, c-format
+msgid "LEVEL %i"
+msgstr "NIVELL %i"
+
+msgid "FROM BATTERY LEVEL"
+msgstr "DES DE NIVELL DE BATERIA"
+
+msgid "COLOR"
+msgstr "COLOR"
+
+msgid "EFFECT"
+msgstr "EFECTE"
+
+msgid "FIXED"
+msgstr "FIX"
+
+msgid "BLINK"
+msgstr "PARPELLEIG"
+
+msgid "CHARGER PLUGGED IN"
+msgstr "CARREGADOR ENDOLLAT"
+
+msgid "PULSE LEVEL COLOR"
+msgstr "NIVELL DE COLOR DEL POLS"
+
+msgid "LEVEL COLOR"
+msgstr "NIVELL DE COLOR"
+
+msgid "BLINKING GREEN"
+msgstr "VERD PARPELLEJANT"
+
+msgid "PULSING GREEN"
+msgstr "VERD POLSANT"
+
+msgid "WHILE CHARGING"
+msgstr "MENTRE ES CARREGA"
+
+msgid "WHEN FULL"
+msgstr "QUAN ESTIGUI CARREGADA"
+
+msgid "RESET TO DEFAULT"
+msgstr "RESTABLIR PER DEFECTE"
+
+msgid "SOUTH"
+msgstr "SUD"
+
+msgid "EAST"
+msgstr "EST"
+
+msgid "NORTH"
+msgstr "NORD"
+
+msgid "WEST"
+msgstr "OEST"
+
+msgid "D-PAD UP"
+msgstr "D-PAD AMUNT"
+
+msgid "D-PAD DOWN"
+msgstr "D-PAD AVALL"
+
+msgid "D-PAD LEFT"
+msgstr "D-PAD ESQUERRA"
+
+msgid "D-PAD RIGHT"
+msgstr "D-PAD DRETA"
+
+msgid "LEFT SHOULDER"
+msgstr "BOTÓ ESQUERRE (LB/R1)"
+
+msgid "RIGHT SHOULDER"
+msgstr "BOTÓ DRET (RB/R1)"
+
+msgid "LEFT TRIGGER"
+msgstr "GALLET ESQUERRE"
+
+msgid "RIGHT TRIGGER"
+msgstr "GALLET DRET"
+
+msgid "LEFT STICK PRESS"
+msgstr "PRESSIÓ ANALÒGIC ESQUERRE"
+
+msgid "RIGHT STICK PRESS"
+msgstr "PRESSIÓ ANALÒGIC DRET"
+
+msgid "NO DEVICE FOUND (JAMMASD, IPAC...)"
+msgstr "DISPOSITIU NO TROBAT (JAMMASD, IPAC…)"
+
+msgid "DECLARE A NEW GLOBAL HOTKEY"
+msgstr "DECLARAR UNA NOVA DREÇERA GLOBAL"
+
+msgid "YOU'VE 4 SECONDS TO PRESS EXACTLY 2 TIMES THE GLOBAL HOTKEY"
+msgstr "TENS 4 SEGONS PER PITJAR 2 COPS LA DREÇERA GLOBAL"
+
+msgid "NO GLOBAL HOTKEY DETECTED"
+msgstr "DREÇERA GLOBAL NO DETECTADA"
+
+msgid "MORE THAN ONE GLOBAL HOTKEY DETECTED"
+msgstr "S’HA DETECTAT MÉS D’UNA DREÇERA GLOBAL"
+
+msgid "DECLARE A NEW TRACKBALL"
+msgstr "DECLARAR UN NOU TRACKBALL"
+
+msgid "DECLARE A NEW SPINNER"
+msgstr "DECLARAR UN NOU SPINNER"
+
+msgid "TRACKBALLS"
+msgstr "TRACKBALLS"
+
+msgid "USER DEFINED"
+msgstr "PERSONALITZAT"
+
+msgid "DO YOU WANT TO REMOVE THIS TRACKBALL"
+msgstr "VOLS ELIMINAR AQUEST TRACKBALL"
+
+msgid "SPINNERS"
+msgstr "SPINNERS"
+
+msgid "DO YOU WANT TO REMOVE THIS SPINNER"
+msgstr "VOLS ELIMINAR AQUEST SPINNER"
+
+msgid "YOU'VE 8 SECONDS TO MOVE THE DEVICE AS MUCH AS POSSIBLE"
+msgstr "TENS 8 SEGONS PER A MOURE EL DISPOSITIU TANT COM PUGUIS"
+
+msgid "BORDER SIZE"
+msgstr "MIDA DE LA VORA"
+
+msgid "THIN"
+msgstr "FI"
+
+msgid "MEDIUM"
+msgstr "MITJÀ"
+
+msgid "BIG"
+msgstr "GRAN"
+
+msgid "BORDER MODE"
+msgstr "MODE DE VORES"
+
+msgid "NORMAL"
+msgstr "NORMAL"
+
+msgid "IN GAME ONLY"
+msgstr "NOMÉS EN EL JOC"
+
+msgid "HIDDEN"
+msgstr "OCULT"
+
+msgid "BORDER COLOR"
+msgstr "COLOR DE LES VORES"
+
+msgid "BORDER RATIO"
+msgstr "RELACIÓ DE LA VORA"
+
+msgid "CAMERA CONTRAST"
+msgstr "CONTRAST DE CÀMERA"
+
+msgid "Daytime/Bright Sunlight (40)"
+msgstr "Diürna/Clar solejat (40)"
+
+msgid "Default (50)"
+msgstr "Per defecte (50)"
+
+msgid "Dim Display/Evening (60)"
+msgstr "Atenuat/Vespre (60)"
+
+msgid "CAMERA BRIGHTNESS"
+msgstr "BRILLANTOR DE CÀMERA"
+
+msgid "Daytime/Bright Sunlight (80)"
+msgstr "Diürn/Clar solejat (80)"
+
+msgid "Default (100)"
+msgstr "Per defecte (100)"
+
+msgid "Dim Display/Evening (120)"
+msgstr "Atenuat/Vesper (120)"
+
+msgid "CAMERA EXPOSURE"
+msgstr "EXPOSICIÓ DE CÀMERA"
+
+msgid "Projector/CRT (-5)"
+msgstr "Projector/CRT (-5)"
+
+msgid "Projector/CRT (-6)"
+msgstr "Projector/CRT (-6)"
+
+msgid "Default (-7)"
+msgstr "Per defecte (-7)"
+
+msgid "Other (-8)"
+msgstr "Altres (-8)"
+
+msgid "Other (-9)"
+msgstr "Altres (-9)"
+
+msgid "RECOIL"
+msgstr "RETROCÉS"
+
+msgid "GUN"
+msgstr "PISTOLA"
+
+msgid "MACHINE GUN"
+msgstr "METRALLADORA"
+
+msgid "QUIET GUN"
+msgstr "PISTOLA SILENCIADA"
+
+msgid "QUIET MACHINE GUN"
+msgstr "METRALLADORA SILENCIADA"
+
+msgid "JOYSTICK"
+msgstr "PALANCA"
+
+msgid "MOUSE ONLY"
+msgstr "NOMÉS RATOLÍ"
+
+msgid "HAND"
+msgstr "MÀ"
+
+msgid "LEFT"
+msgstr "ESQUERRA"
+
+msgid "RIGHT"
+msgstr "DRETA"
+
+msgid "GAME MEDIA"
+msgstr "CONTINGUTS DE JOC"
+
+msgid "VIEW GAME MANUAL"
+msgstr "VEURE MANUAL DEL JOC"
+
+msgid "VIEW GAME MAGAZINE"
+msgstr "VEURE MAGAZINE DEL JOC"
+
+msgid "VIEW GAME MAP"
+msgstr "VEURE EL MAPA DEL JOC"
+
+msgid "VIEW FULLSCREEN VIDEO"
+msgstr "VEURE VÍDEO A PANTALLA COMPLETA"
+
+msgid "VIEW GAME MEDIA"
+msgstr "VEURE ARXIUS MULTIMÈDIA DEL JOC"
+
+msgid "GAME"
+msgstr "JOC"
+
+msgid "OPEN"
+msgstr "OBRIR"
+
+msgid "START A NETPLAY GAME"
+msgstr "COMENÇAR UN JOC NETPLAY"
+
+msgid "START GAME"
+msgstr "INICIAR JOC"
+
+msgid "HOST A NETPLAY GAME"
+msgstr "ALLOTJAR UN JOC NETGAME"
+
+msgid "PUBLICLY ANNOUNCE GAME"
+msgstr "MOSTRAR COM PARTIDA PÚBLICA"
+
+msgid "PLAYER PASSWORD"
+msgstr "CONTRASENYA DEL JUGADOR"
+
+msgid "VIEWER PASSWORD"
+msgstr "CONTRASENYA PER ESPECTADORS"
+
+msgid "FIND SIMILAR GAMES..."
+msgstr "CERCAR JOCS SIMILARS…"
+
+msgid "DOWNLOAD FROM ROMM"
+msgstr "DESCARREGA DES DE ROMM"
+
+msgid "GAME DOWNLOADED"
+msgstr "JOCS DESCARREGATS"
+
+msgid "DELETE ITEM"
+msgstr "ESBORRAR ELEMENT"
+
+msgid "DELETE GAME"
+msgstr "ESBORRAR JOC"
+
+msgid "NFC"
+msgstr "NFC"
+
+msgid "WRITE AN NFC TAG FOR THIS GAME"
+msgstr "ESCRIURE UNA TARGETA NFC PER AQUEST JOC"
+
+#, c-format
+msgid ""
+"IN ORDER TO WRITE THE LAUNCH COMMAND FOR\n"
+"'%s'\n"
+"PRESS THE WRITE BUTTON AND THEN PLACE AN NFC TAG ON THE WRITER"
+msgstr ""
+"PER A ESCRIURE LA COMANDA D’INICI PER A\n"
+"‘%s’\n"
+"PREM EL BOTÓ GRAVAR I POSA UNA TARGETA NFC AL GRAVADOR"
+
+msgid "WRITE"
+msgstr "GRAVAR"
+
+msgid "PLACE A TAG ON THE WRITER..."
+msgstr "APROPA UNA TARGETA AL GRAVADOR…"
+
+msgid "THE TAG WAS WRITTEN SUCCESSFULLY"
+msgstr "LA TARGETA S’HA GRAVAT CORRECTAMENT"
+
+#, c-format
+msgid "REMOVE FROM %s"
+msgstr "TREURE DE %s"
+
+#, c-format
+msgid "ADD TO %s"
+msgstr "AFEGIR A %s"
+
+msgid "FAVORITES"
+msgstr "FAVORITS"
+
+msgid "ADD TO CUSTOM COLLECTION..."
+msgstr "AFEGIR A COL·LECCIÓ PERSONALITZADA…"
+
+msgid "ADVANCED GAME OPTIONS"
+msgstr "OPCIONS AVANÇADES DEL JOC"
+
+msgid "EDIT FOLDER METADATA"
+msgstr "EDITAR LA CARPETA DE METADADES"
+
+msgid "EDIT THIS GAME'S METADATA"
+msgstr "EDITAR LES METADADES DEL JOC"
+
+msgid "ADD COMBINATION KEY"
+msgstr "AFEGIR COMBINACIÓ DE TECLES"
+
+msgid "DO NOT TURN OFF THIS DEVICE"
+msgstr "NO APAGUIS AQUEST DISPOSITIU"
+
+msgid "MIGRATION IN PROGRESS"
+msgstr "MIGRACIÓ EN PROGRÈS"
+
+msgid "STARTING..."
+msgstr "COMENÇANT…"
+
+msgid "BATOCERA HAS BEEN INSTALLED TO THE INTERNAL STORAGE."
+msgstr "S’HA INSTAL·LAT BATOCERA EN L’EMMAGATZEMATGE INTERN."
+
+msgid "SHUT DOWN, THEN REMOVE THE SD CARD BEFORE STARTING AGAIN."
+msgstr "APAGAR. EXTREURE LA TARGETA SD ABANS DE TORNAR A INICIAR."
+
+msgid "SHUT DOWN"
+msgstr "APAGAR"
+
+msgid "LATER"
+msgstr "DESPRÉS"
+
+msgid "check the system/logs directory"
+msgstr "comprova la carpeta system/logs"
+
+msgid "dim"
+msgstr "atenuar pantalla"
+
+msgid "black"
+msgstr "pantalla negra"
+
+msgid "random video"
+msgstr "vídeo aleatori"
+
+msgid "slideshow"
+msgstr "presentació d’imatges"
+
+msgid "suspend"
+msgstr "suspendre"
+
+msgid "start & end"
+msgstr "inici i fi"
+
+msgid "systems"
+msgstr "sistemes"
+
+msgid "random"
+msgstr "aleatori"
+
+msgid "START SCREENSAVER AFTER"
+msgstr "ESTALVI DE PANTALLA DESPRÉS DE"
+
+msgid "SCREENSAVER TYPE"
+msgstr "COMPORTAMENT DE L'ESTALVI DE PANTALLA"
+
+msgid "STOP MUSIC ON SCREENSAVER"
+msgstr "ATURAR MÚSICA A L’ESTALVI DE PANTALLA"
+
+msgid "RANDOM VIDEO SCREENSAVER SETTINGS"
+msgstr "CONFIGURAR ESTALVI DE PANTALLA DE VÍDEO ALEATORI"
+
+msgid "VIDEO DURATION (SECS)"
+msgstr "DURACIÓ DE VIDEO (SEGONS)"
+
+msgid "USE OMX PLAYER FOR SCREENSAVER"
+msgstr "UTILITZAR REPRODUCTOR OMX A L’ESTALVI DE PANTALLA"
+
+msgid "SHOW GAME INFO"
+msgstr "MOSTRAR INFORMACIÓ DEL JOC"
+
+msgid "SHOW DATE TIME"
+msgstr "MOSTRAR DATA I HORA"
+
+msgid "DATE FORMAT"
+msgstr "FORMAT DE DATA"
+
+msgid "TIME FORMAT"
+msgstr "FORMAT D’HORA"
+
+msgid "USE MARQUEE AS GAME INFO"
+msgstr "UTILITZAR MARQUESINA COM A INFORMACIÓ DEL JOC"
+
+msgid "DECORATION SET USED"
+msgstr "CONJUNT DE DECORACIONS USAT"
+
+msgid "STRETCH VIDEOS"
+msgstr "ESTIRAR VIDEOS"
+
+msgid "MUTE VIDEO AUDIO"
+msgstr "INHABILITA EL SO DELS VÍDEOS"
+
+msgid "SCREENSAVER CONTROLS"
+msgstr "CONTROLS DE L’ESTALVI DE PANTALLA"
+
+msgid "USE CUSTOM VIDEOS"
+msgstr "UTILITZAR VÍDEOS PERSONALITZATS"
+
+msgid "CUSTOM VIDEO DIRECTORY"
+msgstr "CARPETA DE VÍDEOS PERSONALITZATS"
+
+msgid "USE VIDEOS IN SUBFOLDERS OF CUSTOM DIRECTORY"
+msgstr "USAR VIDEOS A SUBCARPETES DEL DIRECTORI PERSONALITZAT"
+
+msgid "CUSTOM VIDEO FILE EXTENSIONS"
+msgstr "PERSONALITZAR EXTENSIONES D'ARXIUS DE VIDEO"
+
+msgid "SLIDESHOW SCREENSAVER SETTINGS"
+msgstr "CONFIGURAR L’ESTALVI DE PANTALLA DE PRESENTACIÓ D’IMATGES"
+
+msgid "IMAGE DURATION (SECS)"
+msgstr "CANVIAR IMATGE CADA (SEGONS)"
+
+msgid "STRETCH IMAGES"
+msgstr "AJUSTAR IMATGES"
+
+msgid "USE CUSTOM IMAGES"
+msgstr "UTILITZAR IMATGES PERSONALITZADES"
+
+msgid "CUSTOM IMAGE DIRECTORY"
+msgstr "CARPETA D’IMATGES PERSONALITZADES"
+
+msgid "USE IMAGES IN SUBFOLDERS OF CUSTOM DIRECTORY"
+msgstr "USAR IMATGES EN SUBCARPETES DEL DIRECTORI PERSONALITZAT"
+
+msgid "CUSTOM IMAGE FILE EXTENSIONS"
+msgstr "PERSONALITZAR EXTENSIONS D'ARXIUS D'IMATGE"
+
+msgid "FILTER GAMELIST BY"
+msgstr "FILTRAR GAMELIST PER"
+
+msgid "RESET ALL FILTERS"
+msgstr "RESTABLIR FILTRES"
+
+msgid "FIND GAMES"
+msgstr "CERCAR JOCS"
+
+msgid "A FOLDER WITH THIS NAME ALREADY EXISTS"
+msgstr "JA EXISTEIX UNA CARPETA AMB AQUEST NOM"
+
+msgid "A FILE WITH THIS NAME ALREADY EXISTS"
+msgstr "JA EXISTEIX UN ARXIU AMB AQUEST NOM"
+
+msgid "AUTHORIZATION REJECTED, PAIR THIS DEVICE AGAIN"
+msgstr "AUTORITZACIÓ REBUTJADA. TORNA A EMPARELLAR EL DISPOSITIU"
+
+msgid "DOWNLOAD FAILED"
+msgstr "DESCÀRREGA FALLIDA"
+
+msgid "INSTALLATION FAILED"
+msgstr "INSTAL·LACIÓ FALLIDA"
+
+msgid "THIS GAME IS NOT AVAILABLE ON ROMM"
+msgstr "AQUEST JOC NO ESTÀ DISPONIBLE A ROMM"
+
+msgid "THIS DEVICE IS NOT PAIRED WITH ROMM"
+msgstr "EL DISPOSITIU NO ESTÀ EMPARELLAT AMB ROMM"
+
+msgid "UNABLE TO CREATE FOLDER"
+msgstr "NO HA ESTAT POSSIBLE CREAR LA CARPETA"
+
+msgid "THIS GAME IS NOT IN ROMM"
+msgstr "AQUEST JOC NO HI ÉS A ROMM"
+
+msgid "ROMM IS NOT CONFIGURED"
+msgstr "ROMM NO ESTÀ CONFIGURAT"
+
+msgid "LAST SYNC"
+msgstr "ÚLTIMA SINCRONITZACIÓ"
+
+msgid "ROMM LIBRARY"
+msgstr "BIBLIOTECA ROMM"
+
+msgid "CANCELLED"
+msgstr "CANCEL·LAT"
+
+msgid "SYNC INTERRUPTED"
+msgstr "SINCRONITZACIÓ INTERROMPUDA"
+
+msgid "MEDIA DOWNLOADED AGAIN"
+msgstr "EL MULTIMÈDIA S’HA DESCARREGAT UN ALTRE COP"
+
+msgid "SYNCHRONIZATION CANCELLED"
+msgstr "SINCRONITZACIÓ CANCEL·LADA"
+
+msgid "NOT CONFIGURED"
+msgstr "NO CONFIGURAT"
+
+msgid "SERVER UNREACHABLE"
+msgstr "SERVIDOR NO ACCESSIBLE"
+
+msgid "INVALID SERVER RESPONSE"
+msgstr "RESPOSTA DE SERVIDOR NO VÀLIDA"
+
+msgid "SYNC FAILED"
+msgstr "SINCRONITZACIÓ FALLIDA"
+
+msgid "SYNCHRONIZING GAMES"
+msgstr "SINCRONITZACIÓ DE JOCS"
+
+msgid "UPDATING GAMES"
+msgstr "ACTUALITZANT JOCS"
+
+msgid "UNABLE TO WRITE THE LIBRARY CACHE"
+msgstr "NO ES POT ESCRIURE A LA MEMÒRIA CAU DE BIBLIOTECA"
+
+msgid "SYNC INCOMPLETE"
+msgstr "SINCRONITZACIÓ INCOMPLETA"
+
+msgid "ROMM LIBRARY UPDATED"
+msgstr "BIBLIOTECA ROMM ACTUALITZADA"
+
+msgid "ROMM COLLECTIONS UPDATED"
+msgstr "COL·LECCIONS ROMM ACTUALITZADES"
+
+msgid "DOWNLOADING MEDIA"
+msgstr "DESCARREGANT MULTIMÈDIA"
+
+msgid "ROMM MEDIA DOWNLOADED"
+msgstr "MULTIMÈDIA ROMM DESCARREGADA"
+
+msgid "AUTO SAVE"
+msgstr "AUTOGUARDAT"
+
+msgid "Local files"
+msgstr ""
+
+msgid "DO YOU WANT TO SWITCH THE SCREEN ?"
+msgstr "VOL ALTERNAR LA PANTALLA?"
+
+msgid "INVALID CONTENT"
+msgstr "CONTINGUT NO VÀLID"
+
+msgid ""
+"A valid account is required. Please register an account on https://"
+"retroachievements.org"
+msgstr ""
+"Es requereix un compte vàlid. Si us plau enregistri'n un a https://"
+"retroachievements.org"
+
+msgid "GENRE"
+msgstr "GÈNERE"
+
+msgid "TAG"
+msgstr "ETIQUETA"
+
+msgid "FAMILY"
+msgstr "FAMÍLIA"
+
+msgid "PLAYERS"
+msgstr "JUGADORS"
+
+msgid "PUBLISHER/DEVELOPER"
+msgstr "DISTRIBUÏDOR/DESENVOLUPADOR"
+
+msgid "RATING"
+msgstr "VALORACIÓ"
+
+msgid "YEAR"
+msgstr "ANY"
+
+msgid "REGION"
+msgstr "REGIÓ"
+
+msgid "KIDGAME"
+msgstr "JOC APTE PER A NENS"
+
+msgid "ALREADY PLAYED"
+msgstr "JA JUGAT"
+
+msgid "HAS ACHIEVEMENTS"
+msgstr "TÉ TROFEUS"
+
+msgid "VERTICAL"
+msgstr "VERTICAL"
+
+msgid "LIGHTGUN"
+msgstr "PISTOLA DE LLUM"
+
+msgid "STEERING WHEEL"
+msgstr "VOLANT"
+
+msgid "TRACKBALL"
+msgstr "TRACKBALL"
+
+msgid "SPINNER"
+msgstr "SPINNER"
+
+msgid "DOWNLOADED"
+msgstr "DESCARREGATS"
+
+msgid "HAVING MEDIAS"
+msgstr "TENEN IMATGES/VIDEOS"
+
+msgid "MISSING MEDIAS"
+msgstr "NO TENEN IMATGES/VIDEOS"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "this game's name"
+msgstr "nom del joc"
+
+msgid "Description"
+msgstr "Descripció"
+
+msgid "this game's description"
+msgstr "descripció del joc"
+
+msgid "enter game genre"
+msgstr "introduïu el gènere"
+
+msgid "Tags"
+msgstr "Etiquetes"
+
+msgid "tags"
+msgstr "etiquetes"
+
+msgid "Sort name"
+msgstr "Nom d’ordenació"
+
+msgid "enter game sort name"
+msgstr "introduïr nom d’ordenació de joc"
+
+msgid "emulator"
+msgstr "emulador"
+
+msgid "core"
+msgstr "nucli"
+
+msgid "Image"
+msgstr "Imatge"
+
+msgid "enter path to image"
+msgstr "introdueix la ruta de la imatge"
+
+msgid "Video"
+msgstr "Vídeo"
+
+msgid "enter path to video"
+msgstr "introdueix la ruta del video"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "enter path to logo"
+msgstr "introdueix la ruta del logo"
+
+msgid "Box"
+msgstr "Capsa"
+
+msgid "enter path to box"
+msgstr "introdueix la ruta de la capsa"
+
+msgid "Fan art"
+msgstr "Fan art"
+
+msgid "enter path to fan art"
+msgstr "introdueix la ruta del fanart"
+
+msgid "Title shot"
+msgstr "Captura del títol"
+
+msgid "enter path to title shot"
+msgstr "introdueix la ruta de la captura del títol"
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "enter path to manual"
+msgstr "introdueix la ruta del manual"
+
+msgid "Magazine"
+msgstr "Magazine"
+
+msgid "enter path to magazine"
+msgstr "introdueix la ruta del magazine"
+
+msgid "Map"
+msgstr "Mapa"
+
+msgid "enter path to map"
+msgstr "introdueix la ruta del mapa"
+
+msgid "Bezel (16:9)"
+msgstr "Motllura (16:9)"
+
+msgid "enter path to bezel (16:9)"
+msgstr "introduir ruta a la motllura (16:9)"
+
+msgid "Cartridge"
+msgstr "Cartutx"
+
+msgid "enter path to cartridge"
+msgstr "introdueix la ruta del cartutx"
+
+msgid "Alt BoxArt"
+msgstr "Capsa alternativa"
+
+msgid "enter path to alt boxart"
+msgstr "introdueix la ruta de la capsa alternativa"
+
+msgid "Box backside"
+msgstr "Part posterior de la capsa"
+
+msgid "enter path to box background"
+msgstr "introdueix la ruta de la part posterior de la capsa"
+
+msgid "Wheel"
+msgstr "Wheel"
+
+msgid "enter path to wheel"
+msgstr "introdueix la ruta del wheel"
+
+msgid "Mix"
+msgstr "Mix"
+
+msgid "enter path to mix"
+msgstr "introdueix la ruta del mix"
+
+msgid "enter rating"
+msgstr "introduïu la valoració"
+
+msgid "Release date"
+msgstr "Data de publicació"
+
+msgid "enter release date"
+msgstr "introduïu la data de publicació"
+
+msgid "this game's developer"
+msgstr "desenvolupador del joc"
+
+msgid "this game's publisher"
+msgstr "distribuïdor del joc"
+
+msgid "Game family"
+msgstr "Família de joc"
+
+msgid "this game's game family"
+msgstr "família de joc del joc"
+
+msgid "Genres"
+msgstr "Gèneres"
+
+msgid "enter game genres"
+msgstr "introdueix els gèneres del joc"
+
+msgid "Arcade system"
+msgstr "Sistema arcade"
+
+msgid "this game's arcade system"
+msgstr "sistema arcade del joc"
+
+msgid "this game's number of players"
+msgstr "nombre de jugadors del joc"
+
+msgid "enter favorite"
+msgstr "introduïu el preferit"
+
+msgid "Hidden"
+msgstr "Ocult"
+
+msgid "enter hidden"
+msgstr "marcar com ocult"
+
+msgid "Kidgame"
+msgstr "Per a nens"
+
+msgid "enter kidgame"
+msgstr "marcar com a joc per a nens"
+
+msgid "Play count"
+msgstr "Contador de jugades"
+
+msgid "enter number of times played"
+msgstr "introduïu el nombre de vegades que s'ha jugat"
+
+msgid "enter last played date"
+msgstr "introduïu quan vau jugar per última vegada"
+
+msgid "Crc32"
+msgstr "Crc32"
+
+msgid "Crc32 checksum"
+msgstr "Validació de CRC32"
+
+msgid "Md5"
+msgstr "Md5"
+
+msgid "Md5 checksum"
+msgstr "Validació de MD5"
+
+msgid "how long the game has been played in total (seconds)"
+msgstr "temps que has jugat en total (SEGONS)"
+
+msgid "Languages"
+msgstr "Idiomes"
+
+msgid "this game's languages"
+msgstr "idiomes del joc"
+
+msgid "Region"
+msgstr "Regió"
+
+msgid "this game's region"
+msgstr "regió del joc"
+
+msgid "Cheevos Hash"
+msgstr "Cheevos Hash"
+
+msgid "Cheevos checksum"
+msgstr "Cheevos checksum"
+
+msgid "Cheevos Game ID"
+msgstr "ID de joc cheevos"
+
+msgid "Screenscraper Game ID"
+msgstr "ID de joc Screenscraper"
+
+msgid "MultiDisk"
+msgstr "MultiDisk"
+
+#, c-format
+msgid "%s connected"
+msgstr "%s connectat"
+
+#, c-format
+msgid "%s disconnected"
+msgstr "%s desconnectat"
+
+msgid "MOVE CURSOR"
+msgstr "MOVEU EL CURSOR"
+
+msgid "EDIT"
+msgstr "EDITA"
+
+msgid "ENABLED"
+msgstr "HABILITAT"
+
+msgid "CHANGE"
+msgstr "CANVIA"
+
+msgid "WORKING..."
+msgstr "S'ESTÀ TREBALLANT…"
+
+msgid "accept"
+msgstr "acceptar"
+
+msgid "SELECT ALL"
+msgstr "SELECCIONA-HO TOT"
+
+msgid "select all"
+msgstr "seleccionar-ho tot"
+
+msgid "SELECT NONE"
+msgstr "NO SELECCIONIS RES"
+
+msgid "select none"
+msgstr "no seleccionar res"
+
+#, c-format
+msgid "%d d"
+msgstr "%d d"
+
+#, c-format
+msgid "%d h"
+msgstr "%d h"
+
+#, c-format
+msgid "%d mn"
+msgstr "%d min"
+
+#, c-format
+msgid "%d sec"
+msgstr "%d seg"
+
+msgid "SHIFTS FOR UPPER, LOWER, AND SPECIAL"
+msgstr "ALTERNA ENTRE MAJÚSCULES, MINÚSCULES I ESPECIALS"
+
+msgid "ALT GR"
+msgstr "ALT GR"
+
+msgid "SHIFT"
+msgstr "SHIFT"
+
+msgid "SPACE"
+msgstr "ESPAI"
+
+msgid "CONFIGURING"
+msgstr "S'ESTÀ CONFIGURANT"
+
+msgid "KEYBOARD"
+msgstr "TECLAT"
+
+msgid "CEC"
+msgstr "CEC"
+
+#, c-format
+msgid "GAMEPAD %i"
+msgstr "COMANDAMENT %i"
+
+msgid "HOLD ANY BUTTON TO SKIP"
+msgstr "MANTINGUES PRESSIONAT QUALSEVOL BOTÓ PER OMETRE"
+
+msgid "-NOT DEFINED-"
+msgstr "NO S'HA DEFINIT"
+
+msgid ""
+"NO HOTKEY BUTTON HAS BEEN ASSIGNED. THIS IS REQUIRED FOR EXITING GAMES WITH "
+"A CONTROLLER. DO YOU WANT TO USE THE SELECT BUTTON AS YOUR HOTKEY?"
+msgstr ""
+"NO HAS ASSIGNAT CAP BOTÓ DRECERA. AQUEST BOTÓ EL NECESSITARÀS PER A SORTIR "
+"DELS JOCS AMB EL COMANDAMENT. VOLS USAR EL BOTÓ SELECT COM A BOTÓ DRECERA?"
+
+msgid "SET SELECT AS HOTKEY"
+msgstr "ESTABLIR SELECT COM A BOTÓ DRECERA"
+
+msgid "DO NOT ASSIGN HOTKEY"
+msgstr "NO ASSIGNAR BOTÓ DRECERA"
+
+msgid "PRESS ANYTHING"
+msgstr "PREMEU QUALSEVOL BOTÓ"
+
+msgid "ALREADY TAKEN"
+msgstr "JA ESTÀ ASSIGNAT"
+
+msgid "WELCOME"
+msgstr "BENVINGUT"
+
+msgid "NO GAMEPADS DETECTED"
+msgstr "NO S'HA DETECTAT CAP CONTROLADOR"
+
+msgid "HOLD A BUTTON ON YOUR DEVICE TO CONFIGURE IT."
+msgstr "PRESSIONA I MANTINGUES UN BOTÓ DEL TEU DISPOSITIU PER A CONFIGURAR-LO."
+
+msgid "PRESS ESC TO CANCEL."
+msgstr "PRESSIONA ESC PER CANCEL·LAR."
+
+msgid "PRESS ESC OR A HOTKEY TO CANCEL."
+msgstr "PITJA ESC O UNA DREÇERA PER A CANCEL·LAR."
+
+msgid "DISCARD CHANGES"
+msgstr "DESCARTA ELS CANVIS"
+
+msgid ""
+"CALIBRATING GUN\n"
+"Fire on targets to calibrate"
+msgstr ""
+"CALIBRANT PISTOLA\n"
+"Dispara als objectius per a calibrar"
+
+msgid "Reloaded the games list..."
+msgstr "Llista de jocs recarregada…"
+
+msgid "GAME DRIVE DETECTED"
+msgstr "UNITAT DE JOCS DETECTADA"
+
+msgid "DEVICE"
+msgstr "DISPOSITIU"
+
+msgid "MODEL"
+msgstr "MODEL"
+
+msgid "SIZE"
+msgstr "TAMANY"
+
+msgid "MOUNT"
+msgstr "MUNTATGE"
+
+msgid "Merge games from this drive partition now?"
+msgstr "Vols que es fusionin els jocs d’aquesta unitat ara?"
+
+msgid "(This will also apply on future boots)"
+msgstr "(S’aplicarà en arrencades futures)"
+
+msgid "Merge requested... Please wait."
+msgstr "Fusió realitzant-se… Si us plau, espera."
+
+msgid "MERGE FAILED"
+msgstr "LA FUSIÓ HA FALLAT"
+
+msgid "Please check the logs."
+msgstr "Si su plau, revisa els logs."
+
+msgid "NO, IGNORE THIS TIME"
+msgstr "NO, IGNORA PER ARA"
+
+msgid "NO, IGNORE FOREVER"
+msgstr "NO, IGNORA PER SEMPRE"
+
+msgid "Adding drive to ignore list..."
+msgstr "Afegint unitat a la llista d’unitats ignorades…"
+
+msgid "YES, MERGE DRIVE"
+msgstr "SÍ,FUSIONA LA UNITAT"
+
+msgid "NEW DRIVE DETECTED"
+msgstr "NOVA UNITAT DETECTADA"
+
+msgid "Format and prepare this drive for game storage?"
+msgstr "Vols formatar i preparar aquesta unitat per emmagatzemar jocs?"
+
+msgid "(ALL EXISTING DATA WILL BE ERASED)"
+msgstr "(TOTES LES DADES EXISTENTS S'ESBORRARAN)"
+
+msgid "Starting format process..."
+msgstr "S’està iniciant el procès de formatat…"
+
+msgid "FORMAT FAILED"
+msgstr "EL FORMATAT HA FALLAT"
+
+msgid "YES, FORMAT & MERGE"
+msgstr "SÍ, FORMATA I FUSIONA"
+
+msgid "NO, IGNORE"
+msgstr "NO, IGNORA"
+
+msgid "SCREEN READER ENABLED"
+msgstr "LECTOR DE PANTALLA HABILITAT"
+
+msgid "SCREEN READER DISABLED"
+msgstr "LECTOR DE PANTALLA DESHABILITAT"
+
+#, c-format
+msgid "%s IS OFFLINE"
+msgstr ""
+
+#, c-format
+msgid "%s : NOTHING TO PLAY IN THIS PLAYLIST"
+msgstr ""
+
+#, c-format
+msgid "%s IS NOT ANSWERING"
+msgstr ""
+
+#~ msgid "START NEW GAME"
+#~ msgstr "COMENÇAR NOVA PARTIDA"
+
+#~ msgid "START NEW AUTO SAVE"
+#~ msgstr "COMENÇAR NOU AUTO-DESAT"
+
+#~ msgid "Also turns on the emulator's native FPS counter, if available."
+#~ msgstr "També habilita el comptador de FPS de l'emulador, si en disposa."
+
+#~ msgid "STOP LAUNCHING THIS GAME AT STARTUP"
+#~ msgstr "NO INICIAR AQUEST JOC EN INICIAR EL SISTEMA"
+
+#~ msgid "ENABLE PUBLIC WEB API ACCESS"
+#~ msgstr "HABILITAR L'ACCÉS WEB A L'API PÚBLICA"
+
+#, c-format
+#~ msgid "Allow public web access API using %s"
+#~ msgstr "Permetre l’accès a la API web usant %s"
+
+#~ msgid "FIND ALL GAMES WITH NETPLAY/ACHIEVEMENTS"
+#~ msgstr "TROBAR TOTS ELS JOCS AMB NETPLAY/TROFEUS"
+
+#~ msgid "MENU FONT SCALE"
+#~ msgstr "MIDA DE FONT DEL MENÚ"
+
+#~ msgid "FONT SCALE"
+#~ msgstr "MIDA DE FONT"
+
+#~ msgid "THEME FONT SCALE"
+#~ msgstr "MIDA DE FONT DEL TEMA"
+
+#~ msgid "FULL SCREEN MENUS"
+#~ msgstr "MENÚS DE PANTALLA COMPLETA"
+
+#~ msgid "FORCE SMALL SCREEN THEMING"
+#~ msgstr "FORÇAR TEMES DE FONT PETITA"
+
+#~ msgid ""
+#~ "Switches to short-press North for Savestates & long-press South button "
+#~ "for Game Options"
+#~ msgstr ""
+#~ "Alternarnar entre pulsació curta del botó Nort per a Estats Desats i "
+#~ "pulsació llarga del botó Sud per a Opcions del Joc"
+
+#~ msgid "GUN MOVE TOLERENCE"
+#~ msgstr "TOLERÀNCIA DE MOVIMENT DE LA PISTOLA"
+
+#~ msgid "KEYBOARD LAYOUT"
+#~ msgstr "ESQUEMA DE TECLAT"
+
+#~ msgid "KEYBOARD VARIANT"
+#~ msgstr "VARIANT DE TECLAT"
+
+#~ msgid ""
+#~ "Select the physical keyboard layout. A reboot may be required for changes "
+#~ "to take full effect."
+#~ msgstr ""
+#~ "Selecciona l’esquema del teclat físic. Pot requerir un reinici per a fer "
+#~ "efectius els canvis."
+
+#~ msgid "KODI SETTINGS"
+#~ msgstr "PARÀMETRES DE KODI"
+
+#~ msgid "ENABLE KODI"
+#~ msgstr "HABILITA EL KODI"
+
+#~ msgid "LAUNCH KODI AT BOOT"
+#~ msgstr "INICIAR KODI A L'INICIAR EL SISTEMA"
+
+#~ msgid "ENABLE ROMM INTEGRATION"
+#~ msgstr "ACTIVAR INTEGRACIÓ ROMM"
+
+#~ msgid "SHOW SAVESTATE ICON"
+#~ msgstr "MOSTRAR ICONA D'ESTAT DESAT"
+
+#~ msgid "SHOW RETROACHIEVEMENTS ICON"
+#~ msgstr "MOSTRAR ICONA DE TROFEUS"
+
+#~ msgid "SHOW GUN ICON"
+#~ msgstr "MOSTRAR ICONA DE PISTOLA"
+
+#~ msgid "SHOW WHEEL ICON"
+#~ msgstr "MOSTRAR ICONA DE VOLANT"
+
+#~ msgid "SHOW TRACKBALL ICON"
+#~ msgstr "MOSTRAR ICONA DE TRACKBALL"
+
+#~ msgid "SHOW SPINNER ICON"
+#~ msgstr "MOSTRAR ICONA DE SPINNER"
+
+#~ msgid "LAUNCH THIS GAME AT STARTUP"
+#~ msgstr "INICIAR AQUEST JOC EN INICIAR EL SISTEMA"
+
+#~ msgid "SHOW GUN NOTIFICATIONS"
+#~ msgstr "MOSTRAR LES NOTIFICACIONS DE PISTOLA"
+
+#~ msgid "DRAW GUN CROSSHAIR"
+#~ msgstr "MOSTRAR PUNT DE MIRA DE PISTOLA"
+
+#~ msgid "SINDEN GUN SETTINGS"
+#~ msgstr "AJUSTOS DE SINDEN GUN"
+
+#~ msgid "WIIMOTE GUN SETTINGS"
+#~ msgstr "AJUSTOS DE WIIMOTE GUN"
+
+#~ msgid "STEAMDECK MOUSE/GUN SETTINGS"
+#~ msgstr "STEAMDECK CONFIGURACIÓ RATOLÍ/PISTOLA"
+
+#~ msgid "BLUETOOTH"
+#~ msgstr "BLUETOOTH"
+
+#~ msgid "ENABLE BLUETOOTH"
+#~ msgstr "ENCENDRE BLUETOOTH"
+
+#~ msgid "PAIR BLUETOOTH PADS AUTOMATICALLY"
+#~ msgstr "ENLLAÇAR COMANDAMENTS BLUETOOTH AUTOMÀTICAMENT"
+
+#~ msgid "PAIR A BLUETOOTH DEVICE MANUALLY"
+#~ msgstr "ENLLAÇAR UN DISPOSITIU BLUETOOTH MANUALMENT"
+
+#~ msgid "default"
+#~ msgstr "per defecte"
+
+#~ msgid "RETROARCH MENU DRIVER"
+#~ msgstr "CONTROLADOR DE MENÚ RETROARCH"
+
+#~ msgid "AUTO SAVE/LOAD ON GAME LAUNCH"
+#~ msgstr "DESA / CARREGA AUTOMÀTICAMENT"
+
+#~ msgid "SHOW CONTROLLER OVERLAYS"
+#~ msgstr "MOSTRAR SUPERPOSICIONS DE COMANDAMENT"
+
+#~ msgid "CUSTOM .PNG IMAGE"
+#~ msgstr "IMATGE .PNG PERSONALITZADA"
+
+#~ msgid "OVERLAY CORNER"
+#~ msgstr "CANTONADA DE SUPERPOSICIÓ"
+
+#~ msgid "COLORIZATION"
+#~ msgstr "COLORITZACIÓ"
+
+#~ msgid "FULL BOOT"
+#~ msgstr "ARRENCADA COMPLETA"
+
+#~ msgid "EMULATED WIIMOTES"
+#~ msgstr "WIIMOTES EMULATS"
+
+#~ msgid "CHANGE SCREEN LAYOUT"
+#~ msgstr "CANVIAR LA DISPOSICIÓ DE PANTALLA"
+
+#~ msgid "LARGE SCREEN"
+#~ msgstr "PANTALLA COMPLETA"
+
+#~ msgid "SIDE BY SIDE"
+#~ msgstr "CANTÓ A CANTÓ"
+
+#~ msgid "INTERNAL RESOLUTION"
+#~ msgstr "RESOLUCIÓ INTERNA"
+
+#~ msgid "CURRENT CORE IS NOT COMPATIBLE"
+#~ msgstr "EL NUCLI ACTUAL NO ÉS COMPATIBLE"
+
+#~ msgid "COMPATIBLE CORE(S)"
+#~ msgstr "NUCLI(S) COMPATIBLE(S)"
+
+#~ msgid "VIEW THIS GAME'S ACHIEVEMENTS"
+#~ msgstr "VEURE ELS TROFEUS DEL JOC"
+
+#, c-format
+#~ msgid "%i SELECTED"
+#~ msgid_plural "%i SELECTED"
+#~ msgstr[0] "%i SELECCIONAT"
+#~ msgstr[1] "%i SELECCIONATS"
+
+#, c-format
+#~ msgid "%d year ago"
+#~ msgid_plural "%d years ago"
+#~ msgstr[0] "fa %d any"
+#~ msgstr[1] "fa %d anys"
+
+#, c-format
+#~ msgid "%d day ago"
+#~ msgid_plural "%d days ago"
+#~ msgstr[0] "fa %d dia"
+#~ msgstr[1] "fa %d dies"
+
+#, c-format
+#~ msgid "%d hour ago"
+#~ msgid_plural "%d hours ago"
+#~ msgstr[0] "fa %d hora"
+#~ msgstr[1] "fa %d hores"
+
+#, c-format
+#~ msgid "%d minute ago"
+#~ msgid_plural "%d minutes ago"
+#~ msgstr[0] "fa %d minut"
+#~ msgstr[1] "fa %d minuts"
+
+#, c-format
+#~ msgid "%d second ago"
+#~ msgid_plural "%d seconds ago"
+#~ msgstr[0] "fa %d segon"
+#~ msgstr[1] "fa %d segons"
+
+#~ msgctxt "joystick"
+#~ msgid "NORTH"
+#~ msgstr "NORD"
+
+#~ msgctxt "joystick"
+#~ msgid "SOUTH"
+#~ msgstr "SUD"
+
+#~ msgctxt "joystick"
+#~ msgid "EAST"
+#~ msgstr "EST"
+
+#~ msgctxt "joystick"
+#~ msgid "WEST"
+#~ msgstr "OEST"
+
+#~ msgctxt "joystick"
+#~ msgid "START"
+#~ msgstr "START"
+
+#~ msgctxt "joystick"
+#~ msgid "SELECT"
+#~ msgstr "SELECT"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD UP"
+#~ msgstr "CREU DIGITAL, AMUNT"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD DOWN"
+#~ msgstr "CREU DIGITAL, AVALL"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD LEFT"
+#~ msgstr "CREU DIGITAL, ESQUERRA"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD RIGHT"
+#~ msgstr "CREU DIGITAL, DRETA"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG UP"
+#~ msgstr "ANALÒGICA ESQUERRA, AMUNT"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG DOWN"
+#~ msgstr "ANALÒGICA ESQUERRA, AVALL"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG LEFT"
+#~ msgstr "ANALÒGICA ESQUERRA, ESQUERRA"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG RIGHT"
+#~ msgstr "ANALÒGICA ESQUERRA, DRETA"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG UP"
+#~ msgstr "ANALÒGICA DRETA, AMUNT"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG DOWN"
+#~ msgstr "ANALÒGICA DRETA, AVALL"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG LEFT"
+#~ msgstr "ANALÒGICA DRETA, ESQUERRA"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG RIGHT"
+#~ msgstr "ANALÒGICA DRETA, DRETA"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT SHOULDER"
+#~ msgstr "L (BOTÓ SUPERIOR ESQUERRE)"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT SHOULDER"
+#~ msgstr "R (BOTÓ SUPERIOR DRET)"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT TRIGGER"
+#~ msgstr "GALLET ESQUERRE"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT TRIGGER"
+#~ msgstr "GALLET DRET"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT STICK PRESS"
+#~ msgstr "BOTÓ PALANCA ESQUERRA"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT STICK PRESS"
+#~ msgstr "BOTÓ PALANCA DRETA"
+
+#~ msgctxt "joystick"
+#~ msgid "HOTKEY"
+#~ msgstr "BOTÓ DRECERA"
+
+#, c-format
+#~ msgid "HOLD FOR %iS TO SKIP"
+#~ msgid_plural "HOLD FOR %iS TO SKIP"
+#~ msgstr[0] "MANTINGUES PRESSIONAT %i SEGONS PER OMETRE"
+#~ msgstr[1] "MANTENIU PREMUT DURANT %i SEGONS PER OMETRE"
+
+#, c-format
+#~ msgid "%i GAMEPAD DETECTED"
+#~ msgid_plural "%i GAMEPADS DETECTED"
+#~ msgstr[0] "S'HA DETECTAT %i COMANDAMENT"
+#~ msgstr[1] "S'HA DETECTAT %i CONTROLADORS"
+
+#, c-format
+#~ msgid "%i COLLECTION"
+#~ msgid_plural "%i COLLECTIONS"
+#~ msgstr[0] "%i COL·LECCIÓ"
+#~ msgstr[1] "%i COL·LECCIONS"
+
+#, c-format
+#~ msgid "%i ITEM"
+#~ msgid_plural "%i ITEMS"
+#~ msgstr[0] "%i ELEMENT"
+#~ msgstr[1] "%i ELEMENTS"
+
+#, c-format
+#~ msgid "%i GAME"
+#~ msgid_plural "%i GAMES"
+#~ msgstr[0] "%i JOC"
+#~ msgstr[1] "%i JOCS"
+
+#, c-format
+#~ msgid "This folder contains %i game, including: %s"
+#~ msgid_plural "This folder contains %i games, including: %s"
+#~ msgstr[0] "Aquesta carpeta conté %i joc, incloent: %s"
+#~ msgstr[1] "Aquesta carpeta conté %i jocs, incloent: %s"
+
+#, c-format
+#~ msgid "This collection contains %i game: %s"
+#~ msgid_plural "This collection contains %i games, including: %s"
+#~ msgstr[0] "Aquesta col·lecció conté %i joc: %s"
+#~ msgstr[1] "Aquesta col·lecció conté %i jocs, incloent: %s"
+
+#~ msgctxt "game_options"
+#~ msgid "SHARP-BILINEAR-SIMPLE"
+#~ msgstr "SHARP-BILINEAR-SIMPLE"
+
+#~ msgctxt "game_options"
+#~ msgid "SCANLINES"
+#~ msgstr "SCANLINES"
+
+#~ msgctxt "game_options"
+#~ msgid "RETRO"
+#~ msgstr "RETRO"
+
+#~ msgctxt "game_options"
+#~ msgid "ENHANCED"
+#~ msgstr "MILLORAT"
+
+#~ msgctxt "game_options"
+#~ msgid "CURVATURE"
+#~ msgstr "CURVATURA"
+
+#~ msgctxt "game_options"
+#~ msgid "ZFAST"
+#~ msgstr "ZFAST"
+
+#~ msgctxt "game_options"
+#~ msgid "FLATTEN-GLOW"
+#~ msgstr "PLANA-BRILLANT"
+
+#~ msgctxt "game_options"
+#~ msgid "RGA SCALING"
+#~ msgstr "ESCALAT RGA"
+
+#~ msgid "up/down"
+#~ msgstr "amunt/avall"
+
+#~ msgid ""
+#~ "Load latest savestate on game launch and savestate when exiting game."
+#~ msgstr ""
+#~ "Carregar últim estat desat al iniciar un joc i desar estat al treure'l."
+
+#~ msgid "FANART"
+#~ msgstr "FANART"
+
+#~ msgid "BUILD IMAGE CACHE"
+#~ msgstr "CONSTRUIR MEMÒRIA CAU D'IMATGES"
+
+#~ msgid "Building image cache"
+#~ msgstr "Construïnt memòria cau d'imatges"
+
+#~ msgid "BY HARDWARE TYPE"
+#~ msgstr "PER HARDWARE"
+
+#~ msgid "SCRAPER SETTINGS"
+#~ msgstr "CONFIGURACIONS DEL RASPADOR"
+
+#~ msgid "THE USER INTERFACE MODE IS NOW UNLOCKED"
+#~ msgstr "EL MODE D'INTERFÍCIE D'USUARI JA ESTÀ DESBLOQUEJAT"
+
+#~ msgid "Reset values of GameTime, PlayCount and LastPlayed metadatas."
+#~ msgstr ""
+#~ "Restableix els valors de les metadades GameTime, PlayCount i LastPlayed."
+
+#~ msgid "SAVING METADATAS. PLEASE WAIT..."
+#~ msgstr "DESANT METADADES. SI US PLAU ESPERI…"
+
+#~ msgid "FORGET A BLUETOOTH DEVICE"
+#~ msgstr "OBLIDAR UN DISPOSITIU BLUETOOTH"
+
+#~ msgid "Achievements won"
+#~ msgstr "Trofeus guanyats"
+
+#~ msgid "CREATE NEW CUSTOM COLLECTION FROM THEME"
+#~ msgstr "CREAR NOVA COL·LECCIÓ PERSONALITZADA A PARTIR DEL TEMA"
+
+#~ msgid "SELECT THEME FOLDER"
+#~ msgstr "SELECCIONAR LA CARPETA DEL TEMA"
+
+#~ msgid "GROUP UNTHEMED CUSTOM COLLECTIONS"
+#~ msgstr "AGRUPAR COL·LECCIONS PERSONALITZADES SENSE TEMA"
+
+#~ msgid "HAS MEDIAS"
+#~ msgstr "TÉ CONTINGUTS"

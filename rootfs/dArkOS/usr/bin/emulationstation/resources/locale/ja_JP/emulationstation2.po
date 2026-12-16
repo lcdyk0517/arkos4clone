@@ -1,0 +1,5404 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: batocera-es v45b(2026/11/29)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-12-15 23:48+0100\n"
+"PO-Revision-Date: 2026-11-29 15:49+0900\n"
+"Last-Translator: mikakunin\n"
+"Language-Team: mikakunin\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.10\n"
+
+msgid "UPDATE AVAILABLE"
+msgstr "更新可能"
+
+msgid ""
+"WARNING: THE EMULATOR/CORE CURRENTLY SET DOES NOT SUPPORT THIS GAME'S FILE "
+"FORMAT.\n"
+"DO YOU WANT TO LAUNCH IT ANYWAY?"
+msgstr ""
+"警告：このファイル形式は、指定エミュレータ/コアが未対応です\n"
+"実行しますか?"
+
+msgid "YES"
+msgstr "はい"
+
+msgid "NO"
+msgstr "いいえ"
+
+msgid ""
+"WARNING: THE SYSTEM HAS MISSING BIOS FILE(S) AND THE GAME MAY NOT WORK "
+"CORRECTLY.\n"
+"DO YOU WANT TO LAUNCH IT ANYWAY?"
+msgstr ""
+"警告：システムBIOSがなく、ゲームが動作しない可能性があります\n"
+"実行しますか?"
+
+msgid "Preloading UI"
+msgstr "プレロード(先読み)式 UI"
+
+msgid "Loading theme"
+msgstr "テーマを読み込んでいます"
+
+msgid "Loading gamelists"
+msgstr "ゲームリストを読み込んでいます"
+
+msgid "Loading..."
+msgstr "読み込み中…"
+
+msgid "MENU"
+msgstr "メニュー"
+
+msgid "SYSTEM INFO"
+msgstr "システム情報"
+
+msgid "ERROR: EVERY SYSTEM IS HIDDEN, RE-DISPLAYING ALL OF THEM NOW"
+msgstr "エラー：すべてのシステムが非表示になり、その後再表示されます"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "QUICK SEARCH"
+msgstr "クイック検索"
+
+msgid "YOU ARE NOT CONNECTED TO A NETWORK"
+msgstr "ネットワークに接続されていません"
+
+msgid "GO TO LETTER"
+msgstr "英数字に移動"
+
+msgid "COLLECTIONS"
+msgstr "コレクション"
+
+msgid "GO TO MANUFACTURER"
+msgstr "エミュレータに移動"
+
+msgid "GO TO HARDWARE"
+msgstr "ハードウェアに移動"
+
+msgid "GO TO DECADE"
+msgstr "プレイ済みに移動"
+
+msgid "Unknown"
+msgstr "---"
+
+msgid "CONFIGURATION"
+msgstr "設定"
+
+msgid "SELECT"
+msgstr "セレクト(選択)"
+
+msgid "NETPLAY"
+msgstr "ネットプレイ"
+
+msgid "SEARCH"
+msgstr "検索"
+
+msgid "RANDOM"
+msgstr "ランダム"
+
+msgid "NAVIGATION BAR"
+msgstr "操作バー"
+
+msgid "FILES"
+msgstr "ファイル"
+
+msgid "FILTER GAMES BY TEXT"
+msgstr "文字別ゲームフィルタ"
+
+msgid "Games similar to"
+msgstr "類似ゲーム→"
+
+msgid "SYSTEM"
+msgstr "システム"
+
+msgid "CHOOSE"
+msgstr "移動選択"
+
+msgid "BACK"
+msgstr "戻る"
+
+msgid "SAVESTATES (HOLD)"
+msgstr "セーブメニュー (長押し)"
+
+msgid "GAME OPTIONS (HOLD)"
+msgstr "ゲーム設定 (長押し)"
+
+msgid "OPTIONS"
+msgstr "設定"
+
+msgid "GAME OPTIONS"
+msgstr "ゲーム設定"
+
+msgid "FAVORITE"
+msgstr "お気に入り"
+
+msgid "SAVESTATES"
+msgstr "ステートセーブ"
+
+#, c-format
+msgid "Back to %s"
+msgstr "%s に戻る"
+
+msgid "No Entries Found"
+msgstr "ファイルがありません"
+
+msgid "Rating"
+msgstr "評価"
+
+msgid "Released"
+msgstr "発売日"
+
+msgid "Developer"
+msgstr "開発"
+
+msgid "Publisher"
+msgstr "販売"
+
+msgid "Genre"
+msgstr "ジャンル"
+
+msgid "Players"
+msgstr "プレイヤー"
+
+msgid "Last played"
+msgstr "最後にプレイした日時"
+
+msgid "Times played"
+msgstr "プレイ回数"
+
+msgid "Game time"
+msgstr "プレイ時間"
+
+msgid "Favorite"
+msgstr "お気に入り"
+
+msgid "Full"
+msgstr "フルモード"
+
+msgid "Kiosk"
+msgstr "簡易モード"
+
+msgid "Kid"
+msgstr "子供用モード"
+
+msgid "Basic"
+msgstr "基本"
+
+msgid "DOWNLOADING"
+msgstr "ダウンロード中"
+
+msgid "THEME INSTALLED SUCCESSFULLY"
+msgstr "テーマは正常にインストールされました"
+
+msgid "AN ERROR OCCURRED"
+msgstr "エラーが発生"
+
+msgid "THEME UNINSTALLED SUCCESSFULLY"
+msgstr "テーマは正常にアンインストールされました"
+
+msgid "BEZELS INSTALLED SUCCESSFULLY"
+msgstr "ベゼルは正常にインストールされました"
+
+msgid "BEZELS UNINSTALLED SUCCESSFULLY"
+msgstr "ベゼルは正常にアンインストールされました"
+
+msgid "PACKAGE INSTALLED SUCCESSFULLY"
+msgstr "パッケージは正常にインストールされました"
+
+msgid "PACKAGE REMOVED SUCCESSFULLY"
+msgstr "パッケージは正常に削除されました"
+
+msgid "Collections"
+msgstr "コレクション"
+
+msgid "THE EMULATOR EXITED UNEXPECTEDLY"
+msgstr "エミュレータが予期せず終了しました"
+
+msgid "BAD COMMAND LINE ARGUMENTS"
+msgstr "コマンドライン引数が違います"
+
+msgid "INVALID CONFIGURATION"
+msgstr "無効な構成です"
+
+msgid "UNKNOWN EMULATOR"
+msgstr "不明なエミュレーター"
+
+msgid "EMULATOR IS MISSING"
+msgstr "エミュレーターがありません"
+
+msgid "CORE IS MISSING"
+msgstr "コアがありません"
+
+msgid "UKNOWN ERROR"
+msgstr "不明なエラー"
+
+msgid "SCROLL"
+msgstr "スクロール"
+
+msgid "ZOOM"
+msgstr "ズーム"
+
+msgid "CLOSE"
+msgstr "閉じる"
+
+msgid "all games"
+msgstr "すべてのゲーム"
+
+msgid "last played"
+msgstr "最終プレイ"
+
+msgid "favorites"
+msgstr "お気に入り"
+
+msgid "2 players"
+msgstr "2 プレイヤー"
+
+msgid "4 players"
+msgstr "4 プレイヤー"
+
+msgid "never played"
+msgstr "未プレイ"
+
+msgid "RetroAchievements"
+msgstr "RetroAchievements"
+
+msgid "arcade"
+msgstr "アーケード"
+
+msgid "vertical arcade"
+msgstr "縦表示アーケード"
+
+msgid "lightgun games"
+msgstr "ガンコントローラ ゲーム"
+
+msgid "wheel games"
+msgstr "ステアリング　ゲーム"
+
+msgid "trackball games"
+msgstr "トラックボール ゲーム"
+
+msgid "spinner games"
+msgstr "スピナー ゲーム"
+
+msgid "collections"
+msgstr "コレクション"
+
+#, c-format
+msgid "Added '%s' to '%s'"
+msgstr "'%s' を '%s' に追加しました"
+
+#, c-format
+msgid "Removed '%s' from '%s'"
+msgstr "'%s' を '%s' から削除しました"
+
+msgid "This collection is empty."
+msgstr "このコレクションは空です"
+
+#. TRANSLATION: number of developpers / various developpers
+msgid "None"
+msgstr "無し"
+
+msgid "Various"
+msgstr "いろいろ"
+
+msgid "Extracting"
+msgstr "抽出"
+
+msgid "Interlaced"
+msgstr "インターレース"
+
+msgid "SEARCHING RETROACHIEVEMENTS"
+msgstr "RetroAchievements を検索する"
+
+msgid "SEARCHING NETPLAY GAMES"
+msgstr "ネットプレイゲームを検索しています"
+
+msgid "INDEXING COMPLETED"
+msgstr "インデックス作成が完了しました"
+
+msgid "UPDATE GAMELISTS TO APPLY CHANGES."
+msgstr "「ゲームリストを更新」で変更を適用します"
+
+msgid "GAME HASHING IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "ゲームのハッシュ化が実行されています。 中止しますか？"
+
+msgid "NO GAMES FIT THAT CRITERIA."
+msgstr "適合する ゲームが 見つかりませんでした。"
+
+msgid "FINISHED"
+msgstr "完了"
+
+msgid "SLOW"
+msgstr "遅い"
+
+msgid "NOT WORKING"
+msgstr "機能していません"
+
+msgid "BUGGY"
+msgstr "BUGGY"
+
+msgid "LIKED"
+msgstr "高評価"
+
+msgid "DISLIKED"
+msgstr "低評価"
+
+msgid "Searching"
+msgstr "検索中"
+
+msgid "NO GAMES FOUND - SKIP"
+msgstr "ゲームが見つかりません - スキップ"
+
+msgid "RETRY"
+msgstr "再試行"
+
+msgid "SKIP"
+msgstr "スキップ"
+
+msgid "CANCEL"
+msgstr "キャンセル"
+
+msgid "Downloading"
+msgstr "ダウンロード中"
+
+msgid "SEARCH FOR"
+msgstr "検索"
+
+msgid "ACCEPT RESULT"
+msgstr "結果を適用"
+
+msgid "FILENAME, ASCENDING"
+msgstr "ファイル名, 昇順"
+
+msgid "FILENAME, DESCENDING"
+msgstr "ファイル名, 降順"
+
+msgid "RATING, ASCENDING"
+msgstr "評価, 昇順"
+
+msgid "RATING, DESCENDING"
+msgstr "評価, 降順"
+
+msgid "TIMES PLAYED, ASCENDING"
+msgstr "プレイ回数, 昇順"
+
+msgid "TIMES PLAYED, DESCENDING"
+msgstr "プレイ回数, 降順"
+
+msgid "LAST PLAYED, ASCENDING"
+msgstr "最終プレイ日時, 昇順"
+
+msgid "LAST PLAYED, DESCENDING"
+msgstr "最終プレイ日時, 降順"
+
+msgid "NUMBER PLAYERS, ASCENDING"
+msgstr "プレイヤー人数、昇順"
+
+msgid "NUMBER PLAYERS, DESCENDING"
+msgstr "プレイヤー人数、降順"
+
+msgid "RELEASE DATE, ASCENDING"
+msgstr "発売日、昇順"
+
+msgid "RELEASE DATE, DESCENDING"
+msgstr "発売日、降順"
+
+msgid "GENRE, ASCENDING"
+msgstr "ジャンル, 昇順"
+
+msgid "GENRE, DESCENDING"
+msgstr "ジャンル, 降順"
+
+msgid "DEVELOPER, ASCENDING"
+msgstr "開発元、昇順"
+
+msgid "DEVELOPER, DESCENDING"
+msgstr "開発元、降順"
+
+msgid "PUBLISHER, ASCENDING"
+msgstr "発売元、昇順"
+
+msgid "PUBLISHER, DESCENDING"
+msgstr "発売元、降順"
+
+msgid "SYSTEM, ASCENDING"
+msgstr "システム、昇順"
+
+msgid "SYSTEM, DESCENDING"
+msgstr "システム、降順"
+
+msgid "FILE CREATION DATE, ASCENDING"
+msgstr "ファイル作成日、昇順"
+
+msgid "FILE CREATION DATE, DESCENDING"
+msgstr "ファイル作成日、降順"
+
+msgid "GAME TIME, ASCENDING"
+msgstr "プレイ時間、昇順"
+
+msgid "GAME TIME, DESCENDING"
+msgstr "プレイ時間、降順"
+
+msgid "SYSTEM, RELEASE YEAR, ASCENDING"
+msgstr "システム、発売年、昇順"
+
+msgid "SYSTEM, RELEASE YEAR, DESCENDING"
+msgstr "システム、発売年、降順"
+
+msgid "RELEASE YEAR, SYSTEM, ASCENDING"
+msgstr "発売年、システム、昇順"
+
+msgid "RELEASE YEAR, SYSTEM, DESCENDING"
+msgstr "発売年、システム、降順"
+
+msgid "A,AN,THE"
+msgstr "A,AN,THE(英タイトル)"
+
+msgid "INVALID CREDENTIALS"
+msgstr "無効な資格情報"
+
+msgid "SCRAPING"
+msgstr "情報を取得中"
+
+msgid "SCRAPE FAILED"
+msgstr "スクレイプ失敗"
+
+msgid "SCRAPING FINISHED"
+msgstr "スクレイプが終了しました"
+
+msgid "Loading system config..."
+msgstr "システム設定を読み込んでいます…"
+
+msgid "QUIT"
+msgstr "終了"
+
+msgid "SAVING METADATA. PLEASE WAIT..."
+msgstr "メタ情報の保存中。 お待ちください…"
+
+msgid "Checking for latest upgrade script..."
+msgstr "最新の更新スクリプトを確認中…"
+
+msgid "SCANNING BLUETOOTH"
+msgstr "BLUETOOTH 検出中"
+
+msgid "Searching for devices..."
+msgstr "機器を検出中…"
+
+msgid "BLUETOOTH SCAN IS ALREADY RUNNING."
+msgstr "BLUETOOTH は現在、検出実行中です"
+
+msgid "FORMATTING DEVICE"
+msgstr "デバイスのフォーマット"
+
+msgid "Formatting"
+msgstr "フォーマット"
+
+msgid "A REBOOT IS REQUIRED TO COMPLETE THE OPERATION"
+msgstr "操作を完了するには再起動が必要です"
+
+msgid "A DRIVE IS ALREADY BEING FORMATTED."
+msgstr "ドライブのフォーマットはすでに実行中です"
+
+msgid "THEMES DOWNLOADER"
+msgstr "テーマダウンローダー"
+
+msgid "SELECT THEMES TO INSTALL/REMOVE"
+msgstr "インストール/削除するテーマを選択"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Installed"
+msgstr "インストール済"
+
+msgid "Available"
+msgstr "利用可能"
+
+msgid "No items"
+msgstr "項目がありません"
+
+msgid "PLEASE WAIT"
+msgstr "お待ちください"
+
+msgid "UPDATE"
+msgstr "更新"
+
+#, c-format
+msgid "'%s' ADDED TO DOWNLOAD QUEUE"
+msgstr "'%s' をダウンロード キューに追加しました"
+
+msgid "REMOVE"
+msgstr "削除"
+
+msgid "INSTALL"
+msgstr "インストール"
+
+msgid "CURRENT THEME"
+msgstr "現在のテーマ"
+
+#, c-format
+msgid "CURRENTLY IN DOWNLOAD QUEUE"
+msgstr "現在ダウンロードキューにあります"
+
+msgid "EDIT METADATA"
+msgstr "メタ情報を編集"
+
+msgid "Emulator"
+msgstr "エミュレータ"
+
+msgid "Core"
+msgstr "コア"
+
+msgid "AUTO"
+msgstr "自動"
+
+msgid "TAGS"
+msgstr "タグ"
+
+msgid "GENRES"
+msgstr "ジャンル"
+
+msgid "SAVE"
+msgstr "保存"
+
+msgid "SCRAPE"
+msgstr "スクレイプ"
+
+msgid ""
+"THIS WILL DELETE THE ACTUAL GAME FILE(S)!\n"
+"ARE YOU SURE?"
+msgstr ""
+"これは実際にファイルを削除します！\n"
+"実行しますか？"
+
+msgid "DELETE"
+msgstr "削除"
+
+msgid ""
+"SOME FILES YOU LINKED ARE LOCATED OUTSIDE THE GAMELIST PATH.\n"
+"DO YOU WANT TO USE A COPY OF THESE FILES RELATIVE TO THE GAMELIST ?"
+msgstr ""
+"ゲームリストのフォルダ外のファイルを選択しています\n"
+"関連ファイルを指定フォルダ（rom/[system]/images等）に\n"
+"コピーしますか？(いいえ、はコピーせずパス指定のみ)"
+
+msgid "SAVE CHANGES?"
+msgstr "変更を保存しますか？"
+
+msgid "INSTALLING"
+msgstr "インストール中"
+
+msgid "SYNCING FROM ROMM"
+msgstr "ROMから同期中"
+
+msgid "GAMES"
+msgstr "ゲーム"
+
+msgid "GAMES DOWNLOADED"
+msgstr "コピーしたゲーム"
+
+msgid "FAILED DOWNLOADS"
+msgstr "コピー失敗"
+
+msgid "DOWNLOAD CANCELLED"
+msgstr "コピーをキャンセル"
+
+msgid "CHECKING BIOS FILES..."
+msgstr "BIOSファイルを確認しています..."
+
+msgid "BIOS FROM ROMM"
+msgstr "ROMM でコピーしたBIOS"
+
+msgid "BIOS FILES DOWNLOADED FROM ROMM"
+msgstr "ROMMでコピーしたBIOSファイル"
+
+msgid "FAVORITE SONGS"
+msgstr "お気に入りの曲"
+
+msgid "Unable to download"
+msgstr "コピーできません"
+
+msgid "File not found"
+msgstr "ファイルが見つかりません"
+
+msgid "Unsupported document"
+msgstr "サポートされていないドキュメント"
+
+msgid "ON"
+msgstr "オン"
+
+msgid "OFF"
+msgstr "オフ"
+
+msgid "Nothing playing"
+msgstr ""
+
+msgid "LIVE"
+msgstr ""
+
+msgid "CONTROL CENTER"
+msgstr "コントロールセンター"
+
+msgid "CONNECT TO NETPLAY"
+msgstr "ネットプレイの接続"
+
+msgid "Select a game lobby to join"
+msgstr "参加したいゲームロビーを選択"
+
+msgid "REFRESH"
+msgstr "再読込"
+
+msgid "FAILED"
+msgstr "失敗"
+
+msgid "LAUNCH"
+msgstr "ゲームを始める"
+
+msgid "UNKNOWN ROM VERSION"
+msgstr "不明なROMバージョン"
+
+msgid "DIFFERENT ROM"
+msgstr "異なるROM"
+
+msgid "SAME ROM"
+msgstr "同じROM"
+
+msgid "UNAVAILABLE CORE"
+msgstr "利用できないコア"
+
+msgid "LAN GAMES"
+msgstr "LAN ゲーム"
+
+msgid "AVAILABLE GAMES"
+msgstr "参加可能なゲーム"
+
+msgid "ONLINE GAMES"
+msgstr "オンライン ゲーム"
+
+msgid "UNAVAILABLE GAMES"
+msgstr "参加できないゲーム"
+
+msgid "NO GAMES FOUND"
+msgstr "ゲームが見つかりません"
+
+msgid "JOIN GAME"
+msgstr "ゲームに参加"
+
+msgid "WATCH GAME"
+msgstr "ゲームを見る"
+
+msgid "PARIS"
+msgstr "パリ"
+
+msgid "OSAKA"
+msgstr "大阪"
+
+msgid "SEOUL"
+msgstr "ソウル"
+
+msgid "NETPLAY SETTINGS"
+msgstr "ネットプレイ設定"
+
+msgid "SETTINGS"
+msgstr "設定"
+
+msgid "ENABLE NETPLAY"
+msgstr "ネットプレイを有効"
+
+msgid "NICKNAME"
+msgstr "ニックネーム"
+
+msgid "PORT"
+msgstr "ポート"
+
+msgid "AUTOMATICALLY CREATE LOBBY"
+msgstr "ロビーを自動的に作成"
+
+msgid "Automatically creates a Netplay lobby when starting a game."
+msgstr "ゲームを開始時に、自動的にネットプレイ ロビーを作成します"
+
+msgid "SHOW RELAY SERVER GAMES ONLY"
+msgstr "リレーサーバーゲームのみを表示"
+
+msgid "Relay server games have a higher chance of successful entry."
+msgstr "リレーサーバーゲームは参加に成功する可能性が高くなります"
+
+msgid "SHOW UNAVAILABLE GAMES"
+msgstr "利用不可ゲームを表示"
+
+msgid "Show rooms for games not present on this machine."
+msgstr "参加できないゲームルームも表示します"
+
+msgid "GAME INDEXES"
+msgstr "ゲームインデックス"
+
+msgid "INDEX NEW GAMES AT STARTUP"
+msgstr "起動時に新規ゲームにインデックスを付ける"
+
+msgid "INDEX GAMES"
+msgstr "ゲームにインデックスを付ける"
+
+msgid "USE RELAY SERVER"
+msgstr "リレーサーバーを使用"
+
+msgid "NONE"
+msgstr "無し"
+
+msgid "NEW YORK"
+msgstr "ニューヨーク"
+
+msgid "MADRID"
+msgstr "マドリッド"
+
+msgid "MONTREAL"
+msgstr "モントリオール"
+
+msgid "SAO PAULO"
+msgstr "サンパウロ"
+
+msgid "CUSTOM"
+msgstr "カスタム"
+
+msgid "CUSTOM RELAY SERVER"
+msgstr "カスタムリレーサーバー"
+
+msgid "BACKUP USER DATA"
+msgstr "データバックアップ"
+
+msgid "TARGET DEVICE"
+msgstr "対象デバイス"
+
+msgid "NO DEVICE FOUND"
+msgstr "デバイスが見つかりません"
+
+msgid "START"
+msgstr "スタート"
+
+msgid "PAIR WITH ROMM"
+msgstr "ROMMとペアリング"
+
+msgid "CONTACTING THE SERVER..."
+msgstr "サーバーに接続しています..."
+
+msgid "THE PAIRING REQUEST WAS DENIED"
+msgstr "ペアリングのリクエストは却下されました"
+
+msgid "THE PAIRING CODE EXPIRED"
+msgstr "ペアリングコードの有効期限が切れました"
+
+msgid "SCAN THE CODE WITH YOUR PHONE, OR OPEN"
+msgstr "スマホでコードを読み取るか、直接開いてください"
+
+msgid "WAITING FOR APPROVAL..."
+msgstr "承認待ち…"
+
+msgid "PAIRED WITH ROMM"
+msgstr "ROMMとペアリング済み"
+
+msgid "PAIRING FAILED"
+msgstr "ペアリングに失敗"
+
+msgid "GAME COLLECTION SETTINGS"
+msgstr "ゲームコレクション設定"
+
+msgid "COLLECTIONS TO DISPLAY"
+msgstr "システム・コレクション"
+
+msgid "SYSTEMS DISPLAYED"
+msgstr "表示するシステム"
+
+msgid "GROUPED SYSTEMS"
+msgstr "システムのグループ化"
+
+msgid "CREATE CUSTOM COLLECTION"
+msgstr "コレクション作成"
+
+msgid "New Collection Name"
+msgstr "新規コレクション名"
+
+msgid "ENTER NAME"
+msgstr "コレクション名 登録"
+
+msgid "CREATE FROM THEME"
+msgstr "テーマから作成（テーマで用意されたコレクション）"
+
+msgid "CREATE NEW EDITABLE COLLECTION"
+msgstr "コレクションを作成"
+
+msgid "CREATE NEW DYNAMIC COLLECTION"
+msgstr "システム・項目別コレクションを作成"
+
+msgid "SORT COLLECTIONS AND SYSTEMS"
+msgstr "コレクションとシステムの並べ替え"
+
+msgid "ALPHABETICALLY"
+msgstr "アルファベット順"
+
+msgid "BY MANUFACTURER"
+msgstr "メーカー別"
+
+msgid "BY HARDWARE TYPE THEN ALPHABETICALLY"
+msgstr "ハードウェア種類別、アルファベット順"
+
+msgid "BY HARDWARE TYPE THEN YEAR"
+msgstr "ハードウェア種類別、製造年順"
+
+msgid "BY MANUFACTURER AND TYPE"
+msgstr "メーカーとゲーム機別"
+
+msgid "BY RELEASE YEAR"
+msgstr "リリース年別"
+
+msgid "SORT SYSTEMS"
+msgstr "各システムの並び替え"
+
+msgid "START ON SYSTEM"
+msgstr "最初に表示するシステム"
+
+msgid "RESTORE LAST SELECTED"
+msgstr "最終選択を復元"
+
+msgid "START ON GAMELIST"
+msgstr "起動時にゲームリストを表示"
+
+msgid "GROUP CUSTOM COLLECTIONS"
+msgstr "カスタムコレクションのグループ化"
+
+msgid "UNTHEMED"
+msgstr "テーマに無い"
+
+msgid "SHOW SYSTEM NAME IN COLLECTIONS"
+msgstr "コレクションにシステム名を表示"
+
+msgid "SHOW GAMES OF HIDDEN SYSTEMS IN COLLECTIONS"
+msgstr "非表示システムにあるゲームをコレクションに表示"
+
+msgid "SHOW EMPTY SYSTEMS"
+msgstr "全てのシステムを表示"
+
+msgid "DON'T SHOW GROUPS WITH ONLY ONE SYSTEM"
+msgstr "システムが1つしかないグループは表示しない"
+
+msgid "UPDATE GAMELISTS"
+msgstr "ゲームリストを更新"
+
+msgid "SELECT COLLECTIONS"
+msgstr "コレクションを選択"
+
+msgid "AUTOMATIC COLLECTIONS"
+msgstr "個別表示コレクション"
+
+msgid "PER GENRE"
+msgstr "個別ジャンル(グループ化可能)"
+
+msgid "ARCADE SYSTEMS"
+msgstr "アーケードシステム"
+
+msgid "AUTOMATIC GAME COLLECTIONS"
+msgstr "基本ゲームコレクション"
+
+msgid "EDITABLE COLLECTIONS"
+msgstr "コレクション"
+
+msgid "DYNAMIC COLLECTIONS"
+msgstr "システム・項目別コレクション"
+
+msgid "CUSTOM GAME COLLECTIONS"
+msgstr "マイコレクション"
+
+msgid "BLUETOOTH DEVICE LIST"
+msgstr "BLUETOOTH デバイスリスト"
+
+msgid "REMOVE ALL"
+msgstr "すべて削除"
+
+msgid "NO BLUETOOTH DEVICES FOUND"
+msgstr "ペアリングしていません"
+
+msgid " (Connected)"
+msgstr "(接続中）"
+
+msgid "BLUETOOTH DEVICES HAVE BEEN DELETED."
+msgstr "BLUETOOTH デバイスを削除しました"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO REMOVE '%s' ?"
+msgstr "'%s' を削除してもよろしいですか？"
+
+msgid "GAMES TO INDEX"
+msgstr "インデックスを付けるゲーム"
+
+msgid "ALL"
+msgstr "すべて"
+
+msgid "ONLY MISSING"
+msgstr "不足している部分のみ"
+
+msgid "SYSTEMS INCLUDED"
+msgstr "スクレイプするシステム"
+
+msgid "INFORMATION"
+msgstr "情報"
+
+msgid "VERSION"
+msgstr "バージョン"
+
+msgid "USER DISK USAGE"
+msgstr "データ使用量/容量"
+
+msgid "SYSTEM DISK USAGE"
+msgstr "システムデータ使用量/容量"
+
+msgid "DISK USAGE"
+msgstr "データ使用量/容量"
+
+msgid "VIDEO DRIVER"
+msgstr "ビデオ ドライバ"
+
+msgid "Vulkan Driver Name"
+msgstr "Vulkan ドライバ名"
+
+msgid "Vulkan Driver Version"
+msgstr "Vulkan ドライババージョン"
+
+msgid "Vulkan API Version"
+msgstr ""
+
+msgid "SYNCING SAVES WITH ROMM..."
+msgstr "ROMとのセーブデータの同期..."
+
+msgid "ROMM NOT REACHED: LOCAL SAVE USED"
+msgstr "ROMMに到達できませんでした：ローカルセーブデータが使用されました"
+
+msgid "SAVES NOT SYNCED WITH ROMM"
+msgstr "セーブデータはROMと同期されていません"
+
+msgid ""
+"This in-game save was made outside hardcore mode on this device. Play it in "
+"hardcore mode anyway?"
+msgstr ""
+"このゲーム内セーブデータは、この端末のハードコアモード以外で作成されたもので"
+"す。それでもハードコアモードでプレイしますか？"
+
+#, c-format
+msgid ""
+"This in-game save was made outside hardcore mode on %s. Play it in hardcore "
+"mode anyway?"
+msgstr ""
+"このゲーム内セーブデータは、%s のハードコアモード以外で作成されました。それで"
+"もハードコアモードでプレイしますか？"
+
+msgid "PLAY"
+msgstr "プレイ"
+
+msgid "another device"
+msgstr "別のデバイス"
+
+#, c-format
+msgid ""
+"This session replaced the autosave from %s without starting from it. Which "
+"autosave do you keep?"
+msgstr ""
+"このセッションでは、%s の自動保存ファイルを上書きしましたが、そのファイルから"
+"開始しませんでした。どの自動保存ファイルを保持しますか？"
+
+msgid "THIS SESSION'S"
+msgstr "今回のセッション"
+
+msgid "THE OTHER ONE"
+msgstr "別のもう一方"
+
+msgid "THE SAVE COULD NOT BE SYNCED WITH ROMM."
+msgstr "セーブデータをROMMと同期できませんでした"
+
+msgid "PLAY ANYWAY"
+msgstr "とにかくプレイする"
+
+msgid "REPLACE A HARDCORE SAVE?"
+msgstr "ハードコアセーブデータを置き換えますか？"
+
+msgid "SAVE CONFLICT"
+msgstr "セーブの競合"
+
+msgid "REPLACE THE HARDCORE SAVE"
+msgstr "ハードコアセーブを置き換えます"
+
+msgid "The hardcore save stays in RomM's history."
+msgstr "ハードコアセーブデータはROMMの履歴に残ります"
+
+msgid "USE THE CLOUD SAVE"
+msgstr "クラウドセーブを使用"
+
+#, c-format
+msgid "From %s. Yours is kept as a backup."
+msgstr ""
+"%s から送信されました。あなたのデータはバックアップとして保管されています"
+
+msgid "KEEP THIS DEVICE'S SAVE"
+msgstr "このデバイスのセーブデータを保持"
+
+msgid "It becomes the latest; the other one stays in history."
+msgstr "それが最新版になり、もう一方は履歴に残ります"
+
+msgid "KEEP BOTH"
+msgstr "両方とも保持"
+
+msgid "This device's save goes on in a channel of its own."
+msgstr "このデバイスのセーブデータは、専用のチャンネルで保存されます"
+
+#, c-format
+msgid "From %s."
+msgstr "%s から"
+
+msgid "PLAY WITHOUT SYNCING"
+msgstr "同期せずにプレイ"
+
+msgid "ZOOM OUT"
+msgstr "縮小-"
+
+msgid "ZOOM IN"
+msgstr "拡大+"
+
+msgid "MOVE"
+msgstr "移動"
+
+msgid "CONTENT DOWNLOADER"
+msgstr "コンテンツダウンローダー"
+
+msgid "SELECT CONTENT TO INSTALL/REMOVE"
+msgstr "インストール/削除するコンテンツを選択"
+
+msgid "UPDATE INSTALLED CONTENT"
+msgstr "インストール済みコンテンツを更新"
+
+msgid "MISC"
+msgstr "その他"
+
+msgid "UNINSTALLATION ADDED TO QUEUE"
+msgstr "アンインストールをキューに追加しました"
+
+msgid "read-only filesystem"
+msgstr ""
+
+msgid "no space left"
+msgstr ""
+
+msgid "permission denied"
+msgstr ""
+
+msgid "a file with this name already exists"
+msgstr ""
+
+msgid "name not allowed on this filesystem"
+msgstr ""
+
+msgid "name too long"
+msgstr ""
+
+msgid "I/O error"
+msgstr ""
+
+msgid "unknown error"
+msgstr ""
+
+msgid "SD2 card is not mounted"
+msgstr ""
+
+msgid "SD2 card is mounted read-only"
+msgstr ""
+
+msgid "Not enough free space on SD2 card"
+msgstr ""
+
+msgid "SD2 card is not writable"
+msgstr ""
+
+msgid "Internal /roms is missing"
+msgstr ""
+
+msgid "Nothing could be created on SD2 card"
+msgstr ""
+
+msgid "UNKNOWN"
+msgstr ""
+
+msgid "INPUT"
+msgstr "入力"
+
+msgid "fade"
+msgstr "フェード"
+
+msgid "fast fade"
+msgstr "高速フェード"
+
+msgid "slide"
+msgstr "横"
+
+msgid "fast slide"
+msgstr "高速スライド"
+
+msgid "fade & slide"
+msgstr "フェード & 横"
+
+msgid "instant"
+msgstr "瞬時"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Architecture"
+msgstr "アーキテクチャ"
+
+msgid "Disk format"
+msgstr "ファイルシステム形式"
+
+msgid "Temperature"
+msgstr "システム温度"
+
+msgid "Available memory"
+msgstr "使用可能なメモリ"
+
+msgid "Battery"
+msgstr "バッテリー"
+
+msgid "Model"
+msgstr "モデル"
+
+msgid "Cpu model"
+msgstr "CPU モデル"
+
+msgid "Cpu number"
+msgstr "CPU コア数"
+
+msgid "Cpu max frequency"
+msgstr "Cpu 最大周波数"
+
+msgid "Cpu feature"
+msgstr "CPU 機能"
+
+msgid "Available Memory"
+msgstr "使用可能メモリ/全容量"
+
+msgid "Display Resolution"
+msgstr "表示解像度"
+
+msgid "Display Refresh Rate"
+msgstr "表示リフレッシュレート"
+
+msgid "OpenGL Driver Version"
+msgstr "OpenGLドライババージョン"
+
+msgid "Data Partition Format"
+msgstr "データパーティション形式"
+
+msgid "Data Partition Available Space"
+msgstr "データパーティション空き容量"
+
+msgid "Network IP Address"
+msgstr "ネットワークIPアドレス"
+
+msgid "UEFI Boot"
+msgstr "UEFI ブート"
+
+msgid "Secure Boot"
+msgstr "セキュア ブート"
+
+msgid "VENDOR"
+msgstr "ベンダー"
+
+msgid "RENDERER"
+msgstr "レンダラー"
+
+msgid "SHADERS"
+msgstr "シェーダー"
+
+msgid "INTERNAL"
+msgstr "システムと同ストレージ(通常)"
+
+msgid "ANY EXTERNAL"
+msgstr "外付けストレージ(userdata分離)"
+
+msgid "maximum 1920x1080"
+msgstr "(推奨最大) 1920x1080"
+
+msgid "maximum 640x480"
+msgstr "(推奨最小) 640x480"
+
+msgid "MAIN MENU"
+msgstr "メインメニュー"
+
+msgid "dArkOS3562 SETTINGS"
+msgstr ""
+
+msgid "KODI MEDIA CENTER"
+msgstr "KODI メディアセンター"
+
+msgid "GAME SETTINGS"
+msgstr "ゲーム(エミュレータ)設定"
+
+msgid "USER INTERFACE SETTINGS"
+msgstr "ユーザーインターフェイス 設定"
+
+msgid "SOUND SETTINGS"
+msgstr "音声設定"
+
+msgid "NETWORK SETTINGS"
+msgstr "ネットワーク設定"
+
+msgid "CONFIGURE INPUT"
+msgstr "ボタン設定"
+
+msgid "SCRAPER"
+msgstr "スクレイプ"
+
+msgid "SYSTEM SETTINGS"
+msgstr "システム 設定"
+
+msgid "UNLOCK USER INTERFACE MODE"
+msgstr "ユーザーインターフェイスモードのロック解除"
+
+msgid "ARE YOU SURE YOU WANT TO CONFIGURE THE INPUT?"
+msgstr "ボタン設定してもよろしいですか？"
+
+msgid "go back"
+msgstr "戻る"
+
+msgid "THIS FUNCTION IS DISABLED WHILE THE SCRAPER IS RUNNING"
+msgstr "この機能は、スクレイプ実行中は無効になります"
+
+msgid "ENTER THE CODE NOW TO UNLOCK"
+msgstr "ロック解除(ボタンを順に押す)"
+
+msgid "SERVICES"
+msgstr "サービス(その他の機能)"
+
+msgid "DMD"
+msgstr "ドットマトリクス表示(DMD)"
+
+msgid "SERVER"
+msgstr "サーバー"
+
+msgid "DISABLED"
+msgstr "無効"
+
+msgid "DMDSERVER (for real dmd)"
+msgstr "DMDサーバー (実際の dmd)"
+
+msgid "SIMULATOR (for web dmd)"
+msgstr "シミュレーター（web dmd）"
+
+msgid "dmd server"
+msgstr "DMDサーバー"
+
+msgid "FORMAT"
+msgstr "DMD 形式"
+
+msgid "dmd matrix size"
+msgstr "DMDマトリクスサイズ"
+
+msgid "BRIGHTNESS"
+msgstr "輝度"
+
+msgid "DMDSERVER stopped"
+msgstr "DMDサーバーが停止しました"
+
+msgid "DMDSERVER restarted"
+msgstr "DMDサーバーが再起動されました"
+
+msgid "DMDSERVER started"
+msgstr "DMDサーバーが開始されました"
+
+msgid "MULTISCREENS"
+msgstr "マルチスクリーン"
+
+msgid "BACKGLASS / INFORMATION SCREEN"
+msgstr "バックガラス / 情報画面"
+
+msgid "THEME"
+msgstr "テーマ"
+
+msgid "VIDEO OUTPUT"
+msgstr "映像出力"
+
+msgid "VIDEO MODE"
+msgstr "映像解像度"
+
+msgid "Sets the display's resolution."
+msgstr "ディスプレイの解像度を設定します"
+
+msgid "ROTATION"
+msgstr "画面の回転"
+
+msgid "0 DEGREES"
+msgstr "回転しない"
+
+msgid "90 DEGREES"
+msgstr "右90度回転"
+
+msgid "180 DEGREES"
+msgstr "180度回転"
+
+msgid "270 DEGREES"
+msgstr "右270度回転"
+
+msgid "SCREEN ROTATION"
+msgstr "画面の回転"
+
+msgid "DMD SCREEN"
+msgstr "DMD スクリーン"
+
+msgid "FRONTEND DEVELOPER OPTIONS"
+msgstr "開発者オプション"
+
+msgid "VIDEO OPTIONS"
+msgstr "映像設定"
+
+msgid "VRAM LIMIT"
+msgstr "VRAM 制限(ESテーマ用)"
+
+msgid "SHOW FRAMERATE"
+msgstr "フレームレート表示"
+
+msgid "Show the frontend frame rate counter."
+msgstr ""
+
+msgid "VSYNC"
+msgstr "VSYNC(垂直同期)有効"
+
+msgid "ANTI-ALIASING (MSAA)"
+msgstr "アンチエイリアシング (MSAA)"
+
+msgid "FPS LIMIT"
+msgstr "FPS 制限"
+
+msgid "OVERSCAN"
+msgstr "オーバースキャン"
+
+msgid "GRAPHICS CARD"
+msgstr ""
+
+msgid ""
+"The card that EmulationStation and games render on. The screen stays on the "
+"card it is plugged into."
+msgstr ""
+
+msgid "USE OMX PLAYER (HARDWARE ACCELERATED)"
+msgstr "OMX PLAYERを使用(ハードウェア)"
+
+msgid "TOOLS"
+msgstr "ツール"
+
+msgid "LOG LEVEL"
+msgstr "ログレベル"
+
+msgid "CREATE A SUPPORT FILE"
+msgstr "サポートファイルを作成"
+
+msgid ""
+"CREATE A SUPPORT FILE? IT INCLUDES LOGS, CONFIGURATION FILES AND SYSTEM "
+"INFORMATION (PASSWORDS ARE MASKED)."
+msgstr ""
+
+msgid "CREATE A SUPPORT FILE? THIS INCLUDES ALL DATA IN YOUR SYSTEM FOLDER."
+msgstr ""
+"サポートファイルを作成しますか？これには、 システムフォルダ内のすべてのデータ"
+"が含まれます"
+
+msgid "SUPPORT FILE CREATED IN SAVES FOLDER"
+msgstr ""
+"サポートファイルを作成しました\n"
+"(savesフォルダに保存)"
+
+msgid "SUPPORT FILE CREATION FAILED"
+msgstr "サポートファイルの作成に失敗しました"
+
+msgid "FORMAT A DISK"
+msgstr "データストレージのファイルシステムの変更"
+
+msgid "CLEAN GAMELISTS & REMOVE UNUSED MEDIA"
+msgstr "ゲームリストの整理と未使用のメディアを削除"
+
+msgid "Remove unused entries, and clean references to missing medias."
+msgstr "使用していない項目データや、メディアが無い参照リンクを削除します"
+
+msgid "ARE YOU SURE?"
+msgstr "確認チェック"
+
+msgid "Cleaning"
+msgstr "クリーニング"
+
+msgid "RESET GAMELISTS USAGE DATA"
+msgstr "ゲームリストの使用データをリセット"
+
+msgid "Reset values of GameTime, PlayCount and LastPlayed metadata."
+msgstr "プレイ時間, 回数, 最終プレイゲーム名 のデータ値を初期化します"
+
+msgid "RESET FILE EXTENSIONS"
+msgstr "ファイル表示拡張子設定をリセット"
+
+msgid "Reset customized file extensions filters to default."
+msgstr "カスタマイズしたファイル拡張子フィルタを初期化します"
+
+msgid "REDETECT ALL GAMES' LANG/REGION"
+msgstr "すべてのゲームの言語/地域を再検出"
+
+msgid "CLEAR CACHES"
+msgstr "キャッシュ(一時保存データ)をクリア"
+
+msgid "DATA MANAGEMENT"
+msgstr "データ管理"
+
+msgid "IGNORE MULTI-FILE DISK CONTENT (CUE/GDI/CCD/M3U)"
+msgstr "(CUE/GDI/CCD/M3U)に記載のファイルを表示しない"
+
+msgid "ENABLE GAME FILTERING"
+msgstr "ゲームフィルタを有効"
+
+msgid ""
+"Whether to show or hide game filtering related settings in the view options."
+msgstr "表示設定にある、各ゲームフィルタ設定を有効(表示)にします"
+
+msgid "SAVE METADATA ON EXIT"
+msgstr "終了時にメタ情報を保存"
+
+msgid "PARSE GAMELISTS ONLY"
+msgstr "ゲームリストを更新しない"
+
+msgid "Debug tool: Don't check if the ROMs actually exist. Can cause problems!"
+msgstr ""
+"デバッグツール：ROM の有無をチェックしません\n"
+"問題が出る可能性があります！"
+
+msgid "SEARCH FOR LOCAL ART"
+msgstr "ローカルアートの検索"
+
+msgid ""
+"If no image is specified in the gamelist, try to find media with the same "
+"filename to use."
+msgstr ""
+"gamelist.xmlにイメージ画像の指定が無い場合、\n"
+"同じファイル名の画像を検索し設定します"
+
+msgid "USER INTERFACE"
+msgstr "ユーザーインターフェイス"
+
+msgid "CAROUSEL TRANSITIONS"
+msgstr "メニュー回転(カルーセル)効果"
+
+msgid "QUICK SYSTEM SELECT"
+msgstr "クイックシステム選択"
+
+msgid "QUICK JUMP LETTER"
+msgstr "前後の英数字に移動"
+
+msgid "ON-SCREEN KEYBOARD"
+msgstr "スクリーンキーボードを使用"
+
+msgid "HIDE EMULATIONSTATION WHEN RUNNING A GAME"
+msgstr "ゲーム開始時のイメージ画、ゲーム名を非表示"
+
+msgid "COMPLETE QUIT MENU"
+msgstr "完全終了メニュー"
+
+msgid "SWITCH CONFIRM & CANCEL BUTTONS IN EMULATIONSTATION"
+msgstr "ESメニューの 決定 とキャンセル のボタン入れ替え"
+
+msgid "Switches the South and East buttons' functionality"
+msgstr "Emulationstationで、南(下)と東(右)のボタンの機能を入れ替えます"
+
+msgid "ACCESS GAME OPTIONS WITH NORTH BUTTON"
+msgstr "上(北)ボタン長押しでゲーム設定を開く"
+
+msgid ""
+"Access game options with the North button instead of long-pressing South."
+msgstr ""
+
+msgid "CONTROL EMULATIONSTATION WITH FIRST JOYSTICK ONLY"
+msgstr "最初のコントローラだけでESメニューを操作する"
+
+msgid "RIGHT ANALOG STICK CHANGES VOLUME"
+msgstr "右アナログスティックで音量調整をします"
+
+msgid "Move the right stick up/down to raise or lower the audio volume."
+msgstr "右スティックを上下に動かして、音量を上げ下げします"
+
+msgid "ENABLE PS3 CONTROLLER SUPPORT"
+msgstr "PS3コントローラーのサポートを有効"
+
+msgid "Might have negative impact on security."
+msgstr "セキュリティに悪影響を及ぼす可能性があります"
+
+msgid "ENABLE HID JOYSTICK DRIVERS"
+msgstr "HID ジョイスティック ドライバーを有効にする"
+
+msgid "SHOW NETWORK INDICATOR"
+msgstr "ネットワークインジケータを表示"
+
+msgid "OPTIMIZATIONS"
+msgstr "最適化"
+
+msgid "PRELOAD UI ELEMENTS ON BOOT"
+msgstr "起動時にUI要素を先読みする"
+
+msgid ""
+"Reduces lag when entering gamelists from the system menu, increases boot time"
+msgstr "メニューからゲームリストに入るラグを減少(起動時間が長くなります)"
+
+msgid "PRELOAD METADATA MEDIA ON BOOT"
+msgstr "起動時にメタ情報メディアを先読みする"
+
+msgid ""
+"Reduces lag when scrolling through a fully scraped gamelist, increases boot "
+"time"
+msgstr ""
+"スクレイプ済みゲームリストのスクロール時のラグを減少\n"
+"(起動時間が長くなります)"
+
+msgid "DIRECTORY DEPTH TO INDEX"
+msgstr "インデックスを生成するフォルダ階層"
+
+msgid "UNLIMITED"
+msgstr "無制限"
+
+msgid ""
+"Maximum depth scanned inside each ROM folder, to ignore subfolders with many "
+"files."
+msgstr ""
+"各ROMフォルダ内でスキャンする最大階層を設定し、多数のファイルを含むサブフォル"
+"ダは無視します"
+
+msgid "THREADED LOADING"
+msgstr "スレッド読み込み(CPUコアが複数ある場合)"
+
+msgid "ASYNC IMAGE LOADING"
+msgstr "画像の非同期読み込み(画像を並行して読み込む)"
+
+msgid "OPTIMIZE IMAGES VRAM USE"
+msgstr "画像表示にVRAMを使用"
+
+msgid "OPTIMIZE VIDEO VRAM USAGE"
+msgstr "動画再生にVRAMを使用"
+
+msgid "USE FILESYSTEM CACHE"
+msgstr "ファイルシステムキャッシュを使用"
+
+msgid "REBOOT REQUIRED TO APPLY THE NEW CONFIGURATION"
+msgstr "新しい構成を適用するには、再起動が必要です"
+
+msgid "UPDATES & DOWNLOADS"
+msgstr "更新とダウンロード"
+
+msgid "DOWNLOADS"
+msgstr "ダウンロード"
+
+msgid "THEMES"
+msgstr "テーマ"
+
+msgid "THE BEZEL PROJECT"
+msgstr "ベゼルプロジェクト"
+
+msgid "SOFTWARE UPDATES"
+msgstr "更新"
+
+msgid "CHECK FOR UPDATES"
+msgstr "更新を確認"
+
+msgid "UPDATE TYPE"
+msgstr "更新データ種類"
+
+msgid "ARCHITECTURE UPDATE"
+msgstr "アーキテクチャ 更新"
+
+msgid "APPLY UPDATE"
+msgstr "更新を適用"
+
+msgid "START UPDATE"
+msgstr "更新 開始"
+
+msgid "UPDATER IS ALREADY RUNNING"
+msgstr "更新は既に実行中です"
+
+msgid "START LOCAL MEDIA UPDATE"
+msgstr "ローカルメディア更新 開始"
+
+msgid "REALLY UPDATE FROM LOCAL MEDIA?"
+msgstr "ローカルメディアの更新をしますか?"
+
+msgid "SOFTWARE UPDATES VIA TORRENT"
+msgstr "トレント経由のソフトウェア更新"
+
+msgid "SHARE UPDATES VIA TORRENT"
+msgstr "トレント経由でアップデートを共有"
+
+msgid "Torrent update service started"
+msgstr "Torrent更新サービスを開始しました"
+
+msgid "Torrent update service stopped"
+msgstr "Torrent 更新サービスを停止しました"
+
+msgid "START UPDATE FROM TORRENT FILE"
+msgstr "トレントファイルからアップデートを開始"
+
+msgid "REALLY UPDATE FROM TORRENT FILE ?"
+msgstr "本当にトレントファイルから更新しますか？"
+
+msgid "DOWNLOAD STATUS"
+msgstr "ダウンロード状況"
+
+msgid "LANGUAGE"
+msgstr "言語"
+
+msgid "LANGUAGE (REGION)"
+msgstr "言語（地域）"
+
+msgid "SELECT YOUR TIME ZONE"
+msgstr "タイムゾーンを選択"
+
+msgid "TIME ZONE"
+msgstr "タイムゾーン"
+
+msgid "SHOW CLOCK IN 12-HOUR FORMAT"
+msgstr "時計を12時間形式で表示"
+
+msgid "POWER SAVING MODE"
+msgstr "省電力モード(小型マシン用)"
+
+msgid "DEFAULT"
+msgstr "標準"
+
+msgid "ENHANCED"
+msgstr "拡張"
+
+msgid "INSTANT"
+msgstr "瞬時"
+
+msgid "Reduces power consumption when idle (useful for handhelds)."
+msgstr "待機時の消費電力を削減（携帯機に便利）"
+
+msgid "SCREEN READER (TEXT TO SPEECH)"
+msgstr "スクリーンリーダー（音声合成）"
+
+msgid "USER INTERFACE MODE"
+msgstr "ユーザーインターフェイス モード"
+
+msgid "Lock down certain config menus for use with guest users/kids."
+msgstr "ゲストユーザー/子供用に特定の設定メニューをロックします"
+
+msgid ""
+"You are changing the user interface to a restricted mode:\n"
+"This will hide most menu options to prevent changes to the system.\n"
+"To unlock and return to the full user interface, enter this code:"
+msgstr ""
+"ユーザーインターフェイスを制限付きモードに変更します：\n"
+"ほとんどの設定メニューが 非表示になり、システム変更を 防止します。\n"
+"ロック解除し完全な ユーザーインターフェイスに戻すには、 次のボタン順で入力し"
+"ます:"
+
+msgid "Do you want to proceed?"
+msgstr "続行しますか？"
+
+msgid "HARDWARE"
+msgstr "ハードウェア"
+
+msgid "BATTERY CHARGING"
+msgstr "バッテリー充電"
+
+msgid "FAST"
+msgstr "高速"
+
+msgid "STANDARD"
+msgstr "標準"
+
+msgid "LONG LIFE"
+msgstr "長寿命"
+
+#, c-format
+msgid "Long life charges to about 80% to slow battery wear."
+msgstr "バッテリーの劣化を遅らせるため、80%程度まで充電する長寿命モード"
+
+msgid "Sets the display's resolution for emulationstation."
+msgstr ""
+"ESで表示する解像度を設定します(自動＝最大)\n"
+"問題がでる場合は1920x1080以下を試してください"
+
+msgid "AUDIO OUTPUT"
+msgstr "音声出力"
+
+msgid "AUDIO PROFILE"
+msgstr "音声プロファイル"
+
+msgid "Available options can change depending on current audio output."
+msgstr "現在の音声出力設定に応じて設定項目が変わる場合があります"
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "Allows HDR content such as Moonlight HDR streams to the display."
+msgstr ""
+"Moonlight HDR などのHDRコンテンツをディスプレイにストリーミング配信できます"
+
+msgid "VARIABLE REFRESH RATE"
+msgstr "可変リフレッシュレート"
+
+msgid ""
+"Lets the display follow the frame rate. Turn off if the screen flickers."
+msgstr ""
+"画面表示をフレームレートに追従させます。画面がちらつく場合はオフにしてくださ"
+"い"
+
+msgid "BOOT SPLASH"
+msgstr "ブートスプラッシュ映像"
+
+msgid "DEFAULT VIDEO/USER SET SPLASH"
+msgstr "イメージ動画スプラッシュ"
+
+msgid "SILENT VIDEO/USER SET SPLASH"
+msgstr "音声無し動画スプラッシュ"
+
+msgid "BATOCERA SPLASH IMAGE"
+msgstr "スプラッシュ画像"
+
+msgid "SPLASH SETTING"
+msgstr "スプラッシュ設定"
+
+msgid "MISSING BIOS CHECK"
+msgstr "不足BIOSの確認"
+
+msgid "CHECK BIOS FILES BEFORE RUNNING A GAME"
+msgstr "ゲーム実行前にBIOSを確認"
+
+msgid "MULTIMEDIA KEYS"
+msgstr "マルチメディアキー"
+
+msgid "BUTTON LED COLOR"
+msgstr "ボタン LED色"
+
+msgid "off"
+msgstr "オフ"
+
+msgid "red"
+msgstr "赤"
+
+msgid "green"
+msgstr "緑"
+
+msgid "blue"
+msgstr "青"
+
+msgid "white"
+msgstr "白"
+
+msgid "purple"
+msgstr "紫"
+
+msgid "yellow"
+msgstr "黄"
+
+msgid "cyan"
+msgstr "シアン"
+
+msgid "POWER LED COLOR"
+msgstr "電源 LED色"
+
+msgid "heartbeat"
+msgstr "ハートビート"
+
+msgid "on"
+msgstr "オン"
+
+msgid "OVERCLOCK"
+msgstr "オーバークロック"
+
+msgid "STORAGE"
+msgstr "ストレージ"
+
+msgid "STORAGE DEVICE"
+msgstr "ストレージデバイス"
+
+msgid "INSTALL ON A NEW DISK"
+msgstr "新規ストレージにインストール"
+
+msgid "EJECT AN EXTRA DISK"
+msgstr "追加ディスクを取り出す"
+
+msgid "EXTRA DRIVE FILESYSTEM TYPE"
+msgstr "追加ドライブのファイルシステム種類"
+
+msgid "ADVANCED"
+msgstr "詳細項目"
+
+msgid "SECURITY"
+msgstr "セキュリティ"
+
+msgid "ENFORCE SECURITY"
+msgstr "セキュリティ保護"
+
+msgid "Require a password for accessing the network share."
+msgstr "ネットワーク共有にアクセスするにはパスワードが必要です"
+
+msgid "ROOT PASSWORD"
+msgstr "ルートパスワード"
+
+msgid "CPU SECURITY MITIGATIONS"
+msgstr "CPUセキュリティ対策"
+
+msgid ""
+"Disabling mitigations may improve performance on some systems at the cost of "
+"reduced protection against certain CPU vulnerabilities."
+msgstr ""
+"緩和策を無効にすると、一部のシステムではパフォーマンスが向上する可能性がある"
+"一方で、特定のCPUの脆弱性に対する保護機能が低下することになります。"
+
+msgid "LATENCY REDUCTION"
+msgstr "ちらつき軽減"
+
+msgid "RUN-AHEAD FRAMES"
+msgstr "フレーム先読み"
+
+msgid "High numbers can result in visible jitter."
+msgstr "数値が大きいと、目に見えるジッターが発生する可能性があります"
+
+msgid "USE SECOND INSTANCE FOR RUN-AHEAD"
+msgstr "先読みで2番目のインスタンスを使用"
+
+msgid "Can prevent audio skips on button presses."
+msgstr "先読み使用でボタンを押したときの音声の途切れを防ぎます"
+
+msgid "AUTOMATIC FRAME DELAY"
+msgstr "自動フレーム遅延"
+
+msgid "AUTO FRAME DELAY"
+msgstr "自動フレーム遅延"
+
+msgid ""
+"Automatically decrease frame delay temporarily to prevent frame drops. Can "
+"introduce stuttering."
+msgstr ""
+"フレームドロップ防止で、フレーム遅延を自動で減らします。不具合がでる場合があ"
+"ります"
+
+msgid "VARIABLE REFRESH RATE (G-SYNC, FREESYNC)"
+msgstr "可変リフレッシュレート（G-SYNC、FREESYNC）"
+
+msgid ""
+"Don't deviate from core requested timing. G-Sync, FreeSync, HDMI 2.1 VRR."
+msgstr "コア要求のタイミングを調整(G-Sync、FreeSync、HDMI2.1VRR)"
+
+msgid "DECORATION SET"
+msgstr "ベゼルを選択"
+
+msgid "Current setting"
+msgstr "現在の設定"
+
+msgid "RETROACHIEVEMENTS"
+msgstr "RetroAchievements 表示"
+
+msgid "ACCOUNTS"
+msgstr "アカウント"
+
+msgid "RETROACHIEVEMENTS SETTINGS"
+msgstr "RETROACHIEVEMENTS 設定"
+
+msgid "BIOS SETTINGS"
+msgstr "BIOS 設定"
+
+msgid "AUTO SAVE/LOAD"
+msgstr "自動ステートセーブ/読込み"
+
+msgid "Load latest savestate on game launch and save state when exiting game."
+msgstr "ゲーム開始時にステートを読込み、終了時にステートセーブします"
+
+msgid "INCREMENTAL SAVESTATES"
+msgstr "ステートセーブの方法"
+
+msgid "INCREMENT PER SAVE"
+msgstr "常に別スロットにセーブ"
+
+msgid "Never overwrite old savestates, always make new ones."
+msgstr "古いセーブに上書きせず、常に新しくセーブをします"
+
+msgid "INCREMENT SLOT"
+msgstr "ゲームごとにセーブ"
+
+msgid "Increment slot on a new game."
+msgstr "違うゲームは、新しくセーブをします"
+
+msgid "DO NOT INCREMENT"
+msgstr "同一スロットにセーブ"
+
+msgid "Use current slot on a new game."
+msgstr "選択スロットに上書きセーブをします"
+
+msgid "SHOW SAVESTATE MANAGER"
+msgstr "ステートマネージャの表示"
+
+msgid "ALWAYS"
+msgstr "常に"
+
+msgid "IF NOT EMPTY"
+msgstr "セーブがある場合"
+
+msgid "Display savestate manager before launching a game."
+msgstr "ゲーム起動前にステートマネージャを表示します"
+
+msgid "DEFAULT GLOBAL SETTINGS"
+msgstr "グローバル基本設定"
+
+msgid "GAME ASPECT RATIO"
+msgstr "ゲーム画面比率"
+
+msgid "Force the game to render in this aspect ratio."
+msgstr "ゲームを指定アスペクト比でレンダリングします"
+
+msgid ""
+"Sets the display's resolution. Does not affect the rendering resolution."
+msgstr "ディスプレイの解像度を設定します。レンダリング解像度には影響しません"
+
+msgid "SMOOTH GAMES (BILINEAR FILTERING)"
+msgstr "スムーズゲーム（バイリニアフィルタリング）"
+
+msgid "REWIND"
+msgstr "巻き戻し"
+
+msgid "Store past states to rewind to in realtime, if the core supports it."
+msgstr "コアが対応している場合は、過去の状態を保存してすぐ巻き戻します"
+
+msgid "INTEGER SCALING (PIXEL PERFECT)"
+msgstr "整数スケール (ピクセルを正方形表示)"
+
+msgid "SHADER SET"
+msgstr "シェーダー設定"
+
+msgid "VIDEO FILTER"
+msgstr "ビデオ フィルタ"
+
+msgid "DECORATIONS"
+msgstr "ベゼル(ゲーム画面外装飾表示)"
+
+msgid "STRETCH BEZELS (4K & ULTRAWIDE)"
+msgstr "画面に合わせる(4K＆ウルトラワイド)"
+
+msgid "SHOW TATTOO OVER BEZEL"
+msgstr "ベゼル上にイメージを表示"
+
+msgid "SYSTEM CONTROLLERS"
+msgstr "機種コントローラー"
+
+msgid "CUSTOM IMAGE"
+msgstr "カスタム画像"
+
+msgid "Show an image overlaid on top of the bezel."
+msgstr "ベゼル上にイメージ画像を表示します"
+
+msgid "TATTOO CORNER"
+msgstr "イメージ表示位置"
+
+msgid "NORTH WEST"
+msgstr "左上"
+
+msgid "NORTH EAST"
+msgstr "右上"
+
+msgid "SOUTH EAST"
+msgstr "右下"
+
+msgid "SOUTH WEST"
+msgstr "左下"
+
+msgid "CUSTOM .PNG IMAGE PATH"
+msgstr "カスタムイメージ(png)のパス"
+
+msgid "RESIZE TATTOO"
+msgstr "イメージサイズを変更"
+
+msgid "Shrink/expand tattoo to fit within the bezel's border."
+msgstr "ベゼル内に収まるようにイメージを縮小/拡大します"
+
+msgid "AI GAME TRANSLATION"
+msgstr "AIゲーム翻訳"
+
+msgid "ENABLE AI TRANSLATION SERVICE"
+msgstr "AI 翻訳サービスを有効"
+
+msgid "TARGET LANGUAGE"
+msgstr "翻訳表示言語"
+
+msgid "AI TRANSLATION SERVICE URL"
+msgstr "AI 翻訳サービス URL"
+
+msgid "PAUSE ON TRANSLATED SCREEN"
+msgstr "翻訳画面で一時停止"
+
+msgid "AUTOCONFIGURE CONTROLLERS"
+msgstr "自動コントローラー設定"
+
+msgid "PER SYSTEM ADVANCED CONFIGURATION"
+msgstr "システム別詳細設定"
+
+msgid "SCRAPER IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "スクレイプが実行されています。中止しますか?"
+
+msgid "REALLY UPDATE GAMELISTS?"
+msgstr "ゲームリストを更新しますか？"
+
+msgid "EMULATOR SETTINGS"
+msgstr "エミュレーター設定"
+
+msgid "YOU MUST APPLY THE THEME BEFORE EDITING ITS CONFIGURATION"
+msgstr "設定を編集する前にテーマを適用する必要があります"
+
+msgid "THEME CONFIGURATION"
+msgstr "テーマ設定"
+
+msgid "VIEW CUSTOMIZATION"
+msgstr "表示のカスタマイズ"
+
+msgid "GAMELIST STYLE"
+msgstr "ゲームリストスタイル"
+
+msgid "GAMELIST VIEW STYLE"
+msgstr "ゲームリスト表示スタイル"
+
+msgid "automatic"
+msgstr "自動"
+
+msgid "basic"
+msgstr "基本"
+
+msgid "detailed"
+msgstr "詳細"
+
+msgid "DEFAULT GRID SIZE"
+msgstr "グリッドサイズ(既定)"
+
+msgid "GAMELIST THEME OPTIONS"
+msgstr "ゲームリストテーマ設定"
+
+msgid "THEME OPTIONS"
+msgstr "テーマ詳細設定"
+
+msgid "DEFAULT VALUE"
+msgstr "初期設定"
+
+msgid "GAMELIST OPTIONS"
+msgstr "ゲームリスト設定"
+
+msgid "SHOW FAVORITES ON TOP"
+msgstr "お気に入りを上に表示"
+
+msgid "SHOW HIDDEN FILES"
+msgstr "非表示設定ファイルを表示"
+
+msgid "SHOW FOLDERS"
+msgstr "romサブフォルダの表示"
+
+msgid "always"
+msgstr "全て"
+
+msgid "never"
+msgstr "しない"
+
+msgid "having multiple games"
+msgstr "2個以上romがあるフォルダ"
+
+msgid "SHOW '..' PARENT FOLDER"
+msgstr "親フォルダ'..'を表示"
+
+msgid "ICONS"
+msgstr "アイコン"
+
+msgid "AFTER NAME"
+msgstr "ゲーム名の後"
+
+msgid "BEFORE NAME"
+msgstr "ゲーム名の前"
+
+msgid "SHOW TAGS ICONS"
+msgstr "タグアイコンを表示"
+
+msgid "SHOW REGION FLAG"
+msgstr "ゲームリージョンの国旗を表示"
+
+msgid "SHOW MANUAL ICON"
+msgstr "マニュアルアイコンを表示"
+
+msgid "SHOW FILENAMES INSTEAD"
+msgstr "リストにファイル名を表示"
+
+msgid "FILE EXTENSIONS"
+msgstr "ファイル表示拡張子設定"
+
+msgid "RESET CUSTOMIZATIONS"
+msgstr "カスタマイズをリセット"
+
+msgid "APPEARANCE"
+msgstr "外観"
+
+msgid "THEME SET"
+msgstr "テーマ選択"
+
+msgid "video"
+msgstr "イメージ動画"
+
+msgid "grid"
+msgstr "グリッド"
+
+msgid "DISPLAY OPTIONS"
+msgstr "表示設定"
+
+msgid "SCREENSAVER SETTINGS"
+msgstr "スクリーンセーバー設定"
+
+msgid "LIST TRANSITION"
+msgstr "リスト画面遷移"
+
+msgid "auto"
+msgstr "自動"
+
+msgid "GAME LAUNCH TRANSITION"
+msgstr "ゲーム開始の画面遷移"
+
+msgid "GAME MEDIAS DURING FAST SCROLLING"
+msgstr "ゲームメディアの高速スクロール表示"
+
+msgid "SHOW CLOCK"
+msgstr "時間を表示"
+
+msgid "ON-SCREEN HELP"
+msgstr "オンスクリーン ヘルプ"
+
+msgid "SHOW BATTERY STATUS"
+msgstr "バッテリー状態を表示"
+
+msgid "ICON"
+msgstr "アイコン"
+
+msgid "ICON AND TEXT"
+msgstr "アイコンと文字"
+
+msgid "SHOW FOLDERS FIRST"
+msgstr "サブフォルダを最初に表示"
+
+msgid "IGNORE LEADING ARTICLES WHEN SORTING"
+msgstr "ソート時に「The,a,an」を無視"
+
+msgid "Ignore 'The' and 'A' if at the start."
+msgstr "「The」と「A」を無視してソートします"
+
+msgid "VOLUME"
+msgstr "音量"
+
+msgid "SYSTEM VOLUME"
+msgstr "メイン音量"
+
+msgid "MUSIC VOLUME"
+msgstr "ES-BGM音量"
+
+msgid "SHOW OVERLAY WHEN VOLUME CHANGES"
+msgstr "音量変更を画面に表示"
+
+msgid "MUSIC"
+msgstr "音楽"
+
+msgid "FRONTEND MUSIC"
+msgstr "ES-BGM 再生"
+
+msgid "LOCAL FILES"
+msgstr ""
+
+msgid "MUSIC SOURCE"
+msgstr ""
+
+msgid "DISPLAY SONG TITLES"
+msgstr "BGM名の表示"
+
+msgid "SONG TITLE DISPLAY DURATION"
+msgstr "BGM名の表示秒数"
+
+msgid "ONLY PLAY SYSTEM-SPECIFIC MUSIC FOLDER"
+msgstr "システム固有のBGMフォルダのみ再生"
+
+msgid "PLAY SYSTEM-SPECIFIC MUSIC"
+msgstr "システム固有のBGMを再生"
+
+msgid "LOWER MUSIC WHEN PLAYING VIDEO"
+msgstr "動画再生時は音量を下げる"
+
+msgid "PLAY ONLY SONGS FROM YOUR FAVORITES PLAYLIST"
+msgstr "お気に入りプレイリストの曲だけを再生する"
+
+msgid "SELECTION OF FAVORITE SONGS"
+msgstr "お気に入りの曲の選択"
+
+msgid "SOUNDS"
+msgstr "音響"
+
+msgid "ENABLE NAVIGATION SOUNDS"
+msgstr "操作音を有効"
+
+msgid "ENABLE VIDEO PREVIEW AUDIO"
+msgstr "デモ動画のBGMを有効"
+
+msgid "ACCOUNT"
+msgstr "アカウント"
+
+msgid "LINK ACCOUNT"
+msgstr ""
+
+msgid "THE SERVICE DID NOT ANSWER"
+msgstr ""
+
+msgid "LINKED AS"
+msgstr ""
+
+msgid "UNLINK ACCOUNT"
+msgstr ""
+
+msgid "UNLINK THIS ACCOUNT?"
+msgstr ""
+
+msgid "PLAYBACK"
+msgstr ""
+
+msgid "PLAYLIST"
+msgstr ""
+
+msgid "NEXT TRACK"
+msgstr ""
+
+msgid "ALREADY CONNECTED"
+msgstr "すでに接続済み"
+
+msgid "CONNECTED"
+msgstr "接続中"
+
+#, c-format
+msgid "UNABLE TO CONNECT TO '%s'"
+msgstr "'%s' に接続できません"
+
+msgid "WI-FI NETWORKS"
+msgstr "Wi-Fiネットワーク"
+
+msgid "ADD A WI-FI NETWORK"
+msgstr "Wi-Fiネットワークを追加"
+
+msgid "WI-FI SSID"
+msgstr "WI-FI SSID"
+
+msgid "WI-FI KEY"
+msgstr "WI-FI キー"
+
+msgid "USE"
+msgstr "使用"
+
+msgid "FORGET"
+msgstr "削除"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO FORGET '%s' ?"
+msgstr "'%s' を削除しますか？"
+
+msgid "IP ADDRESS"
+msgstr "IP アドレス"
+
+msgid "NOT CONNECTED"
+msgstr "未接続"
+
+msgid "INTERNET STATUS"
+msgstr "接続状態"
+
+msgid "HOSTNAME"
+msgstr "ホスト名"
+
+msgid "ENABLE WI-FI"
+msgstr "WI-FI 有効"
+
+msgid "WI-FI COUNTRY"
+msgstr "WI-FI 使用国"
+
+msgid "N/A"
+msgstr "該当なし"
+
+msgid "WI-FI ENABLED"
+msgstr "WI-FI が有効になりました"
+
+msgid "WI-FI CONFIGURATION ERROR"
+msgstr "WI-FI 設定エラー"
+
+msgid "WIFI"
+msgstr ""
+
+msgid "ONLINE TOOLS"
+msgstr ""
+
+msgid "RETROARCH SAVE SETTINGS"
+msgstr ""
+
+msgid "DISPLAY SETTINGS"
+msgstr "メニューなどの文字設定"
+
+msgid "DISPLAY MODE"
+msgstr ""
+
+msgid "INPUT CONTROL"
+msgstr ""
+
+msgid "JOYSTICK LED"
+msgstr ""
+
+msgid "POWER LED"
+msgstr ""
+
+msgid "BATTERYPLUS"
+msgstr ""
+
+msgid "FAN CONTROL"
+msgstr ""
+
+msgid "PERFORMANCE SETTINGS"
+msgstr ""
+
+msgid "ZRAM"
+msgstr ""
+
+msgid "ROMS SD CARD"
+msgstr ""
+
+msgid "CHOOSE SAVE BEFORE LAUNCH"
+msgstr ""
+
+msgid "Show RetroArch save state selection before launching a game."
+msgstr ""
+
+msgid "AUTO LOAD SAVE"
+msgstr ""
+
+msgid "Load quick save state automatically on game launch."
+msgstr ""
+
+msgid "AUTO SAVE STATE"
+msgstr ""
+
+msgid "Save quick save state automatically when exiting a game."
+msgstr ""
+
+msgid "ENABLE WIFI"
+msgstr ""
+
+msgid "WIFI LIST"
+msgstr ""
+
+msgid "HOTSPOT MANAGEMENT"
+msgstr ""
+
+msgid "NOT DETECTED"
+msgstr ""
+
+msgid "DETECTED"
+msgstr ""
+
+msgid "MOUNTED"
+msgstr ""
+
+msgid "NOT MOUNTED"
+msgstr ""
+
+msgid "SD CARD 2"
+msgstr ""
+
+msgid "SD1 + SD2 (DUAL)"
+msgstr ""
+
+msgid "SD2 ONLY"
+msgstr ""
+
+msgid "MAIN SD (SD1)"
+msgstr ""
+
+msgid "CURRENT MODE"
+msgstr ""
+
+msgid "ARE YOU SURE YOU WANT TO SWITCH THE ROMS SOURCE?"
+msgstr ""
+
+msgid "EMULATIONSTATION WILL RELOAD"
+msgstr ""
+
+msgid "USE MAIN SD CARD (SD1)"
+msgstr ""
+
+msgid "USE SD2 CARD ONLY"
+msgstr ""
+
+msgid "READ SD1 AND SD2 (DUAL)"
+msgstr ""
+
+msgid "SD2 CARD NOT DETECTED"
+msgstr ""
+
+msgid "MOUNTING SD2 CARD..."
+msgstr ""
+
+msgid "COULD NOT MOUNT SD2 CARD"
+msgstr ""
+
+msgid "FAILED TO PREPARE SD2 CARD"
+msgstr ""
+
+msgid "SD2 CARD IS EMPTY"
+msgstr ""
+
+msgid "FAILED TO APPLY SYSTEM CONFIG"
+msgstr ""
+
+msgid "MODE ALREADY ACTIVE"
+msgstr ""
+
+msgid "LED LIGHTING"
+msgstr ""
+
+msgid "LED EFFECT"
+msgstr ""
+
+msgid "LED BRIGHTNESS"
+msgstr "LED 輝度"
+
+msgid "ZRAM SIZE"
+msgstr ""
+
+msgid "ZRAM ALGORITHM"
+msgstr ""
+
+msgid "ZRAM AUTO START"
+msgstr ""
+
+msgid "CPU MAX FREQ"
+msgstr ""
+
+msgid "CPU CORES"
+msgstr ""
+
+msgid "GPU MAX FREQ"
+msgstr ""
+
+msgid "DMC MAX FREQ"
+msgstr ""
+
+msgid "LOADER MANAGEMENT"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "EMMC LOADER"
+msgstr ""
+
+msgid "TF LOADER"
+msgstr ""
+
+msgid "UPDATE EMMC LOADER (920)"
+msgstr ""
+
+msgid "Back up the current eMMC loader before writing?"
+msgstr ""
+
+msgid "BACKUP"
+msgstr ""
+
+msgid ""
+"Confirm writing the selected loader to eMMC? A power loss during the write "
+"may brick the device."
+msgstr ""
+
+msgid "YES, WRITE"
+msgstr ""
+
+msgid "Done."
+msgstr ""
+
+msgid "NO BACKUP"
+msgstr ""
+
+msgid ""
+"Confirm writing the selected loader to eMMC WITHOUT backup? A power loss "
+"during the write may brick the device."
+msgstr ""
+
+msgid "RESTORE EMMC LOADER"
+msgstr ""
+
+msgid ""
+"Restore the eMMC loader from this backup? The current loader is backed up "
+"first. A power loss during the write may brick the device."
+msgstr ""
+
+msgid "YES, RESTORE"
+msgstr ""
+
+msgid "JOYSTICK SETTINGS"
+msgstr ""
+
+msgid "DEAD ZONE VALUE"
+msgstr ""
+
+msgid "CUSTOM DEAD ZONE"
+msgstr ""
+
+msgid "ENTER DEAD ZONE VALUE (10-1800)"
+msgstr ""
+
+msgid "VALUE OUT OF RANGE"
+msgstr ""
+
+msgid "SWAP A/B"
+msgstr ""
+
+msgid "SWAP X/Y"
+msgstr ""
+
+msgid "LINEAR TRIGGERS"
+msgstr ""
+
+msgid "JOYSTICK CALIBRATION"
+msgstr ""
+
+msgid "POWER"
+msgstr ""
+
+msgid "STATUS"
+msgstr "ステータス"
+
+msgid "MODE"
+msgstr "モード選択"
+
+msgid "BATTERY INFO"
+msgstr ""
+
+msgid "ENABLE BATTERYPLUS"
+msgstr ""
+
+msgid "BATTERY MODE"
+msgstr ""
+
+msgid "BatteryPlus Mode"
+msgstr ""
+
+msgid "Driver Mode"
+msgstr ""
+
+msgid "DELETE USAGE RECORDS"
+msgstr ""
+
+msgid "DELETE ALL BATTERY USAGE RECORDS? THIS WILL RESET CALIBRATION."
+msgstr ""
+
+msgid "RECORDS DELETED. SERVICE RESTARTED."
+msgstr ""
+
+msgid "BATTERY THRESHOLD"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "GLOBAL HOTKEYS"
+msgstr "グローバルホットキー"
+
+msgid "RIGHT STICK X"
+msgstr ""
+
+msgid "RIGHT STICK Y"
+msgstr ""
+
+msgid "LEFT STICK X"
+msgstr ""
+
+msgid "LEFT STICK Y"
+msgstr ""
+
+msgid "DPAD X"
+msgstr ""
+
+msgid "DPAD Y"
+msgstr ""
+
+msgid "L3"
+msgstr ""
+
+msgid "R3"
+msgstr ""
+
+msgid "HOME"
+msgstr ""
+
+msgid "HAPPY1"
+msgstr ""
+
+msgid "R2"
+msgstr ""
+
+msgid "L2"
+msgstr ""
+
+msgid "L1"
+msgstr ""
+
+msgid "R1"
+msgstr ""
+
+msgid "HOTKEY"
+msgstr "ホットキー"
+
+msgid "A"
+msgstr ""
+
+msgid "B"
+msgstr ""
+
+msgid "X"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "FAN TOGGLE"
+msgstr ""
+
+msgid "FAN SPEED"
+msgstr ""
+
+msgid "SWITCH HDMI RESOLUTION AND REBOOT?"
+msgstr ""
+
+msgid "INTERNAL PANEL"
+msgstr ""
+
+msgid "SWITCH TO INTERNAL PANEL AND REBOOT?"
+msgstr ""
+
+msgid "DISPLAY"
+msgstr ""
+
+msgid "SHOW OVERLAY WHEN BRIGHTNESS CHANGES"
+msgstr ""
+
+msgid "COLOR TEMPERATURE"
+msgstr ""
+
+msgid "PANEL CONTRAST"
+msgstr ""
+
+msgid "PANEL BLACK LEVEL"
+msgstr ""
+
+msgid "PANEL SATURATION"
+msgstr ""
+
+msgid "PANEL HUE"
+msgstr ""
+
+msgid "PANEL VERSION"
+msgstr ""
+
+msgid "PANEL ID"
+msgstr ""
+
+msgid "RESET TO DEFAULTS"
+msgstr ""
+
+msgid "QUICK ACCESS"
+msgstr "クイック アクセス"
+
+msgid "SKIP TO THE NEXT SONG"
+msgstr "次の曲にスキップ"
+
+msgid "NOW PLAYING"
+msgstr "現在再生中の曲名"
+
+msgid "REMOVE CURRENT SONG FROM THE FAVORITES PLAYLIST"
+msgstr "お気に入りプレイリストから現在の曲を削除"
+
+msgid "SAVE CURRENT SONG TO THE FAVORITES PLAYLIST"
+msgstr "現在の曲をお気に入りプレイリストに保存"
+
+msgid "LAUNCH SCREENSAVER"
+msgstr "スクリーンセーバーを起動"
+
+msgid "VIEW USER MANUAL"
+msgstr "ユーザーズマニュアルを表示"
+
+msgid "DISABLE PLANE MODE"
+msgstr "機内モード 無効"
+
+msgid "ENABLE PLANE MODE"
+msgstr "機内モード 有効"
+
+msgid "RESTART EMULATIONSTATION"
+msgstr ""
+
+msgid "REALLY RESTART?"
+msgstr "本当に再起動しますか？"
+
+msgid "RESTART SYSTEM"
+msgstr "システムを再起動"
+
+msgid "SUSPEND SYSTEM"
+msgstr "システムをサスペンド"
+
+msgid "REALLY SUSPEND ?"
+msgstr "サスペンド状態にしますか？"
+
+msgid "SHUTDOWN SYSTEM"
+msgstr "システムをシャットダウン"
+
+msgid "REALLY SHUTDOWN?"
+msgstr "シャットダウンしますか？"
+
+msgid "FAST SHUTDOWN SYSTEM"
+msgstr "システムを高速にシャットダウン"
+
+msgid "Shutdown without saving metadata."
+msgstr "メタ情報を保存せずにシャットダウンします"
+
+msgid "REALLY SHUTDOWN WITHOUT SAVING METADATA?"
+msgstr "メタ情報を保存せずに シャットダウンしますか？"
+
+msgid "QUIT EMULATIONSTATION"
+msgstr "EMULATIONSTATION を終了"
+
+msgid "REALLY QUIT?"
+msgstr "本当に終了しますか？"
+
+msgid "EDIT PADTOKEY PROFILE"
+msgstr "パッドキー設定の編集"
+
+msgid "CREATE PADTOKEY PROFILE"
+msgstr "パッドキー設定の作成"
+
+msgid "FORMAT DEVICE"
+msgstr "ファイルシステムの変更とフォーマット"
+
+msgid "DEVICE TO FORMAT"
+msgstr "対象ストレージ"
+
+msgid "FILE SYSTEM"
+msgstr "ファイルシステム"
+
+msgid "FORMAT NOW"
+msgstr "フォーマット 開始"
+
+msgid "SELECTED OPTIONS ARE INVALID"
+msgstr "選択した設定は無効です"
+
+msgid "ARE YOU SURE YOU WANT TO FORMAT THIS DRIVE?"
+msgstr "このストレージをフォーマットしますか？"
+
+msgid "SAFELY EJECT A DISK"
+msgstr "ディスクを安全に取り出す"
+
+msgid "MERGED DRIVE"
+msgstr "マージドライブ"
+
+msgid "NO MERGED DRIVES FOUND"
+msgstr "マージドライブが見つかりません"
+
+msgid "EJECT"
+msgstr "取り出し"
+
+msgid "NO DRIVE SELECTED"
+msgstr "ドライブが選択されていません"
+
+msgid "Ejecting..."
+msgstr "取り出し中…"
+
+msgid "NOT PAIRED"
+msgstr "ペアリングされていません"
+
+msgid "PAIRED"
+msgstr "ペアリング済み"
+
+msgid "PAIRED AS"
+msgstr "機器の機能："
+
+msgid "ROMM"
+msgstr "ROMM"
+
+msgid "ALLOW SELF-SIGNED CERTIFICATE"
+msgstr "自己署名証明書を許可"
+
+msgid "Only for HTTPS servers using a certificate you created yourself."
+msgstr "自分で作成した証明書を使用するHTTPSサーバーのみに適用されます"
+
+msgid "PAIR THIS DEVICE"
+msgstr "このデバイスとペアリング"
+
+msgid "ENTER A PAIRING CODE"
+msgstr "ペアリングコードを入力してください"
+
+msgid "LIBRARY"
+msgstr "ライブラリー"
+
+msgid "PAUSED"
+msgstr "一時停止中"
+
+msgid "SYNCHRONIZING..."
+msgstr "同期中..."
+
+msgid "SYNC STATUS"
+msgstr "同期ステータス"
+
+msgid "SYNCHRONIZE NOW"
+msgstr "今すぐ同期"
+
+msgid "ROMM SYNCHRONIZATION STARTED"
+msgstr "ROMMと同期を開始します"
+
+msgid "ROMM SYNCHRONIZATION ALREADY RUNNING"
+msgstr "ROMMと同期は既に実行中です"
+
+msgid "APPLY LIBRARY CHANGES"
+msgstr "ライブラリの変更を適用"
+
+msgid "SYSTEMS"
+msgstr "システム"
+
+msgid "DOWNLOAD MISSING BIOS"
+msgstr "不足しているBIOSをコピー"
+
+msgid "MISSING BIOS FILES NOT ON ROMM"
+msgstr "ROMMに不足しているBIOSファイルが見つかりません"
+
+msgid "LIBRARY MANAGEMENT"
+msgstr "ライブラリー管理"
+
+msgid "Media, favorites, play time, cache"
+msgstr "メディア、お気に入り、プレイ時間、キャッシュ"
+
+msgid "SERVER & ACCOUNT"
+msgstr "サーバーとアカウント"
+
+msgid "MEDIA"
+msgstr "メディア"
+
+msgid "SYNC FROM LIBRARY"
+msgstr "ライブラリから同期"
+
+msgid "DOWNLOAD ALONG WITH ROM"
+msgstr "ROMと一緒にコピー"
+
+msgid "Besides the media synced from the library"
+msgstr "ライブラリから同期されたメディア以外"
+
+msgid "IMAGE SHOWN"
+msgstr "表示している画像"
+
+msgid "AUTOMATIC"
+msgstr "自動"
+
+msgid ""
+"Automatic: the cover, else the large cover, a screenshot, the title screen..."
+msgstr ""
+"自動：カバー画像、無い場合は大型カバー画像、スクリーンショット、タイトル画"
+"面..."
+
+msgid "FAVORITES, PLAY TIME & SAVES"
+msgstr "お気に入り、プレイ時間、保存済み"
+
+msgid "SYNC FAVORITES"
+msgstr "お気に入りを同期"
+
+msgid "Games in your RomM favorites are Batocera favorites."
+msgstr "ROMM のお気に入りゲームは、Batoceraのお気に入りゲームでもあります"
+
+msgid "Send the play time of RomM games to RomM."
+msgstr "ゲームのプレイ時間をROMM に送信します"
+
+msgid "Pair this device again to allow it."
+msgstr "このデバイスを再度ペアリングして、使用を許可してください"
+
+msgid "Refused by RomM: pair this device again."
+msgstr "ROMM によって拒否されました。このデバイスを再度ペアリングしてください"
+
+msgid "SYNC PLAY TIME"
+msgstr "プレイ時間を同期"
+
+msgid "SYNC SAVES"
+msgstr "セーブを同期"
+
+msgid "Saves and save states follow you between devices through RomM."
+msgstr ""
+"ROMM を使えば、セーブデータとセーブステートはデバイス間で引き継がれます"
+
+msgid "USED"
+msgstr "使用済み"
+
+msgid "MEDIA CACHE SIZE"
+msgstr "メディアキャッシュサイズ"
+
+msgid "CLEAN UP LOCAL CACHE"
+msgstr "ローカルキャッシュを削除"
+
+msgid "CLEANING UP..."
+msgstr "一掃中..."
+
+msgid "FILES REMOVED"
+msgstr "ファイルを削除しました"
+
+msgid "SPACE FREED"
+msgstr "削除後の空き容量"
+
+msgid "MAINTENANCE"
+msgstr "メンテナンス"
+
+msgid "FULL RESYNC"
+msgstr "完全再同期"
+
+msgid "UNPAIR THIS DEVICE"
+msgstr "このデバイスのペアリングを解除"
+
+msgid "ENTER THE SERVER ADDRESS FIRST."
+msgstr "まずサーバーアドレスを入力してください"
+
+msgid "UNABLE TO REACH THE ROMM SERVER"
+msgstr "ROMMサーバーに接続できません"
+
+msgid "ROMM PAIRING CODE"
+msgstr "ROMMペアリングコード"
+
+msgid "PAIRING..."
+msgstr "ペアリング中..."
+
+msgid "NO ROMM GAMES YET. SYNCHRONIZE FIRST."
+msgstr "まだROMMにゲームはありません。まず同期してください"
+
+msgid "ROMM SYSTEMS"
+msgstr "ROMM システム"
+
+msgid "NO SYNCHRONIZATION IN PROGRESS"
+msgstr "同期処理は実行されていません"
+
+msgid "CANCELLING..."
+msgstr "キャンセル中..."
+
+msgid "SYNCHRONIZATION PAUSED"
+msgstr "同期を一時停止"
+
+msgid "UNPAUSE SYNC"
+msgstr "同期を再開"
+
+msgid "CANCEL SYNC"
+msgstr "同期をキャンセル"
+
+msgid "SYNCHRONIZATION IN PROGRESS"
+msgstr "同期処理中"
+
+msgid "PAUSE SYNC"
+msgstr "同期を一時停止"
+
+msgid "DOWNLOAD MEDIA AGAIN"
+msgstr "メディアを再度コピー"
+
+msgid "A SYNCHRONIZATION IS RUNNING. TRY AGAIN WHEN IT IS OVER."
+msgstr "同期処理を実行中です。完了後にもう一度お試しください"
+
+msgid "SELECT AT LEAST ONE MEDIA TYPE."
+msgstr "少なくとも1つのメディアの種類を選択してください"
+
+msgid ""
+"DOWNLOAD THE SELECTED MEDIA AGAIN FOR ALL ROMM GAMES NOT ON THIS DEVICE?"
+msgstr ""
+"このデバイスにないすべてのROMゲーム用に、選択したメディアを再度コピーします"
+"か？"
+
+msgid "DOWNLOADING MEDIA AGAIN"
+msgstr "メディアを再度コピーしています"
+
+msgid "NO GAME DOWNLOADED FROM ROMM ON THIS DEVICE YET."
+msgstr "この端末にはまだ ROMM からゲームがコピーされていません"
+
+msgid "DOWNLOAD AGAIN"
+msgstr "再度コピー"
+
+#, c-format
+msgid "FOR THE %d GAMES DOWNLOADED FROM ROMM?"
+msgstr "ROMMからコピーした %d 個のゲームをどうしますか？"
+
+msgid "DOWNLOADING MEDIA AGAIN IN THE BACKGROUND"
+msgstr "バックグラウンドでメディアを再度コピーしています"
+
+msgid "NO ROMM COLLECTIONS YET. SYNCHRONIZE FIRST."
+msgstr "ROMMコレクションはまだありません。まず同期してください"
+
+msgid "ROMM COLLECTIONS"
+msgstr "ROMM コレクション"
+
+msgid "DOWNLOAD SELECTED COLLECTIONS"
+msgstr "選択したコレクションをコピー"
+
+msgid "SELECT AT LEAST ONE COLLECTION."
+msgstr "少なくとも1つのコレクションを選択してください"
+
+msgid "ALL THE GAMES OF THESE COLLECTIONS ARE ALREADY ON THIS DEVICE."
+msgstr ""
+"これらのコレクションに含まれるゲームはすべて、既にこのデバイスにコピーされて"
+"います"
+
+msgid "DOWNLOAD"
+msgstr "コピー"
+
+msgid "SMART COLLECTION"
+msgstr "スマートコレクション"
+
+msgid "SERVER ADDRESS"
+msgstr "サーバーアドレス"
+
+msgid "CHANGE THE ROMM SERVER?"
+msgstr "ROMMサーバーを変更しますか？"
+
+#, c-format
+msgid ""
+"This device will be unpaired from %s and its library removed from the game "
+"lists. Downloaded games and saves are kept."
+msgstr ""
+"このデバイスは %s とのペアリングが解除され、ゲームリストからライブラリが削除"
+"されます。コピー済みのゲームとセーブデータは保持されます"
+
+msgid "CHANGE AND PAIR"
+msgstr "変更してペアリング"
+
+msgid "REMOVING THE PREVIOUS LIBRARY..."
+msgstr "以前のライブラリを削除しています..."
+
+msgid ""
+"UNPAIR THIS DEVICE FROM ROMM?\n"
+"DOWNLOADED GAMES ARE KEPT."
+msgstr ""
+"このデバイスをROMMからペアリング解除しますか？\n"
+"コピーしたゲームは保存されます"
+
+msgid "PAD TO KEYBOARD CONFIGURATION"
+msgstr "パッドキー設定(キーボードをパッドに割り当てる)"
+
+msgid "SELECT ACTIONS TO CHANGE"
+msgstr ""
+"キーを選択（決定はS、[同時押し]はNで決定-次のキーを選択、最後のキー決定をS、"
+"取消はWかE）"
+
+msgid "PLAYER 1"
+msgstr "プレイヤー 1"
+
+msgid "PLAYER 2"
+msgstr "プレイヤー 2"
+
+msgid "PLAYER 3"
+msgstr "プレイヤー3"
+
+msgid "PLAYER 4"
+msgstr "プレイヤー4"
+
+msgid "COMBINATIONS"
+msgstr "同時押しキー"
+
+msgid "MOUSE CURSOR"
+msgstr "マウスカーソル"
+
+msgid "EMULATE MOUSE CURSOR"
+msgstr "マウスカーソルをエミュレート"
+
+msgid "LEFT ANALOG STICK"
+msgstr "左アナログスティック"
+
+msgid "RIGHT ANALOG STICK"
+msgstr "右アナログスティック"
+
+msgid "EDIT DESCRIPTION"
+msgstr "説明を編集"
+
+msgid "ARE YOU SURE YOU WANT TO DELETE THIS ITEM?"
+msgstr "削除してもよろしいですか？"
+
+msgid "DELETE MAPPING"
+msgstr "パッドキー設定を削除"
+
+msgid "USERNAME"
+msgstr "ユーザー名"
+
+msgid "PASSWORD"
+msgstr "パスワード"
+
+msgid "HARDCORE MODE"
+msgstr "ハードコアモード"
+
+msgid "Disable loading states, rewind and cheats for more points."
+msgstr ""
+"ステート読込み、巻き戻し、チートを無効にしてより多くのポイントを獲得します"
+
+msgid "LEADERBOARDS"
+msgstr "リーダーボード"
+
+msgid "Compete in high-score and best time leaderboards (requires hardcore)."
+msgstr "HighScoreとベストタイムをリーダーボードで競います（ハードコアが必要）"
+
+msgid "VERBOSE MODE"
+msgstr "詳細な処理モード"
+
+msgid "Show achievement progression on game launch and other notifications."
+msgstr "ゲームの起動やその他の通知でアチーブメントの進行状況を表示します"
+
+msgid "RICH PRESENCE"
+msgstr "リッチプレゼンス(フレンド参加)"
+
+msgid "ENCORE MODE"
+msgstr "アンコール モード"
+
+msgid "Unlocked achievements can be earned again."
+msgstr "ロック解除されたアチーブメントを再び獲得できます"
+
+msgid "AUTOMATIC SCREENSHOT"
+msgstr "自動スクリーンショット"
+
+msgid "Automatically take a screenshot when an achievement is earned."
+msgstr "アチーブメントを獲得すると、自動的にスクリーンショットを撮ります"
+
+msgid "CHALLENGE INDICATORS"
+msgstr "チャレンジインジケーター"
+
+msgid ""
+"Shows icons in the bottom right corner when eligible achievements can be "
+"earned."
+msgstr "対象となるアチーブメントを獲得できる場合、右下隅にアイコンを表示します"
+
+msgid "UNOFFICIAL ACHIEVEMENTS"
+msgstr "非公式アチーブメント"
+
+msgid "Enable unlocking of unofficial achievements."
+msgstr "非公式アチーブメントのロック解除を有効"
+
+msgid "RETROACHIEVEMENTS UNLOCK SOUND"
+msgstr "RETROACHIEVEMENTロック解除効果音"
+
+msgid "none"
+msgstr "無し"
+
+msgid "UNLOCK SOUND"
+msgstr "ロック解除効果音"
+
+msgid "SHOW RETROACHIEVEMENTS ENTRY IN MAIN MENU"
+msgstr "メインメニューにRETROACHIEVEMENTSエントリを表示"
+
+msgid "View your RetroAchievements stats right from the main menu!"
+msgstr "メニューにRETROACHIEVEMENTSの統計を表示します!"
+
+msgid "UNABLE TO ACTIVATE RETROACHIEVEMENTS:"
+msgstr "RETROACHIEVEMENTSを有効にできません:"
+
+msgid "CURRENT"
+msgstr ""
+
+msgid "WIFI INTERFACE"
+msgstr ""
+
+msgid "NO WI-FI NETWORKS FOUND"
+msgstr "WI-FI ネットワークが見つかりません"
+
+msgid "INPUT MANUALLY"
+msgstr "手動 入力"
+
+msgid "WIFI SSID"
+msgstr ""
+
+msgid "CONNECTION FAILED"
+msgstr ""
+
+msgid "HOTSPOT FAILED"
+msgstr ""
+
+msgid "CLIENTS"
+msgstr ""
+
+msgid "SET A HOTSPOT PASSWORD FIRST"
+msgstr ""
+
+msgid "ENABLE HOTSPOT"
+msgstr ""
+
+msgid "HOTSPOT SSID"
+msgstr ""
+
+msgid "NOT SET"
+msgstr ""
+
+msgid "HOTSPOT PASSWORD"
+msgstr ""
+
+msgid "ENCRYPTION"
+msgstr ""
+
+msgid "WPA2"
+msgstr ""
+
+msgid "WPA2 + WPA3"
+msgstr ""
+
+msgid "OPEN NETWORK"
+msgstr ""
+
+msgid "CONNECTED DEVICES"
+msgstr ""
+
+msgid "HOTSPOT SSID CANNOT BE EMPTY"
+msgstr ""
+
+msgid "HOTSPOT SETTINGS SAVED"
+msgstr ""
+
+msgid "HOTSPOT STARTED"
+msgstr ""
+
+msgid "HOTSPOT STOPPED"
+msgstr ""
+
+msgid "KICK CLIENT"
+msgstr ""
+
+msgid "NO CLIENTS CONNECTED"
+msgstr ""
+
+msgid "CLIENT KICKED"
+msgstr ""
+
+msgid "SEARCHING WI-FI NETWORKS"
+msgstr "WI-FIネットワークの検索"
+
+msgid "STEP 2: ROTATE BOTH STICKS FULL RANGE SLOWLY"
+msgstr ""
+
+msgid "PRESS OK TO START"
+msgstr ""
+
+msgid "CALIBRATION COMPLETE!"
+msgstr ""
+
+msgid "STEP 1: KEEP BOTH STICKS COMPLETELY STILL"
+msgstr ""
+
+msgid "CENTER SAMPLING COMPLETE!"
+msgstr ""
+
+msgid "PRESS OK TO START RANGE CALIBRATION"
+msgstr ""
+
+msgid "KEYBOARDTOPADS"
+msgstr "キーボード-＞パッド"
+
+msgid "HOTKEYS"
+msgstr "ホットキー組み合わせ変更"
+
+msgid "KEYS DEFINED BUT JOYSTICK NOT NAMED"
+msgstr "キーの定義に対し、ジョイスティック名が指定されていません"
+
+msgid "JOYSTICK NAMED BUT NO KEYS DEFINED"
+msgstr "ジョイスティック名に対し、キーが定義されていません"
+
+msgid "UNPLUG AND REPLUG THE DEVICE TO APPLY"
+msgstr "適用するにはデバイスのプラグを抜き差ししてください"
+
+msgid "JOYSTICK NAME"
+msgstr "ジョイスティック名"
+
+msgid "PRESS A KEY OR WAIT 4 SECONDS TO CLEAR"
+msgstr "キーを押すか4秒待つとクリアされます"
+
+msgid "OVERLAYS"
+msgstr "オーバーレイ"
+
+msgid "BRIGHTNESS CYCLE"
+msgstr "輝度サイクル"
+
+msgid "EXIT"
+msgstr "終了"
+
+msgid "PAUSE"
+msgstr "一時停止"
+
+msgid "COIN"
+msgstr "コイン投入"
+
+msgid "FAST FORWARD"
+msgstr "高速早送り"
+
+msgid "NEXT DISK"
+msgstr "次のディスク"
+
+msgid "NEXT SLOT"
+msgstr "次のスロット"
+
+msgid "PREVIOUS SLOT"
+msgstr "前のスロット"
+
+msgid "RESET"
+msgstr "リセット"
+
+msgid "SAVE STATE"
+msgstr "ステートセーブ"
+
+msgid "RESTORE STATE"
+msgstr "ステート復元"
+
+msgid "SCREEN LAYOUT"
+msgstr "画面レイアウト"
+
+msgid "SCREENSHOT"
+msgstr "ＳＳ<image>"
+
+msgid "SWAP SCREEN"
+msgstr "画面入れ替え"
+
+msgid "TRANSLATION"
+msgstr "AIゲーム翻訳"
+
+msgid "VOLUME DOWN"
+msgstr "音量 下"
+
+msgid "VOLUME UP"
+msgstr "音量 上"
+
+msgid "VOLUME MUTE"
+msgstr "音声ミュート"
+
+msgid "START RECORDING"
+msgstr "記録を開始"
+
+msgid "STOP RECORDING"
+msgstr "記録を停止"
+
+msgid "KEYBOARD TOGGLE"
+msgstr "キーボードの切り替え"
+
+msgid "KEY ASSIGNED TWICE"
+msgstr "キー割り当てが重複しています"
+
+#, c-format
+msgid "%d of %d softcore points"
+msgstr "%d / %d ソフトコア ポイント"
+
+#, c-format
+msgid "%d of %d hardcore points"
+msgstr "%d / %d ハードコア ポイント"
+
+#, c-format
+msgid "%d%% (%d of %d)"
+msgstr "%d%% (%d 中の %d)"
+
+msgid "Softcore points"
+msgstr "ポイント (ソフトコア)"
+
+msgid "Points (hardcore)"
+msgstr "ポイント (ハードコア)"
+
+msgid "Rank"
+msgstr "ランク"
+
+msgid "VIEW DETAILS"
+msgstr "詳細を表示"
+
+msgid "FILE BROWSER"
+msgstr "ファイルブラウザ"
+
+msgid "PARENT FOLDER"
+msgstr "親フォルダ"
+
+msgid "SCREENSHOTS FOLDER"
+msgstr "スクリーンショットフォルダ"
+
+msgid "SELECT BEZELS TO INSTALL/REMOVE"
+msgstr "インストール/削除するベゼルを選択"
+
+msgid "Points"
+msgstr "ポイント"
+
+msgid "Unlocked on"
+msgstr "ロック解除"
+
+msgid "THIS GAME HAS NO ACHIEVEMENTS YET"
+msgstr "このゲームにはまだアチーブメントがありません"
+
+msgid "Achievements (softcore)"
+msgstr "Achievements (ソフトコア)"
+
+msgid "Achievements (hardcore)"
+msgstr "Achievements (ハードコア)"
+
+#, c-format
+msgid "%d%% complete"
+msgstr "%d%% 完了"
+
+msgid "VIEW OPTIONS"
+msgstr "表示設定"
+
+msgid "NAVIGATION"
+msgstr "操作"
+
+msgid "OTHER FILTERS"
+msgstr "項目別ゲームフィルタ"
+
+msgid "SELECT RANDOM GAME"
+msgstr "ランダムにゲーム選択"
+
+msgid "JUMP TO GAME BEGINNING WITH THE LETTER"
+msgstr "この文字から始まるゲームへ移動(英数字)"
+
+msgid "SORT GAMES BY"
+msgstr "ゲームの並び替え"
+
+msgid "DYNAMIC COLLECTION"
+msgstr "システム・項目別コレクション"
+
+msgid "EDIT DYNAMIC COLLECTION FILTERS"
+msgstr "システム・項目別コレクション詳細編集"
+
+msgid "CUSTOM COLLECTION"
+msgstr "コレクション"
+
+msgid "DELETE COLLECTION"
+msgstr "コレクションを削除"
+
+msgid "COLLECTION"
+msgstr "コレクション"
+
+msgid "VIEW PAD TO KEYBOARD INFORMATION"
+msgstr "パッドキー設定情報を表示"
+
+msgid "ADVANCED SYSTEM OPTIONS"
+msgstr "システム詳細設定"
+
+msgid "RESET FILTERS"
+msgstr "フィルタのリセット"
+
+msgid "REALLY UPDATE?"
+msgstr "更新しますか？"
+
+#, c-format
+msgid ""
+"YOU ARE CURRENTLY USING VERSION %s\n"
+"DO YOU WANT TO UPDATE TO VERSION %s?"
+msgstr ""
+"「%s」\n"
+"を使用しています\n"
+"「%s」\n"
+"に更新しますか?"
+
+#, c-format
+msgid ""
+"UNOFFICIAL SYSTEM MODIFICATIONS DETECTED.\n"
+"UPGRADING COULD BREAK YOUR SYSTEM.\n"
+"DO YOU WANT TO UPDATE TO VERSION %s?"
+msgstr ""
+"非公式システムカスタマイズがされています\n"
+"更新するとシステム破損の可能性があります\n"
+"更新しますか?\n"
+"(バージョン %s)"
+
+msgid "NETWORK CONNECTION NEEDED"
+msgstr "ネットワーク接続が必要です"
+
+msgid "NO UPDATE AVAILABLE"
+msgstr "更新はありません"
+
+#, c-format
+msgid "UPDATING %s"
+msgstr "%s を更新しています"
+
+msgid "UPDATE IS READY"
+msgstr "更新準備完了"
+
+msgid "REBOOT TO APPLY"
+msgstr "再起動すると適用されます"
+
+msgid "TARGET ARCHITECTURE"
+msgstr "対象アーキテクチャ"
+
+msgid "NETWORK REQUIRED"
+msgstr "ネットワーク接続が必要です"
+
+msgid "INVALID PARAMETERS"
+msgstr "無効なパラメーター"
+
+msgid "THE INTERNAL STORAGE CANNOT BE INSTALLED TO"
+msgstr "内部ストレージにはインストールできません"
+
+msgid "THIS DISK CONTAINS ANDROID"
+msgstr "このディスクには ANDROID が含まれています"
+
+msgid ""
+"BATOCERA WILL BE INSTALLED ALONGSIDE ANDROID, NOT REPLACE IT. THE ANDROID "
+"USERDATA PARTITION WILL BE SHRUNK AND WIPED: APPS, GAMES, PHOTOS AND ANY "
+"OTHER FILES STORED IN ANDROID WILL BE LOST. ANDROID ITSELF STAYS INSTALLED "
+"AND WILL START AS A NEWLY RESET DEVICE."
+msgstr ""
+"BATOCERAはANDROIDと並行してインストールされ、 ANDROID を置き換えません。"
+"ANDROID のユーザーデータパーティションは縮小され、データが消去されます。アプ"
+"リ、ゲーム、写真、その他ANDROIDに保存されているファイルはすべて失われます。"
+"ANDROID自体はインストールされたままで、新規にリセットされたデバイスとして起動"
+"します"
+
+msgid "BACK UP ANYTHING YOU WANT TO KEEP BEFORE CONTINUING."
+msgstr ""
+"作業を続ける前に、保存しておきたいデータはすべてバックアップしてください"
+
+msgid "CONTINUE?"
+msgstr "続行しますか？"
+
+msgid "INSTALL TO INTERNAL STORAGE"
+msgstr "内部ストレージにインストール"
+
+msgid "ANDROID"
+msgstr "ANDROID"
+
+msgid "ANDROID STORAGE SIZE"
+msgstr "ANDROID ストレージ容量"
+
+msgid "Android user data is erased, Batocera uses the rest."
+msgstr "ANDROIDのユーザーデータは消去され、残りはBATOCERAが使用します"
+
+msgid "DATA"
+msgstr "データ"
+
+msgid "COPY FROM THE SD CARD"
+msgstr "SDカードからコピー"
+
+msgid "EVERYTHING"
+msgstr "すべて"
+
+msgid "SETTINGS AND BIOS ONLY"
+msgstr "設定とBIOSのみ"
+
+msgid "NOTHING"
+msgstr "なし"
+
+msgid "PLUG IN THE CHARGER BEFORE INSTALLING TO THE INTERNAL STORAGE."
+msgstr "内部ストレージに取り付ける前に、充電器を接続してください"
+
+msgid "THE SELECTED DATA DOES NOT FIT ON THE INTERNAL STORAGE."
+msgstr "選択されたデータは内部ストレージに収まりません"
+
+msgid "START THE INSTALL?"
+msgstr "インストールを開始しますか？"
+
+msgid "SAVESTATE MANAGER"
+msgstr "ステートマネージャ (西＞削除、北＞コピー)"
+
+msgid "QUICK SAVE"
+msgstr ""
+
+msgid "SLOT"
+msgstr "スロット"
+
+msgid "START FROM BEGINNING"
+msgstr ""
+
+msgid "COPY TO FREE SLOT"
+msgstr "空スロットにコピー"
+
+msgid "SCRAPING DATABASE"
+msgstr "スクレイプ データベース選択"
+
+msgid "SOURCE"
+msgstr "ソース元"
+
+msgid "SCRAPE FROM"
+msgstr "スクレイプ元"
+
+msgid "FILTERS"
+msgstr "フィルター"
+
+msgid "GAMES TO SCRAPE FOR"
+msgstr "スクレイプするゲーム"
+
+msgid "GAMES MISSING ANY MEDIA"
+msgstr "メディア情報が不足"
+
+msgid "GAMES MISSING ALL MEDIA"
+msgstr "メディア情報が無い"
+
+msgid "IGNORE RECENTLY SCRAPED GAMES"
+msgstr "過去にスクレイプしたゲームを無視"
+
+msgid "LAST DAY"
+msgstr "昨日"
+
+msgid "LAST WEEK"
+msgstr "先週"
+
+msgid "LAST 15 DAYS"
+msgstr "15日間"
+
+msgid "LAST MONTH"
+msgstr "先月"
+
+msgid "LAST 3 MONTHS"
+msgstr "3か月"
+
+msgid "LAST YEAR"
+msgstr "去年"
+
+msgid "SCRAPE NOW"
+msgstr "取得開始"
+
+msgid "IMAGE SOURCE"
+msgstr "イメージ ソース元"
+
+msgid "TITLE SCREENSHOT"
+msgstr "タイトルＳＳ<image>"
+
+msgid "MIX V1"
+msgstr "MIX V1<image>"
+
+msgid "MIX V2"
+msgstr "MIX V2<image>"
+
+msgid "BOX 2D"
+msgstr "2D ボックス<thumbnail>"
+
+msgid "BOX 3D"
+msgstr "3D ボックス<thumbnail>"
+
+msgid "FAN ART"
+msgstr "ファンアート<fanart>"
+
+msgid "BOX SOURCE"
+msgstr "ボックス ソース元"
+
+msgid "LOGO SOURCE"
+msgstr "ロゴ(マーキー) ソース元"
+
+msgid "HD WHEEL"
+msgstr "HD ホイール"
+
+msgid "WHEEL"
+msgstr "ホイール<marquee>"
+
+msgid "MARQUEE"
+msgstr "マーキー<marquee>"
+
+msgid "PREFERED REGION"
+msgstr "ゲーム優先リージョン<region>"
+
+msgid "OVERWRITE NAMES"
+msgstr "名前を上書き"
+
+msgid "OVERWRITE DESCRIPTIONS"
+msgstr "説明を上書き"
+
+msgid "OVERWRITE MEDIAS"
+msgstr "メディアを上書き"
+
+msgid "SCRAPE FOR"
+msgstr "スクレイプ <gamelist項目>"
+
+msgid "SHORT NAME"
+msgstr "短名"
+
+msgid "COMMUNITY RATING"
+msgstr "コミュニティの評価<rating>"
+
+msgid "VIDEO"
+msgstr "デモ動画<video>"
+
+msgid "BEZEL (16:9)"
+msgstr "ベゼル(16:9)<bezel>(decorationsフォルダにコピー)"
+
+msgid "BOX BACKSIDE"
+msgstr "ボックス背景<boxback>"
+
+msgid "MAP"
+msgstr "マップ<map>"
+
+msgid "MANUAL"
+msgstr "マニュアル<manual>"
+
+msgid "PADTOKEY SETTINGS"
+msgstr "パッドキー設定"
+
+msgid "MANUAL SCRAPE"
+msgstr "手動スクレイプ"
+
+msgid "INCLUDED SCRAPERS"
+msgstr "付属スクレーパー"
+
+msgid "SCREENSCRAPER"
+msgstr "スクリーンスクレーパー"
+
+msgid "IGDB"
+msgstr "IGDB"
+
+msgid "CLIENT ID"
+msgstr "クライアントID"
+
+msgid "CLIENT SECRET"
+msgstr "隠しクライアント"
+
+msgid ""
+"WARNING: SOME OF YOUR SELECTED SYSTEMS DO NOT HAVE A PLATFORM SET. RESULTS "
+"MAY BE FOR DIFFERENT SYSTEMS!\n"
+"CONTINUE ANYWAY?"
+msgstr ""
+"警告: 選択した いくつかの システムは プラットフォームが設定 されてないものが "
+"あります。 正確な 結果と ならない可能性が あります！ \n"
+"続けますか？"
+
+msgid "SCRAPING IS RUNNING. DO YOU WANT TO STOP IT?"
+msgstr "スクレイプが実行されています。中止しますか?"
+
+#, c-format
+msgid "LINK %s ACCOUNT"
+msgstr ""
+
+msgid "STARTING THE SERVICE..."
+msgstr ""
+
+msgid "ENTER DETAILS"
+msgstr ""
+
+msgid "AND ENTER THE CODE"
+msgstr ""
+
+msgid "ACCOUNT LINKED"
+msgstr ""
+
+msgid "LINKING FAILED"
+msgstr ""
+
+msgid "DEVICE OPTIONS"
+msgstr "デバイスオプション"
+
+msgid "DISCONNECT"
+msgstr "接続解除"
+
+msgid "CONNECT"
+msgstr "接続"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO CONNECT TO '%s' ?"
+msgstr "'%s'に接続しますか?"
+
+#, c-format
+msgid "ARE YOU SURE YOU WANT TO DISCONNECT '%s' ?"
+msgstr "'%s'を接続解除しますか?"
+
+msgid "PAIR A BLUETOOTH DEVICE"
+msgstr "BLUETOOTH デバイスのペアリング"
+
+msgid "PAIR"
+msgstr "ペアリング中"
+
+msgid "NO MISSING BIOS FILES"
+msgstr "BIOSファイルは全てあります"
+
+msgid "Installed systems"
+msgstr "導入済みシステム"
+
+msgid "refresh"
+msgstr "リフレッシュ更新"
+
+msgid "NO MISSING BIOS"
+msgstr "BIOSは全てあります"
+
+msgid "CONTROLLER SETTINGS"
+msgstr "コントローラー 設定"
+
+msgid "CONTROLLER & BLUETOOTH SETTINGS"
+msgstr "コントローラー＆BLUETOOTH 設定"
+
+msgid "CONTROLLERS PRIORITY"
+msgstr "コントローラーの優先順位"
+
+msgid "PLAYER ASSIGNMENTS"
+msgstr "プレイヤーの割当"
+
+#, c-format
+msgid "CONTROLLER #%i"
+msgstr "コントローラー #%i"
+
+#, c-format
+msgid "P%i'S CONTROLLER"
+msgstr "プレイヤー %i コントローラー"
+
+#, c-format
+msgid "GUN #%i"
+msgstr ""
+
+msgid "RED"
+msgstr "赤"
+
+msgid "ORANGE"
+msgstr "オレンジ"
+
+msgid "YELLOW"
+msgstr "黄色"
+
+msgid "GREEN"
+msgstr "緑"
+
+msgid "CYAN"
+msgstr "シアン"
+
+msgid "BLUE"
+msgstr "青"
+
+msgid "PURPLE"
+msgstr "紫"
+
+msgid "PINK"
+msgstr "ピンク"
+
+msgid "WHITE"
+msgstr "白"
+
+msgid "CONTROLLER MAPPING"
+msgstr "ボタン設定"
+
+msgid ""
+"YOU ARE GOING TO MAP A CONTROLLER. MAP BASED ON THE BUTTON'S POSITION, NOT "
+"ITS PHYSICAL LABEL. IF YOU DO NOT HAVE A SPECIAL BUTTON FOR HOTKEY, USE THE "
+"SELECT BUTTON. SKIP ALL BUTTONS/STICKS YOU DO NOT HAVE BY HOLDING ANY "
+"BUTTON. PRESS THE SOUTH BUTTON TO CONFIRM WHEN DONE."
+msgstr ""
+"コントローラーのボタン設定を行います。 このコントローラのボタンのラベル通りで"
+"は なく、システムで使用するボタン位置に 基づいて設定します。（A,B,X,Yの位"
+"置） ホットキー用の特別なボタン(PSやHOME)が ない場合は、「セレクト」ボタンを"
+"使用して ください。ボタンを長押しで、割り当てられない ボタン/スティックをス"
+"キップします。 完了したら、決定（南）ボタンを押して確認してください。"
+
+msgid "SHOW CONTROLLER NOTIFICATIONS"
+msgstr "コントローラーからの通知を表示"
+
+msgid "SHOW CONTROLLER ACTIVITY"
+msgstr "コントローラーアクティビティを表示"
+
+msgid "SHOW CONTROLLER BATTERY LEVEL"
+msgstr "コントローラーバッテリーレベルを表示"
+
+msgid "BEHAVIOR"
+msgstr "動作"
+
+msgid "JOYSTICKS HOTKEYS"
+msgstr "ホットキー動作設定"
+
+msgid "RESTRICT JOYSTICKS HOTKEYS TO EXIT"
+msgstr "ジョイスティックの終了用のホットキーを制限"
+
+msgid "TRACKBALLS AND SPINNERS"
+msgstr "トラックボールとスピナー"
+
+msgid "LED HARDWARE"
+msgstr "LED ハードウェア"
+
+msgid "ENABLE LED"
+msgstr "LED 有効"
+
+msgid "LED MODE"
+msgstr "LEDモード"
+
+msgid "STATIC"
+msgstr "スタティック"
+
+msgid "RAINBOW"
+msgstr "レインボー"
+
+msgid "CHROMA"
+msgstr "彩度"
+
+msgid "PULSE"
+msgstr "パルス"
+
+msgid "BATTERY"
+msgstr "バッテリー"
+
+msgid "BATTERY LEVELS"
+msgstr "バッテリー残量"
+
+msgid "EDIT BATTERY LEVELS"
+msgstr "バッテリー残量の編集"
+
+msgid "COLOR PRESET"
+msgstr "カラープリセット"
+
+msgid "NUMBER OF LEVELS"
+msgstr "残量段階数"
+
+#, c-format
+msgid "LEVEL %i"
+msgstr "残量 %i"
+
+msgid "FROM BATTERY LEVEL"
+msgstr "バッテリー残量から"
+
+msgid "COLOR"
+msgstr "色"
+
+msgid "EFFECT"
+msgstr "効果"
+
+msgid "FIXED"
+msgstr "固定"
+
+msgid "BLINK"
+msgstr "点滅"
+
+msgid "CHARGER PLUGGED IN"
+msgstr "充電器、接続"
+
+msgid "PULSE LEVEL COLOR"
+msgstr "色の変化や演出"
+
+msgid "LEVEL COLOR"
+msgstr "残量の色"
+
+msgid "BLINKING GREEN"
+msgstr "点滅する緑"
+
+msgid "PULSING GREEN"
+msgstr "ゆっくり点滅する緑"
+
+msgid "WHILE CHARGING"
+msgstr "充電中"
+
+msgid "WHEN FULL"
+msgstr "容量に達したとき"
+
+msgid "RESET TO DEFAULT"
+msgstr "標準に戻す"
+
+msgid "SOUTH"
+msgstr "S ボタン / 下位置"
+
+msgid "EAST"
+msgstr "E ボタン / 右位置"
+
+msgid "NORTH"
+msgstr "N ボタン / 上位置"
+
+msgid "WEST"
+msgstr "W ボタン / 左位置"
+
+msgid "D-PAD UP"
+msgstr "十字キー上"
+
+msgid "D-PAD DOWN"
+msgstr "十字キー下"
+
+msgid "D-PAD LEFT"
+msgstr "十字キー左"
+
+msgid "D-PAD RIGHT"
+msgstr "十字キー右"
+
+msgid "LEFT SHOULDER"
+msgstr "左 ショルダー(L1)"
+
+msgid "RIGHT SHOULDER"
+msgstr "右 ショルダー(R1)"
+
+msgid "LEFT TRIGGER"
+msgstr "左 トリガー(L2)"
+
+msgid "RIGHT TRIGGER"
+msgstr "右 トリガー(R2)"
+
+msgid "LEFT STICK PRESS"
+msgstr "左 アナログST押(L3)"
+
+msgid "RIGHT STICK PRESS"
+msgstr "右 アナログST押(R3)"
+
+msgid "NO DEVICE FOUND (JAMMASD, IPAC...)"
+msgstr "デバイスが見つかりません (JAMMASD, IPAC…)"
+
+msgid "DECLARE A NEW GLOBAL HOTKEY"
+msgstr "新しいグローバルホットキーを設定"
+
+msgid "YOU'VE 4 SECONDS TO PRESS EXACTLY 2 TIMES THE GLOBAL HOTKEY"
+msgstr "割り当てるボタンを 4秒以内に正確に2回押してください"
+
+msgid "NO GLOBAL HOTKEY DETECTED"
+msgstr "グローバルホットキーが認識できません"
+
+msgid "MORE THAN ONE GLOBAL HOTKEY DETECTED"
+msgstr "重複したグローバルホットキーです"
+
+msgid "DECLARE A NEW TRACKBALL"
+msgstr "新しいトラックボールを登録"
+
+msgid "DECLARE A NEW SPINNER"
+msgstr "新しいスピナーを登録"
+
+msgid "TRACKBALLS"
+msgstr "トラックボール"
+
+msgid "USER DEFINED"
+msgstr "ユーザー定義"
+
+msgid "DO YOU WANT TO REMOVE THIS TRACKBALL"
+msgstr "このトラックボールを削除しますか？"
+
+msgid "SPINNERS"
+msgstr "スピナー"
+
+msgid "DO YOU WANT TO REMOVE THIS SPINNER"
+msgstr "このスピナーを削除しますか？"
+
+msgid "YOU'VE 8 SECONDS TO MOVE THE DEVICE AS MUCH AS POSSIBLE"
+msgstr "8秒間にできるだけデバイスを動かしてください"
+
+msgid "BORDER SIZE"
+msgstr "境界サイズ"
+
+msgid "THIN"
+msgstr "超極細"
+
+msgid "MEDIUM"
+msgstr "中"
+
+msgid "BIG"
+msgstr "大"
+
+msgid "BORDER MODE"
+msgstr "境界モード"
+
+msgid "NORMAL"
+msgstr "標準"
+
+msgid "IN GAME ONLY"
+msgstr "ゲーム内のみ"
+
+msgid "HIDDEN"
+msgstr "非表示"
+
+msgid "BORDER COLOR"
+msgstr "境界色"
+
+msgid "BORDER RATIO"
+msgstr "境界サイズ"
+
+msgid "CAMERA CONTRAST"
+msgstr "カメラ コントラスト"
+
+msgid "Daytime/Bright Sunlight (40)"
+msgstr "昼間/明るい日差し (40)"
+
+msgid "Default (50)"
+msgstr "標準 (50)"
+
+msgid "Dim Display/Evening (60)"
+msgstr "薄暗い表示/夜 (60)"
+
+msgid "CAMERA BRIGHTNESS"
+msgstr "カメラ 輝度"
+
+msgid "Daytime/Bright Sunlight (80)"
+msgstr "昼間/明るい日差し (80)"
+
+msgid "Default (100)"
+msgstr "標準 (100)"
+
+msgid "Dim Display/Evening (120)"
+msgstr "薄暗い表示/夜 (120)"
+
+msgid "CAMERA EXPOSURE"
+msgstr "カメラ 露出"
+
+msgid "Projector/CRT (-5)"
+msgstr "プロジェクター/CRT (-5)"
+
+msgid "Projector/CRT (-6)"
+msgstr "プロジェクター/CRT (-6)"
+
+msgid "Default (-7)"
+msgstr "標準 (-7)"
+
+msgid "Other (-8)"
+msgstr "その他 (-8)"
+
+msgid "Other (-9)"
+msgstr "その他 (-9)"
+
+msgid "RECOIL"
+msgstr "トリガーの反動"
+
+msgid "GUN"
+msgstr "ガンコン"
+
+msgid "MACHINE GUN"
+msgstr "マシンガン"
+
+msgid "QUIET GUN"
+msgstr "サイレントガン(弱反動)"
+
+msgid "QUIET MACHINE GUN"
+msgstr "サイレントマシンガン(弱反動)"
+
+msgid "JOYSTICK"
+msgstr "ゲームパッド"
+
+msgid "MOUSE ONLY"
+msgstr "マウスのみ"
+
+msgid "HAND"
+msgstr "ハンドモード"
+
+msgid "LEFT"
+msgstr "左"
+
+msgid "RIGHT"
+msgstr "右"
+
+msgid "GAME MEDIA"
+msgstr "ゲームメディア"
+
+msgid "VIEW GAME MANUAL"
+msgstr "ゲームマニュアルを表示"
+
+msgid "VIEW GAME MAGAZINE"
+msgstr "ゲーム雑誌を表示"
+
+msgid "VIEW GAME MAP"
+msgstr "ゲームマップを表示"
+
+msgid "VIEW FULLSCREEN VIDEO"
+msgstr "ゲームイメージ動画を表示"
+
+msgid "VIEW GAME MEDIA"
+msgstr "ゲームメディアを表示"
+
+msgid "GAME"
+msgstr "ゲーム"
+
+msgid "OPEN"
+msgstr "開く"
+
+msgid "START A NETPLAY GAME"
+msgstr "ネットプレイを開始"
+
+msgid "START GAME"
+msgstr "ゲームを開始"
+
+msgid "HOST A NETPLAY GAME"
+msgstr "ネットプレイ(ホストで)を開始"
+
+msgid "PUBLICLY ANNOUNCE GAME"
+msgstr "プレイ状況を公開する"
+
+msgid "PLAYER PASSWORD"
+msgstr "プレーヤーパスワード"
+
+msgid "VIEWER PASSWORD"
+msgstr "ウォッチパスワード"
+
+msgid "FIND SIMILAR GAMES..."
+msgstr "類似のゲームを探す…"
+
+msgid "DOWNLOAD FROM ROMM"
+msgstr "ROMMからコピー"
+
+msgid "GAME DOWNLOADED"
+msgstr "ゲームをコピーしました"
+
+msgid "DELETE ITEM"
+msgstr "ファイルを削除"
+
+msgid "DELETE GAME"
+msgstr "ゲームを削除"
+
+msgid "NFC"
+msgstr "NFC"
+
+msgid "WRITE AN NFC TAG FOR THIS GAME"
+msgstr "このゲーム用のNFCタグを作成"
+
+#, c-format
+msgid ""
+"IN ORDER TO WRITE THE LAUNCH COMMAND FOR\n"
+"'%s'\n"
+"PRESS THE WRITE BUTTON AND THEN PLACE AN NFC TAG ON THE WRITER"
+msgstr ""
+"起動コマンド\n"
+"'%s'を書き込むには\n"
+"書き込みボタンを押し、NFCタグをセットしてください"
+
+msgid "WRITE"
+msgstr "書き込み"
+
+msgid "PLACE A TAG ON THE WRITER..."
+msgstr "NFCタグを書き込みしています…"
+
+msgid "THE TAG WAS WRITTEN SUCCESSFULLY"
+msgstr "タグは正常に書き込まれました"
+
+#, c-format
+msgid "REMOVE FROM %s"
+msgstr "%s から削除"
+
+#, c-format
+msgid "ADD TO %s"
+msgstr "%s に追加"
+
+msgid "FAVORITES"
+msgstr "お気に入り"
+
+msgid "ADD TO CUSTOM COLLECTION..."
+msgstr "コレクションに追加…"
+
+msgid "ADVANCED GAME OPTIONS"
+msgstr "このゲームの詳細設定"
+
+msgid "EDIT FOLDER METADATA"
+msgstr "フォルダのメタ情報を編集"
+
+msgid "EDIT THIS GAME'S METADATA"
+msgstr "このゲームのメタ情報を編集"
+
+msgid "ADD COMBINATION KEY"
+msgstr "同時押しキーを追加"
+
+msgid "DO NOT TURN OFF THIS DEVICE"
+msgstr "機器の電源を切らないでください"
+
+msgid "MIGRATION IN PROGRESS"
+msgstr "移行処理が進行中"
+
+msgid "STARTING..."
+msgstr "起動..."
+
+msgid "BATOCERA HAS BEEN INSTALLED TO THE INTERNAL STORAGE."
+msgstr "Batoceraを内部ストレージにインストールしました"
+
+msgid "SHUT DOWN, THEN REMOVE THE SD CARD BEFORE STARTING AGAIN."
+msgstr "シャットダウンしてからSDカードを取り外し、再度起動してください"
+
+msgid "SHUT DOWN"
+msgstr "シャットダウン"
+
+msgid "LATER"
+msgstr "後で"
+
+msgid "check the system/logs directory"
+msgstr "system/logs ディレクトリを確認してください"
+
+msgid "dim"
+msgstr "輝度を落とす"
+
+msgid "black"
+msgstr "暗転"
+
+msgid "random video"
+msgstr "動画再生(ゲーム動画)"
+
+msgid "slideshow"
+msgstr "スライドショー(ゲーム画像)"
+
+msgid "suspend"
+msgstr "サスペンド"
+
+msgid "start & end"
+msgstr "開始＆終了"
+
+msgid "systems"
+msgstr "システム"
+
+msgid "random"
+msgstr "ランダム"
+
+msgid "START SCREENSAVER AFTER"
+msgstr "スクリーンセーバー開始時間"
+
+msgid "SCREENSAVER TYPE"
+msgstr "スクリーンセーバー種類"
+
+msgid "STOP MUSIC ON SCREENSAVER"
+msgstr "スクリーンセーバー実行時音楽を停止"
+
+msgid "RANDOM VIDEO SCREENSAVER SETTINGS"
+msgstr "映像スクリーンセーバー設定"
+
+msgid "VIDEO DURATION (SECS)"
+msgstr "動画変更時間(秒)"
+
+msgid "USE OMX PLAYER FOR SCREENSAVER"
+msgstr "スクリーンセーバーにOMX PLAYERを使用"
+
+msgid "SHOW GAME INFO"
+msgstr "ゲーム情報を表示"
+
+msgid "SHOW DATE TIME"
+msgstr "日時を表示"
+
+msgid "DATE FORMAT"
+msgstr "日付表示形式"
+
+msgid "TIME FORMAT"
+msgstr "時刻表示形式"
+
+msgid "USE MARQUEE AS GAME INFO"
+msgstr "ゲーム情報としてマーキーを使用"
+
+msgid "DECORATION SET USED"
+msgstr "使用するベゼル"
+
+msgid "STRETCH VIDEOS"
+msgstr "動画を拡大"
+
+msgid "MUTE VIDEO AUDIO"
+msgstr "動画音声をミュート"
+
+msgid "SCREENSAVER CONTROLS"
+msgstr "スクリーンセーバー操作(スタートでそのゲームを開始)"
+
+msgid "USE CUSTOM VIDEOS"
+msgstr "カスタム動画を使用"
+
+msgid "CUSTOM VIDEO DIRECTORY"
+msgstr "カスタム動画ディレクトリ"
+
+msgid "USE VIDEOS IN SUBFOLDERS OF CUSTOM DIRECTORY"
+msgstr "カスタムディレクトリのサブフォルダの動画を使用"
+
+msgid "CUSTOM VIDEO FILE EXTENSIONS"
+msgstr "カスタム動画ファイル拡張子"
+
+msgid "SLIDESHOW SCREENSAVER SETTINGS"
+msgstr "スライドショーセーバー設定"
+
+msgid "IMAGE DURATION (SECS)"
+msgstr "画像変更時間(秒)"
+
+msgid "STRETCH IMAGES"
+msgstr "画像を拡大"
+
+msgid "USE CUSTOM IMAGES"
+msgstr "カスタム画像を使用"
+
+msgid "CUSTOM IMAGE DIRECTORY"
+msgstr "カスタム画像のディレクトリ"
+
+msgid "USE IMAGES IN SUBFOLDERS OF CUSTOM DIRECTORY"
+msgstr "カスタムディレクトリのサブフォルダの画像を使用"
+
+msgid "CUSTOM IMAGE FILE EXTENSIONS"
+msgstr "カスタム画像ファイル拡張子"
+
+msgid "FILTER GAMELIST BY"
+msgstr "項目別(ゲームリスト)のフィルタ"
+
+msgid "RESET ALL FILTERS"
+msgstr "全フィルタをリセット"
+
+msgid "FIND GAMES"
+msgstr "ゲームを検索"
+
+msgid "A FOLDER WITH THIS NAME ALREADY EXISTS"
+msgstr "同名のフォルダが既に存在します"
+
+msgid "A FILE WITH THIS NAME ALREADY EXISTS"
+msgstr "同名のファイルが既に存在します"
+
+msgid "AUTHORIZATION REJECTED, PAIR THIS DEVICE AGAIN"
+msgstr "認証が拒否されました。このデバイスを再度ペアリングしてください。"
+
+msgid "DOWNLOAD FAILED"
+msgstr "コピーに失敗"
+
+msgid "INSTALLATION FAILED"
+msgstr "インストールに失敗"
+
+msgid "THIS GAME IS NOT AVAILABLE ON ROMM"
+msgstr "このゲームはROMMでは利用できません"
+
+msgid "THIS DEVICE IS NOT PAIRED WITH ROMM"
+msgstr "このデバイスはROMMとペアリングされていません"
+
+msgid "UNABLE TO CREATE FOLDER"
+msgstr "フォルダを作成できません"
+
+msgid "THIS GAME IS NOT IN ROMM"
+msgstr "このゲームはROMには含まれていません"
+
+msgid "ROMM IS NOT CONFIGURED"
+msgstr "ROMMが設定されていません"
+
+msgid "LAST SYNC"
+msgstr "最終同期"
+
+msgid "ROMM LIBRARY"
+msgstr "ロム図書館"
+
+msgid "CANCELLED"
+msgstr "キャンセル"
+
+msgid "SYNC INTERRUPTED"
+msgstr "同期が中断されました"
+
+msgid "MEDIA DOWNLOADED AGAIN"
+msgstr "メディアが再度ダウンロードされました"
+
+msgid "SYNCHRONIZATION CANCELLED"
+msgstr "同期がキャンセルされました"
+
+msgid "NOT CONFIGURED"
+msgstr "設定されていません"
+
+msgid "SERVER UNREACHABLE"
+msgstr "サーバーに接続できません"
+
+msgid "INVALID SERVER RESPONSE"
+msgstr "無効なサーバー応答"
+
+msgid "SYNC FAILED"
+msgstr "同期に失敗"
+
+msgid "SYNCHRONIZING GAMES"
+msgstr "同期ゲーム"
+
+msgid "UPDATING GAMES"
+msgstr "ゲームのアップデート"
+
+msgid "UNABLE TO WRITE THE LIBRARY CACHE"
+msgstr "ライブラリキャッシュへの書き込みができません"
+
+msgid "SYNC INCOMPLETE"
+msgstr "同期が完了していません"
+
+msgid "ROMM LIBRARY UPDATED"
+msgstr "ROMMライブラリが更新されました"
+
+msgid "ROMM COLLECTIONS UPDATED"
+msgstr "ROMMコレクションが更新されました"
+
+msgid "DOWNLOADING MEDIA"
+msgstr "メディアのダウンロード"
+
+msgid "ROMM MEDIA DOWNLOADED"
+msgstr "ROMMメディアをダウンロードしました"
+
+msgid "AUTO SAVE"
+msgstr "オートセーブから開始"
+
+msgid "Local files"
+msgstr ""
+
+msgid "DO YOU WANT TO SWITCH THE SCREEN ?"
+msgstr "画面を切り替えますか？"
+
+msgid "INVALID CONTENT"
+msgstr "無効なコンテンツ"
+
+msgid ""
+"A valid account is required. Please register an account on https://"
+"retroachievements.org"
+msgstr ""
+"有効なアカウントが必要です。 https://retroachievements.org でアカウントを登録"
+"してください"
+
+msgid "GENRE"
+msgstr "ジャンル"
+
+msgid "TAG"
+msgstr "タグ"
+
+msgid "FAMILY"
+msgstr "ファミリー"
+
+msgid "PLAYERS"
+msgstr "プレイヤー数"
+
+msgid "PUBLISHER/DEVELOPER"
+msgstr "開発元 / 発売元"
+
+msgid "RATING"
+msgstr "評価"
+
+msgid "YEAR"
+msgstr "発売年"
+
+msgid "REGION"
+msgstr "リージョン"
+
+msgid "KIDGAME"
+msgstr "子供向け"
+
+msgid "ALREADY PLAYED"
+msgstr "プレイ済み"
+
+msgid "HAS ACHIEVEMENTS"
+msgstr "アチーブメントがある"
+
+msgid "VERTICAL"
+msgstr "縦表示"
+
+msgid "LIGHTGUN"
+msgstr "ライトガン(ガンコン)対応"
+
+msgid "STEERING WHEEL"
+msgstr "ステアリングホイール (ハンコン)"
+
+msgid "TRACKBALL"
+msgstr "トラックボール"
+
+msgid "SPINNER"
+msgstr "スピナー"
+
+msgid "DOWNLOADED"
+msgstr "ダウンロード済"
+
+msgid "HAVING MEDIAS"
+msgstr "メディア有り"
+
+msgid "MISSING MEDIAS"
+msgstr "メディア無し"
+
+msgid "Name"
+msgstr "ゲーム名"
+
+msgid "this game's name"
+msgstr "このゲーム名を入力"
+
+msgid "Description"
+msgstr "説明"
+
+msgid "this game's description"
+msgstr "このゲームの説明を入力"
+
+msgid "enter game genre"
+msgstr "ジャンルを入力"
+
+msgid "Tags"
+msgstr "タグ"
+
+msgid "tags"
+msgstr "タグ"
+
+msgid "Sort name"
+msgstr "ソート名"
+
+msgid "enter game sort name"
+msgstr "ゲームのソート名を入力してください"
+
+msgid "emulator"
+msgstr "エミュレータ"
+
+msgid "core"
+msgstr "コア"
+
+msgid "Image"
+msgstr "イメージ画像"
+
+msgid "enter path to image"
+msgstr "イメージ画像のパスを入力"
+
+msgid "Video"
+msgstr "デモ動画"
+
+msgid "enter path to video"
+msgstr "デモ動画のパスを入力"
+
+msgid "Logo"
+msgstr "ロゴ(マーキー)"
+
+msgid "enter path to logo"
+msgstr "ロゴ(マーキー)のパスを入力"
+
+msgid "Box"
+msgstr "サムネイル画像(ボックス)"
+
+msgid "enter path to box"
+msgstr "サムネイル画像のパスを入力"
+
+msgid "Fan art"
+msgstr "ファンアート"
+
+msgid "enter path to fan art"
+msgstr "ファンアートのパスを入力"
+
+msgid "Title shot"
+msgstr "タイトルショット"
+
+msgid "enter path to title shot"
+msgstr "タイトルショットのパスを入力"
+
+msgid "Manual"
+msgstr "マニュアル"
+
+msgid "enter path to manual"
+msgstr "マニュアルのパスを入力"
+
+msgid "Magazine"
+msgstr "雑誌"
+
+msgid "enter path to magazine"
+msgstr "雑誌のパスを入力"
+
+msgid "Map"
+msgstr "マップ"
+
+msgid "enter path to map"
+msgstr "マップのパスを入力"
+
+msgid "Bezel (16:9)"
+msgstr "ベゼル(16:9)(確認のみ)"
+
+msgid "enter path to bezel (16:9)"
+msgstr "ベゼル(16:9)のパスを入力"
+
+msgid "Cartridge"
+msgstr "カートリッジ画"
+
+msgid "enter path to cartridge"
+msgstr "カートリッジ画のパスを入力"
+
+msgid "Alt BoxArt"
+msgstr "代替ボックスアート画像"
+
+msgid "enter path to alt boxart"
+msgstr "代替ボックスアート画像のパスを入力"
+
+msgid "Box backside"
+msgstr "ボックス背景"
+
+msgid "enter path to box background"
+msgstr "ボックス背景のパスを入力"
+
+msgid "Wheel"
+msgstr "ホイール"
+
+msgid "enter path to wheel"
+msgstr "ホイールのパスを入力"
+
+msgid "Mix"
+msgstr "ミクス"
+
+msgid "enter path to mix"
+msgstr "ミクスのパスを入力"
+
+msgid "enter rating"
+msgstr "評価を入力"
+
+msgid "Release date"
+msgstr "発売日"
+
+msgid "enter release date"
+msgstr "発売日を入力"
+
+msgid "this game's developer"
+msgstr "このゲームの開発元"
+
+msgid "this game's publisher"
+msgstr "このゲームの販売元"
+
+msgid "Game family"
+msgstr "ゲームシリーズ"
+
+msgid "this game's game family"
+msgstr "このゲームのシリーズ"
+
+msgid "Genres"
+msgstr "ジャンル"
+
+msgid "enter game genres"
+msgstr "ジャンルを入力"
+
+msgid "Arcade system"
+msgstr "アーケードシステム"
+
+msgid "this game's arcade system"
+msgstr "このゲームのアーケードシステム"
+
+msgid "this game's number of players"
+msgstr "このゲームのプレイヤー人数"
+
+msgid "enter favorite"
+msgstr "お気に入りを入力"
+
+msgid "Hidden"
+msgstr "ゲームリストに表示しない"
+
+msgid "enter hidden"
+msgstr "非表示項目を入力"
+
+msgid "Kidgame"
+msgstr "子供向け"
+
+msgid "enter kidgame"
+msgstr "子供向けを入力"
+
+msgid "Play count"
+msgstr "プレイ回数"
+
+msgid "enter number of times played"
+msgstr "プレイ回数を入力"
+
+msgid "enter last played date"
+msgstr "最後にプレイした日時を入力"
+
+msgid "Crc32"
+msgstr "Crc32"
+
+msgid "Crc32 checksum"
+msgstr "Crc32 チェックサム"
+
+msgid "Md5"
+msgstr "MD5"
+
+msgid "Md5 checksum"
+msgstr "Md5チェックサム"
+
+msgid "how long the game has been played in total (seconds)"
+msgstr "ゲームの合計プレイ時間（秒）"
+
+msgid "Languages"
+msgstr "使用言語"
+
+msgid "this game's languages"
+msgstr "このゲームの使用言語"
+
+msgid "Region"
+msgstr "リージョン"
+
+msgid "this game's region"
+msgstr "このゲームのリージョン"
+
+msgid "Cheevos Hash"
+msgstr "Cheevos ハッシュ"
+
+msgid "Cheevos checksum"
+msgstr "Cheevos チェックサム"
+
+msgid "Cheevos Game ID"
+msgstr "Cheevos ゲーム ID"
+
+msgid "Screenscraper Game ID"
+msgstr "スクリーンスクレイパー ゲームID"
+
+msgid "MultiDisk"
+msgstr "マルチディスク"
+
+#, c-format
+msgid "%s connected"
+msgstr "%s - 接続"
+
+#, c-format
+msgid "%s disconnected"
+msgstr "%s - 切断"
+
+msgid "MOVE CURSOR"
+msgstr "カーソル移動"
+
+msgid "EDIT"
+msgstr "編集"
+
+msgid "ENABLED"
+msgstr "有効"
+
+msgid "CHANGE"
+msgstr "変更"
+
+msgid "WORKING..."
+msgstr "処理中…"
+
+msgid "accept"
+msgstr "了解"
+
+msgid "SELECT ALL"
+msgstr "すべて選択"
+
+msgid "select all"
+msgstr "すべて選択"
+
+msgid "SELECT NONE"
+msgstr "選択解除"
+
+msgid "select none"
+msgstr "選択解除"
+
+#, c-format
+msgid "%d d"
+msgstr "%d 日"
+
+#, c-format
+msgid "%d h"
+msgstr "%d 時"
+
+#, c-format
+msgid "%d mn"
+msgstr "%d 分"
+
+#, c-format
+msgid "%d sec"
+msgstr "%d 秒"
+
+msgid "SHIFTS FOR UPPER, LOWER, AND SPECIAL"
+msgstr "大文字,小文字,特殊記号用の SHIFT"
+
+msgid "ALT GR"
+msgstr "ALT GR"
+
+msgid "SHIFT"
+msgstr "SHIFT(文字種変更)"
+
+msgid "SPACE"
+msgstr "空白"
+
+msgid "CONFIGURING"
+msgstr "設定中"
+
+msgid "KEYBOARD"
+msgstr "キーボード"
+
+msgid "CEC"
+msgstr "CEC"
+
+#, c-format
+msgid "GAMEPAD %i"
+msgstr "ゲームパッド %i"
+
+msgid "HOLD ANY BUTTON TO SKIP"
+msgstr "キー/ボタンを押し続けるとスキップ"
+
+msgid "-NOT DEFINED-"
+msgstr "-未割当-"
+
+msgid ""
+"NO HOTKEY BUTTON HAS BEEN ASSIGNED. THIS IS REQUIRED FOR EXITING GAMES WITH "
+"A CONTROLLER. DO YOU WANT TO USE THE SELECT BUTTON AS YOUR HOTKEY?"
+msgstr ""
+"ホットキーを使用するボタンを選択しませんでした。 これは、コントローラーでゲー"
+"ムを終了するために必要です。 ホットキーに「セレクト」ボタンを 使用しますか?"
+
+msgid "SET SELECT AS HOTKEY"
+msgstr "「セレクト」をホットキーに設定"
+
+msgid "DO NOT ASSIGN HOTKEY"
+msgstr "ホットキーの割り当てをしない"
+
+msgid "PRESS ANYTHING"
+msgstr "割当ボタンを押す"
+
+msgid "ALREADY TAKEN"
+msgstr "既に割り当て済み"
+
+msgid "WELCOME"
+msgstr "ようこそ"
+
+msgid "NO GAMEPADS DETECTED"
+msgstr "ゲームパッドが検出されませんでした"
+
+msgid "HOLD A BUTTON ON YOUR DEVICE TO CONFIGURE IT."
+msgstr "ボタンを押し続けると、 コントローラーの設定をします"
+
+msgid "PRESS ESC TO CANCEL."
+msgstr "ESCキーでキャンセルします"
+
+msgid "PRESS ESC OR A HOTKEY TO CANCEL."
+msgstr "ESC またはホットキーを押すと、キャンセルします"
+
+msgid "DISCARD CHANGES"
+msgstr "変更をしない"
+
+msgid ""
+"CALIBRATING GUN\n"
+"Fire on targets to calibrate"
+msgstr ""
+"銃キャリブレーション\n"
+"ターゲットに発射して較正"
+
+msgid "Reloaded the games list..."
+msgstr "ゲームリストを再読み込みしました…"
+
+msgid "GAME DRIVE DETECTED"
+msgstr "ゲームドライブ検出"
+
+msgid "DEVICE"
+msgstr "デバイス"
+
+msgid "MODEL"
+msgstr "モデル"
+
+msgid "SIZE"
+msgstr "サイズ"
+
+msgid "MOUNT"
+msgstr "マウント"
+
+msgid "Merge games from this drive partition now?"
+msgstr "今すぐこのドライブからゲームをマージ(結合)しますか?"
+
+msgid "(This will also apply on future boots)"
+msgstr "（これは将来のブートにも適用されます）"
+
+msgid "Merge requested... Please wait."
+msgstr "ゲームを結合しています…お待ちください"
+
+msgid "MERGE FAILED"
+msgstr "マージに失敗"
+
+msgid "Please check the logs."
+msgstr "ログを確認してください"
+
+msgid "NO, IGNORE THIS TIME"
+msgstr "いいえ、今回は無視します"
+
+msgid "NO, IGNORE FOREVER"
+msgstr "いいえ、永遠に無視します"
+
+msgid "Adding drive to ignore list..."
+msgstr "無視リストにドライブを追加しています…"
+
+msgid "YES, MERGE DRIVE"
+msgstr "はい、ドライブを結合します"
+
+msgid "NEW DRIVE DETECTED"
+msgstr "ゲームドライブ検出"
+
+msgid "Format and prepare this drive for game storage?"
+msgstr "このドライブをフォーマットしてゲーム保存用に準備しますか?"
+
+msgid "(ALL EXISTING DATA WILL BE ERASED)"
+msgstr "（既存のデータはすべて消去されます）"
+
+msgid "Starting format process..."
+msgstr "フォーマット処理を開始しています…"
+
+msgid "FORMAT FAILED"
+msgstr "フォーマットに失敗"
+
+msgid "YES, FORMAT & MERGE"
+msgstr "はい、フォーマット、マージします"
+
+msgid "NO, IGNORE"
+msgstr "いいえ、無視します"
+
+msgid "SCREEN READER ENABLED"
+msgstr "スクリーンリーダー有効"
+
+msgid "SCREEN READER DISABLED"
+msgstr "スクリーンリーダー無効"
+
+#, c-format
+msgid "%s IS OFFLINE"
+msgstr ""
+
+#, c-format
+msgid "%s : NOTHING TO PLAY IN THIS PLAYLIST"
+msgstr ""
+
+#, c-format
+msgid "%s IS NOT ANSWERING"
+msgstr ""
+
+#~ msgid "START NEW GAME"
+#~ msgstr "最初から開始"
+
+#~ msgid "START NEW AUTO SAVE"
+#~ msgstr "新しくオートセーブで開始"
+
+#~ msgid "Also turns on the emulator's native FPS counter, if available."
+#~ msgstr "可能な場合は、エミュレータ内のFPSカウンターも表示します"
+
+#~ msgid "STOP LAUNCHING THIS GAME AT STARTUP"
+#~ msgstr "起動時のゲーム開始を解除"
+
+#~ msgid "ENABLE PUBLIC WEB API ACCESS"
+#~ msgstr "パブリック WEB API アクセスを有効"
+
+#, c-format
+#~ msgid "Allow public web access API using %s"
+#~ msgstr "%s を使用しパブリックWebアクセスAPIを許可"
+
+#~ msgid "FIND ALL GAMES WITH NETPLAY/ACHIEVEMENTS"
+#~ msgstr "ネットプレイ/アチーブメント ですべてのゲームを検索"
+
+#~ msgid "MENU FONT SCALE"
+#~ msgstr "メニューフォントの大きさ"
+
+#~ msgid "FONT SCALE"
+#~ msgstr "フォントの大きさ"
+
+#~ msgid "THEME FONT SCALE"
+#~ msgstr "テーマフォントの大きさ"
+
+#~ msgid "FULL SCREEN MENUS"
+#~ msgstr "メニューを全画面表示"
+
+#~ msgid "FORCE SMALL SCREEN THEMING"
+#~ msgstr "小型画面用テーマを強制する"
+
+#~ msgid ""
+#~ "Switches to short-press North for Savestates & long-press South button "
+#~ "for Game Options"
+#~ msgstr ""
+#~ "上(北)ボタン短押(ステートセーブ)、下(南)ボタン長押(ゲーム設定)を入れ替えま"
+#~ "す"
+
+#~ msgid "GUN MOVE TOLERENCE"
+#~ msgstr "ガンコン移動公差(許容誤差範囲)"
+
+#~ msgid "KEYBOARD LAYOUT"
+#~ msgstr "キーボードレイアウト"
+
+#~ msgid "KEYBOARD VARIANT"
+#~ msgstr "キーボードバリアント"
+
+#~ msgid ""
+#~ "Select the physical keyboard layout. A reboot may be required for changes "
+#~ "to take full effect."
+#~ msgstr ""
+#~ "物理キーボードレイアウトを選択します。変更を完全に有効にするには再起動が必"
+#~ "要になる場合があります"
+
+#~ msgid "KODI SETTINGS"
+#~ msgstr "KODI 設定"
+
+#~ msgid "ENABLE KODI"
+#~ msgstr "KODI 有効"
+
+#~ msgid "LAUNCH KODI AT BOOT"
+#~ msgstr "起動時に KODI 実行"
+
+#~ msgid "ENABLE ROMM INTEGRATION"
+#~ msgstr "ROMM統合を有効"
+
+#~ msgid "SHOW SAVESTATE ICON"
+#~ msgstr "ステートセーブアイコンを表示"
+
+#~ msgid "SHOW RETROACHIEVEMENTS ICON"
+#~ msgstr "RetroAchievements アイコンを表示"
+
+#~ msgid "SHOW GUN ICON"
+#~ msgstr "銃 アイコンを表示"
+
+#~ msgid "SHOW WHEEL ICON"
+#~ msgstr "ホイール(車)アイコンを表示"
+
+#~ msgid "SHOW TRACKBALL ICON"
+#~ msgstr "トラックボールアイコンを表示"
+
+#~ msgid "SHOW SPINNER ICON"
+#~ msgstr "スピナーアイコンを表示"
+
+#~ msgid "LAUNCH THIS GAME AT STARTUP"
+#~ msgstr "起動時にこのゲームを開始する"
+
+#~ msgid "SHOW GUN NOTIFICATIONS"
+#~ msgstr "銃に関する通知を表示する"
+
+#~ msgid "DRAW GUN CROSSHAIR"
+#~ msgstr "銃のクロスへア(照準)表示"
+
+#~ msgid "SINDEN GUN SETTINGS"
+#~ msgstr "シンデン ライトガン 設定"
+
+#~ msgid "WIIMOTE GUN SETTINGS"
+#~ msgstr "wii リモコン 用途設定"
+
+#~ msgid "STEAMDECK MOUSE/GUN SETTINGS"
+#~ msgstr "STEAMDECK マウス/銃 設定"
+
+#~ msgid "BLUETOOTH"
+#~ msgstr "BLUETOOTH"
+
+#~ msgid "ENABLE BLUETOOTH"
+#~ msgstr "BLUETOOTH を有効"
+
+#~ msgid "PAIR BLUETOOTH PADS AUTOMATICALLY"
+#~ msgstr "BLUETOOTH コントローラーをペアリング"
+
+#~ msgid "PAIR A BLUETOOTH DEVICE MANUALLY"
+#~ msgstr "BLUETOOTH デバイスをペアリング"
+
+#~ msgid "default"
+#~ msgstr "標準"
+
+#~ msgid "RETROARCH MENU DRIVER"
+#~ msgstr "RETROARCH メニュードライバー"
+
+#~ msgid "AUTO SAVE/LOAD ON GAME LAUNCH"
+#~ msgstr "自動ステート読込みでゲームを開始"
+
+#~ msgid "SHOW CONTROLLER OVERLAYS"
+#~ msgstr "コントローラーイメージを表示"
+
+#~ msgid "CUSTOM .PNG IMAGE"
+#~ msgstr "カスタム.PNG 画像"
+
+#~ msgid "OVERLAY CORNER"
+#~ msgstr "イメージの表示位置"
+
+#~ msgid "COLORIZATION"
+#~ msgstr "表示色"
+
+#~ msgid "FULL BOOT"
+#~ msgstr "フルブート"
+
+#~ msgid "EMULATED WIIMOTES"
+#~ msgstr "WIIリモートをエミュレート"
+
+#~ msgid "CHANGE SCREEN LAYOUT"
+#~ msgstr "スクリーンレイアウトの変更"
+
+#~ msgid "LARGE SCREEN"
+#~ msgstr "大画面"
+
+#~ msgid "SIDE BY SIDE"
+#~ msgstr "横に並べる"
+
+#~ msgid "INTERNAL RESOLUTION"
+#~ msgstr "解像度"
+
+#~ msgid "CURRENT CORE IS NOT COMPATIBLE"
+#~ msgstr "現在のコアと互換性がありません"
+
+#~ msgid "COMPATIBLE CORE(S)"
+#~ msgstr "互換性のあるコア"
+
+#~ msgid "VIEW THIS GAME'S ACHIEVEMENTS"
+#~ msgstr "このゲームのアチーブメントを表示"
+
+#, c-format
+#~ msgid "%i SELECTED"
+#~ msgid_plural "%i SELECTED"
+#~ msgstr[0] "%i 種 選択"
+
+#, c-format
+#~ msgid "%d year ago"
+#~ msgid_plural "%d years ago"
+#~ msgstr[0] "%d 年前"
+
+#, c-format
+#~ msgid "%d day ago"
+#~ msgid_plural "%d days ago"
+#~ msgstr[0] "%d 日前"
+
+#, c-format
+#~ msgid "%d hour ago"
+#~ msgid_plural "%d hours ago"
+#~ msgstr[0] "%d 時間前"
+
+#, c-format
+#~ msgid "%d minute ago"
+#~ msgid_plural "%d minutes ago"
+#~ msgstr[0] "%d 分前"
+
+#, c-format
+#~ msgid "%d second ago"
+#~ msgid_plural "%d seconds ago"
+#~ msgstr[0] "%d 秒前"
+
+#~ msgctxt "joystick"
+#~ msgid "NORTH"
+#~ msgstr "N ボタン / 上位置"
+
+#~ msgctxt "joystick"
+#~ msgid "SOUTH"
+#~ msgstr "S ボタン / 下位置"
+
+#~ msgctxt "joystick"
+#~ msgid "EAST"
+#~ msgstr "E ボタン / 右位置"
+
+#~ msgctxt "joystick"
+#~ msgid "WEST"
+#~ msgstr "W ボタン / 左位置"
+
+#~ msgctxt "joystick"
+#~ msgid "START"
+#~ msgstr "スタート"
+
+#~ msgctxt "joystick"
+#~ msgid "SELECT"
+#~ msgstr "セレクト"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD UP"
+#~ msgstr "十字キー上"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD DOWN"
+#~ msgstr "十字キー下"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD LEFT"
+#~ msgstr "十字キー左"
+
+#~ msgctxt "joystick"
+#~ msgid "D-PAD RIGHT"
+#~ msgstr "十字キー右"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG UP"
+#~ msgstr "左アナログST 上"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG DOWN"
+#~ msgstr "左アナログST 下"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG LEFT"
+#~ msgstr "左アナログST 左"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT ANALOG RIGHT"
+#~ msgstr "左アナログST 右"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG UP"
+#~ msgstr "右アナログST 上"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG DOWN"
+#~ msgstr "右アナログST 下"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG LEFT"
+#~ msgstr "右アナログST 左"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT ANALOG RIGHT"
+#~ msgstr "右アナログST 右"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT SHOULDER"
+#~ msgstr "左 ショルダー(L1)"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT SHOULDER"
+#~ msgstr "右 ショルダー(R1)"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT TRIGGER"
+#~ msgstr "左 トリガー(L2)"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT TRIGGER"
+#~ msgstr "右 トリガー(R2)"
+
+#~ msgctxt "joystick"
+#~ msgid "LEFT STICK PRESS"
+#~ msgstr "左 アナログST押(L3)"
+
+#~ msgctxt "joystick"
+#~ msgid "RIGHT STICK PRESS"
+#~ msgstr "右 アナログST押(R3)"
+
+#~ msgctxt "joystick"
+#~ msgid "HOTKEY"
+#~ msgstr "ホットキー"
+
+#, c-format
+#~ msgid "HOLD FOR %iS TO SKIP"
+#~ msgid_plural "HOLD FOR %iS TO SKIP"
+#~ msgstr[0] "%iS 長押しでスキップ"
+
+#, c-format
+#~ msgid "%i GAMEPAD DETECTED"
+#~ msgid_plural "%i GAMEPADS DETECTED"
+#~ msgstr[0] "%i パッドが検出されました"
+
+#, c-format
+#~ msgid "%i COLLECTION"
+#~ msgid_plural "%i COLLECTIONS"
+#~ msgstr[0] "コレクション %i"
+
+#, c-format
+#~ msgid "%i ITEM"
+#~ msgid_plural "%i ITEMS"
+#~ msgstr[0] "%i 項目"
+
+#, c-format
+#~ msgid "%i GAME"
+#~ msgid_plural "%i GAMES"
+#~ msgstr[0] "ゲーム数 : %i"
+
+#, c-format
+#~ msgid "This folder contains %i game, including: %s"
+#~ msgid_plural "This folder contains %i games, including: %s"
+#~ msgstr[0] ""
+#~ "このフォルダには、\n"
+#~ "%i種類のゲームがあります%s"
+
+#, c-format
+#~ msgid "This collection contains %i game: %s"
+#~ msgid_plural "This collection contains %i games, including: %s"
+#~ msgstr[0] ""
+#~ "このコレクションには、次のような\n"
+#~ "ゲームが %i 種あります: %s"
+
+#~ msgctxt "game_options"
+#~ msgid "SHARP-BILINEAR-SIMPLE"
+#~ msgstr "シャープ-バイリニア-シンプル(SHARP-BILINEAR-SIMPLE)"
+
+#~ msgctxt "game_options"
+#~ msgid "SCANLINES"
+#~ msgstr "スキャンライン"
+
+#~ msgctxt "game_options"
+#~ msgid "RETRO"
+#~ msgstr "レトロ"
+
+#~ msgctxt "game_options"
+#~ msgid "ENHANCED"
+#~ msgstr "拡張(ENHANCED)"
+
+#~ msgctxt "game_options"
+#~ msgid "CURVATURE"
+#~ msgstr "曲率(CURVATURE)"
+
+#~ msgctxt "game_options"
+#~ msgid "ZFAST"
+#~ msgstr "ZFAST"
+
+#~ msgctxt "game_options"
+#~ msgid "FLATTEN-GLOW"
+#~ msgstr "フラットグロー(FLATTEN-GLOW)"
+
+#~ msgctxt "game_options"
+#~ msgid "RGA SCALING"
+#~ msgstr "RGAスケーリング"
+
+#~ msgid "up/down"
+#~ msgstr "上 / 下"
+
+#~ msgid ""
+#~ "Load latest savestate on game launch and savestate when exiting game."
+#~ msgstr ""
+#~ "ゲームの起動時に最新のステートセーブを読込み、\n"
+#~ "終了時にステートセーブを保存します"
+
+#~ msgid "FANART"
+#~ msgstr "ファンアート画像<fanart>"
+
+#~ msgid "BUILD IMAGE CACHE"
+#~ msgstr "追加したメタ情報ファイルを保存"
+
+#~ msgid "Building image cache"
+#~ msgstr "メタ情報ファイルを保存中"
+
+#~ msgid "EJECT AN EXTERNAL DISK"
+#~ msgstr "外付けディスクを取り出す"
+
+#~ msgid "EXTERNAL DRIVE FILESYSTEM TYPE"
+#~ msgstr "外付けドライブのファイルシステムの種類"
+
+#~ msgid "Merge games from this drive now?"
+#~ msgstr "今すぐこのドライブからゲームをマージ(結合)しますか?"
+
+#~ msgid "Merging drive... Please wait."
+#~ msgstr "ドライブをマージしています…お待ちください"
+
+#~ msgid "New drive content will be available after games list is refreshed..."
+#~ msgstr ""
+#~ "ゲーム リストが更新されると、新しいドライブ コンテンツが利用できるようにな"
+#~ "ります…"

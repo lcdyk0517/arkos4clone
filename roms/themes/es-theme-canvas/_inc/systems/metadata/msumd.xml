@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Mega Drive MSU</systemName>
+      <systemDescription>Mega Drive MSU games are Sega Mega Drive / Genesis titles enhanced with MSU-1 audio support, allowing CD-quality music and additional data through compatible emulators.</systemDescription>
+      <systemManufacturer>Sega / MSU Community</systemManufacturer>
+      <systemReleaseYear>1990</systemReleaseYear>
+      <systemReleaseDate>1990-11-21</systemReleaseDate>
+      <systemReleaseDateFormated>November 21, 1990</systemReleaseDateFormated>
+      <systemHardwareType>Console</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>1E3A8A</systemColor>
+      <systemColorPalette1>3B82F6</systemColorPalette1>
+      <systemColorPalette2>F43F5E</systemColorPalette2>
+      <systemColorPalette3>0B1220</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

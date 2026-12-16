@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>BBK</systemName>
+      <systemDescription>BBK is a handheld electronic learning and gaming family popular in China, using compact cartridge software for educational games and activities.</systemDescription>
+      <systemManufacturer>BBK Electronics</systemManufacturer>
+      <systemReleaseYear>1995</systemReleaseYear>
+      <systemReleaseDate>1995-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 1995</systemReleaseDateFormated>
+      <systemHardwareType>Portable</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>2D6CDF</systemColor>
+      <systemColorPalette1>62B6FF</systemColorPalette1>
+      <systemColorPalette2>F6C445</systemColorPalette2>
+      <systemColorPalette3>14213D</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

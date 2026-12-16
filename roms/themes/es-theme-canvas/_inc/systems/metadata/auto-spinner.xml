@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Spinner Games</systemName>
+      <systemDescription>Arcade games designed for spinner or paddle controls, collected automatically from supported arcade systems.</systemDescription>
+      <systemManufacturer>Various</systemManufacturer>
+      <systemReleaseYear>Various</systemReleaseYear>
+      <systemReleaseDate>Various</systemReleaseDate>
+      <systemReleaseDateFormated>Various</systemReleaseDateFormated>
+      <systemHardwareType>Collection</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>9333EA</systemColor>
+      <systemColorPalette1>C084FC</systemColorPalette1>
+      <systemColorPalette2>FBBF24</systemColorPalette2>
+      <systemColorPalette3>1E1233</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

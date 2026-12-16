@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Microvision</systemName>
+      <systemDescription>The Microvision, released by Milton Bradley in 1979, was the first handheld game console with interchangeable game cartridges. Each cartridge contained its own LCD screen and controls.</systemDescription>
+      <systemManufacturer>Milton Bradley</systemManufacturer>
+      <systemReleaseYear>1979</systemReleaseYear>
+      <systemReleaseDate>1979-11-01</systemReleaseDate>
+      <systemReleaseDateFormated>November 1, 1979</systemReleaseDateFormated>
+      <systemHardwareType>Portable</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>6D4C41</systemColor>
+      <systemColorPalette1>A1887F</systemColorPalette1>
+      <systemColorPalette2>FFD54F</systemColorPalette2>
+      <systemColorPalette3>2D1B12</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

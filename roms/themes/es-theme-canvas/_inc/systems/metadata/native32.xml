@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Native32</systemName>
+      <systemDescription>Native32 is an ArkOS4Clone system for native 32-bit ARM GNU/Linux games and ports, using simple archive packages to launch self-contained games.</systemDescription>
+      <systemManufacturer>Various</systemManufacturer>
+      <systemReleaseYear>Various</systemReleaseYear>
+      <systemReleaseDate>Various</systemReleaseDate>
+      <systemReleaseDateFormated>Various</systemReleaseDateFormated>
+      <systemHardwareType>Platform</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>334155</systemColor>
+      <systemColorPalette1>64748B</systemColorPalette1>
+      <systemColorPalette2>22D3EE</systemColorPalette2>
+      <systemColorPalette3>0F172A</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

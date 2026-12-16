@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>MakeCode Arcade</systemName>
+      <systemDescription>MakeCode Arcade is a web-based and offline game development environment from Microsoft for creating retro-style 8-bit and 16-bit arcade games with Blocks, TypeScript or Python.</systemDescription>
+      <systemManufacturer>Microsoft</systemManufacturer>
+      <systemReleaseYear>2018</systemReleaseYear>
+      <systemReleaseDate>2018-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2018</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>E11D48</systemColor>
+      <systemColorPalette1>FB7185</systemColorPalette1>
+      <systemColorPalette2>38BDF8</systemColorPalette2>
+      <systemColorPalette3>3B0A1A</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

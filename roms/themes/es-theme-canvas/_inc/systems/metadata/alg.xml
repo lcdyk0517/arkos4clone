@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>American Laser Games</systemName>
+      <systemDescription>American Laser Games was a developer and publisher of live-action laser disc arcade games such as Mad Dog McCree and Who Shot Johnny Rock? Its titles combine full-motion video with light gun gameplay.</systemDescription>
+      <systemManufacturer>American Laser Games</systemManufacturer>
+      <systemReleaseYear>1991</systemReleaseYear>
+      <systemReleaseDate>1991-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 1991</systemReleaseDateFormated>
+      <systemHardwareType>Arcade</systemHardwareType>
+      <systemCoverSize>3-4</systemCoverSize>
+      <systemColor>D00818</systemColor>
+      <systemColorPalette1>FA6E0D</systemColorPalette1>
+      <systemColorPalette2>FCCD0A</systemColorPalette2>
+      <systemColorPalette3>111111</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>PuzzleScript</systemName>
+      <systemDescription>PuzzleScript is an open-source HTML5 puzzle game engine by Stephen Lavelle that lets designers create block-pushing and logic puzzle games with a compact scripting language.</systemDescription>
+      <systemManufacturer>Stephen Lavelle</systemManufacturer>
+      <systemReleaseYear>2012</systemReleaseYear>
+      <systemReleaseDate>2012-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2012</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>1D4ED8</systemColor>
+      <systemColorPalette1>60A5FA</systemColorPalette1>
+      <systemColorPalette2>FACC15</systemColorPalette2>
+      <systemColorPalette3>111827</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

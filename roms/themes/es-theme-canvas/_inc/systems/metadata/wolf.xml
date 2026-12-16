@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Wolfenstein 3D</systemName>
+      <systemDescription>Wolfenstein 3D is the classic first-person shooter developed by id Software and released in 1992. ECWolf provides a modern source port for playing Wolfenstein 3D and Spear of Destiny.</systemDescription>
+      <systemManufacturer>id Software</systemManufacturer>
+      <systemReleaseYear>1992</systemReleaseYear>
+      <systemReleaseDate>1992-05-05</systemReleaseDate>
+      <systemReleaseDateFormated>May 5, 1992</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>4B5563</systemColor>
+      <systemColorPalette1>DC2626</systemColorPalette1>
+      <systemColorPalette2>FBBF24</systemColorPalette2>
+      <systemColorPalette3>111827</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

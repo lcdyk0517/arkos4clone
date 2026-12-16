@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>SPMP8000</systemName>
+      <systemDescription>The SPMP8000 is a Sunplus media player chipset widely used in portable MP4 players and handhelds. It has a small homebrew and emulator scene.</systemDescription>
+      <systemManufacturer>Sunplus</systemManufacturer>
+      <systemReleaseYear>2005</systemReleaseYear>
+      <systemReleaseDate>2005-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2005</systemReleaseDateFormated>
+      <systemHardwareType>Portable</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>92400E</systemColor>
+      <systemColorPalette1>F59E0B</systemColorPalette1>
+      <systemColorPalette2>FDE68A</systemColorPalette2>
+      <systemColorPalette3>1C1006</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

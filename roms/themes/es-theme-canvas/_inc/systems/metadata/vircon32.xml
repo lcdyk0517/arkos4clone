@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Vircon32</systemName>
+      <systemDescription>Vircon32 is a virtual 32-bit game console designed by Carles Oriol, with a custom CPU, GPU and assembler for creating and running homebrew games in emulators or on hardware.</systemDescription>
+      <systemManufacturer>Vircon32 Project</systemManufacturer>
+      <systemReleaseYear>2020</systemReleaseYear>
+      <systemReleaseDate>2020-01-01</systemReleaseDate>
+      <systemReleaseDateFormated>January 1, 2020</systemReleaseDateFormated>
+      <systemHardwareType>Console</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>B91C1C</systemColor>
+      <systemColorPalette1>F97316</systemColorPalette1>
+      <systemColorPalette2>FACC15</systemColorPalette2>
+      <systemColorPalette3>1F0A0A</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>

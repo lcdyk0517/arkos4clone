@@ -1,0 +1,18 @@
+<theme>
+   <variables>
+      <systemName>Cave Story</systemName>
+      <systemDescription>Cave Story is a side-scrolling platformer adventure created by Daisuke Amaya (Pixel) in 2004, originally distributed as freeware and widely ported to consoles and handhelds.</systemDescription>
+      <systemManufacturer>Studio Pixel</systemManufacturer>
+      <systemReleaseYear>2004</systemReleaseYear>
+      <systemReleaseDate>2004-12-20</systemReleaseDate>
+      <systemReleaseDateFormated>December 20, 2004</systemReleaseDateFormated>
+      <systemHardwareType>Engine</systemHardwareType>
+      <systemCoverSize>1-1</systemCoverSize>
+      <systemColor>1E293B</systemColor>
+      <systemColorPalette1>38BDF8</systemColorPalette1>
+      <systemColorPalette2>F472B6</systemColorPalette2>
+      <systemColorPalette3>0B1120</systemColorPalette3>
+      <systemColorPalette4>FFFFFF</systemColorPalette4>
+      <systemCartSize>1-1</systemCartSize>
+    </variables>
+</theme>
