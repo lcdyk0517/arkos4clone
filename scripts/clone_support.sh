@@ -283,6 +283,14 @@ disable_idle_timers() {
   done
 }
 
+install_portmaster_sudoers() {
+  # 不能放进 rootfs/: sync_rootfs 会把文件和 /etc/sudoers.d 都设为 777，sudo 会因此忽略它们
+  local f="$MOUNT_DIR/root/etc/sudoers.d/ark_portmaster"
+  echo 'Defaults        env_file=/etc/portmaster.env' | fatal sudo tee "$f" >/dev/null
+  fatal sudo chown root:root "$f"
+  fatal sudo chmod 0440 "$f"
+}
+
 if [[ "$ARKOS_IMAGE_NAME" == *dArkOS* ]]; then
   # ============================================================
   # dArkOS (UID=1000)
@@ -302,6 +310,7 @@ if [[ "$ARKOS_IMAGE_NAME" == *dArkOS* ]]; then
   safe sudo rm -f "$MOUNT_DIR/root/etc/systemd/system/batt_led.service"
   safe sudo rm -rf "$MOUNT_DIR/root/opt/system/Advanced/Backup dArkOS Settings"
   disable_idle_timers
+  install_portmaster_sudoers
   safe sudo rm -f "$MOUNT_DIR/root/etc/systemd/system/logo.service" \
     "$MOUNT_DIR/root/etc/systemd/system/multi-user.target.wants/logo.service"
 
@@ -354,6 +363,7 @@ else
   safe sudo rm -f "$MOUNT_DIR/root/etc/systemd/system/batt_led.service"
   safe sudo rm -f "$MOUNT_DIR/root/etc/systemd/system/ddtbcheck.service"
   disable_idle_timers
+  install_portmaster_sudoers
   safe sudo rm -rf "$MOUNT_DIR/root/opt/system/Advanced/Read from SD1 and SD2 for Roms"
   safe sudo rm -f "$MOUNT_DIR/root/opt/system/Advanced/Read from SD1 and SD2 for Roms.sh"
   safe sudo rm -f "$MOUNT_DIR/root/opt/system/Advanced/Switch to SD2 for Roms.sh"
