@@ -6,6 +6,14 @@ dialog --clear
 
 emulator=$(basename "$0")
 
+state_args=()
+if [[ -n "${ES_STATE_CFG:-}" && -f "$ES_STATE_CFG" ]]; then
+  state_args+=(--appendconfig="$ES_STATE_CFG")
+fi
+if [[ -n "${ES_STATE_SLOT:-}" ]]; then
+  state_args+=(--entryslot="$ES_STATE_SLOT")
+fi
+
 # 检测 core 是否需要比系统更新的 C/C++ 运行库
 SYS_LIBSTDCXX=/lib/aarch64-linux-gnu/libstdc++.so.6
 GLIBC242_LOADER=/opt/glibc-2.42/64/lib/ld-linux-aarch64.so.1
@@ -133,11 +141,11 @@ if [ "$?" -eq "10" ]; then
   netplay.sh "$core" "$game" "$emulator"
   results=$?
   if [ "$results" -eq "250" ]; then
-    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg -H --nick=ArkOS_Host_"${core}"_Session_"$(cat /sys/class/net/wlan0/address | awk -F':' '{ print $4$5$6}')" "$@"
+    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg -H --nick=ArkOS_Host_"${core}"_Session_"$(cat /sys/class/net/wlan0/address | awk -F':' '{ print $4$5$6}')" "${state_args[@]}" "$@"
   elif [ "$results" -eq "138" ]; then
-    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg --connect=192.168.1.1 --nick=ArkOS_Client_"${core}"_Session_"$(cat /sys/class/net/wlan0/address | awk -F':' '{ print $4$5$6}')" "$@"
+    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg --connect=192.168.1.1 --nick=ArkOS_Client_"${core}"_Session_"$(cat /sys/class/net/wlan0/address | awk -F':' '{ print $4$5$6}')" "${state_args[@]}" "$@"
   elif [ "$results" -eq "139" ]; then
-    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg --connect=192.168.1.1 --nick=ArkOS_Spectator_"${core}"_Session_"$(cat /sys/class/net/wlan0/address | awk -F':' '{ print $4$5$6}')" --appendconfig=/home/ark/.config/${emulator}/retroarch.cfg.spectate "$@"
+    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg --connect=192.168.1.1 --nick=ArkOS_Spectator_"${core}"_Session_"$(cat /sys/class/net/wlan0/address | awk -F':' '{ print $4$5$6}')" --appendconfig=/home/ark/.config/${emulator}/retroarch.cfg.spectate "${state_args[@]}" "$@"
   fi
   
   reset
@@ -158,13 +166,13 @@ if [ -f "/boot/rk3566.dtb" ] || [ -f "/boot/rk3566-OC.dtb" ]; then
     testJoy=$(timeout 1 sdljoytest | grep Found)
     testJoy=$(echo "$testJoy" | cut -d " " -f6)
     if [ "$testJoy" -gt "1" ]; then
-      "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg --appendconfig=/home/ark/.config/${emulator}/retroarch.cfg.ext "$@"
+      "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg --appendconfig=/home/ark/.config/${emulator}/retroarch.cfg.ext "${state_args[@]}" "$@"
     else
-      "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg "$@"
+      "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg "${state_args[@]}" "$@"
     fi
   else
-    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg "$@"
+    "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg "${state_args[@]}" "$@"
   fi
 else
-  "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg "$@"
+  "${RUNNER[@]}" /opt/retroarch/bin/${emulator} -c /home/ark/.config/${emulator}/retroarch.cfg "${state_args[@]}" "$@"
 fi
