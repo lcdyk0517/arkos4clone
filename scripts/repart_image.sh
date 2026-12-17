@@ -377,6 +377,17 @@ else
 fi
 
 # ======= 第六步：可选检查输出 =======
+echo "== 验证 MBR =="
+
+sudo sfdisk --verify "$LOOP" || {
+    echo "ERROR: MBR verification failed"
+    exit 1
+}
+
+sudo parted -s "$LOOP" print || {
+    echo "ERROR: Cannot read partition table"
+    exit 1
+}
 echo "== 最终分区布局（MiB） =="
 sudo parted "$LOOP" unit MiB print || true
 

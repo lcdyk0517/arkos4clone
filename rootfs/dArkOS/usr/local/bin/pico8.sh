@@ -1,11 +1,14 @@
 #!/bin/bash
 
+# The DTB of the console in use is the one that the boot menu names: the DTBs
+# of every console are in the boot partition, so a file alone does not tell
+# the device.
+dtb=$(/usr/local/bin/bootconf get /boot dtb 2>/dev/null)
+
 res="480,320"
 if [[ -e "/dev/input/by-path/platform-ff300000.usb-usb-0:1.2:1.0-event-joystick" ]]; then
   param_device="anbernic"
-  if [ -f "/boot/rk3326-rg351v-linux.dtb" ]; then
-    res="640,480"
-  fi
+  case $dtb in *rk3326-rg351v-*) res="640,480" ;; esac
 elif [[ -e "/dev/input/by-path/platform-odroidgo2-joypad-event-joystick" ]]; then
   if [[ ! -z $(cat /etc/emulationstation/es_input.cfg | grep "190000004b4800000010000001010000") ]]; then
     param_device="oga"
@@ -14,11 +17,10 @@ elif [[ -e "/dev/input/by-path/platform-odroidgo2-joypad-event-joystick" ]]; the
   fi
 elif [[ -e "/dev/input/by-path/platform-odroidgo3-joypad-event-joystick" ]]; then
   param_device="ogs"
-  if [ -f "/boot/rk3326-rg351mp-linux.dtb" ] || [ -f "/boot/rk3326-g350-linux.dtb" ]; then
-    res="640,480"
-  else
-    res="854,480"
-  fi
+  case $dtb in
+    *rk3326-rg351mp-linux.dtb|*rk3326-g350-linux.dtb) res="640,480" ;;
+    *) res="854,480" ;;
+  esac
 elif [[ -e "/dev/input/by-path/platform-singleadc-joypad-event-joystick" ]]; then
   param_device="rg503"
   xres="$(cat /sys/class/graphics/fb0/modes | grep -o -P '(?<=:).*(?=p-)' | cut -dx -f1)"

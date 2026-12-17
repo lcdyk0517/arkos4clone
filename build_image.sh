@@ -666,14 +666,16 @@ main() {
   fi
 
   local source_image="$1"
-  
-  # 确定工作目录
   local work_dir
-  if [[ $# -ge 2 ]]; then
-    work_dir="$2"
+
+  if [[ "${2:-}" == "--no-xz" ]]; then
+      work_dir="$(cd "$(dirname "$source_image")" && pwd)"
   else
-    # 默认使用源镜像所在目录
-    work_dir="$(cd "$(dirname "$source_image")" && pwd)"
+      if [[ $# -ge 2 ]]; then
+          work_dir="$2"
+      else
+          work_dir="$(cd "$(dirname "$source_image")" && pwd)"
+      fi
   fi
   
   # 转换为绝对路径
@@ -755,13 +757,18 @@ main() {
   step_verify_fs "$work_image"
   # 步骤 8: 压缩并移动
   echo ""
-  step_compress "$work_image"
-  move_to_script_dir "${work_image}.xz"
+  if [[ "${2:-}" == "--no-xz" || "${3:-}" == "--no-xz" ]]; then
+    log_info "跳过 xz 压缩"
+    move_to_script_dir "$work_image"
+  else
+    step_compress "$work_image"
+    move_to_script_dir "${work_image}.xz"
+  fi
 
   echo ""
   echo "========================================"
   log_ok "构建完成!"
-  echo "输出文件: $SCRIPT_DIR/$(basename "${work_image}").xz"
+    echo "输出文件: $SCRIPT_DIR/$(basename "$work_image")$([[ "${2:-}" == "--no-xz" || "${3:-}" == "--no-xz" ]] || echo ".xz")"
   echo "源文件保留: $source_image"
   echo "========================================"
 }

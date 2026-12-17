@@ -35,17 +35,11 @@ var French = Language{
 		SearchHint:        "Astuce: Vous ne savez pas quelle marque est votre appareil? Choisissez Rechercher et tapez simplement le nom du modèle.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Consoles disponibles pour: ",
-		NoConsolesFound:        "Aucune console trouvée.",
-		Copying:                "Copie: ",
-		CopyingExtra:           "Copie de ressources supplémentaires...",
-		CopyingFmt:             "  Copie: %s\n",
-		SelectKernel:           "Sélectionnez le noyau:",
-		Kernel44:               "1. Noyau 4.4 (recommandé)",
-		Kernel510:              "2. Noyau 5.10 (expérimental : nouveau pilote GPU Mali, prise en charge de Vulkan)",
-		SelectBatteryVersion:   "Sélectionnez la version du pilote de batterie:",
-		BatteryVersionOriginal: "1. pilote original arkos (ce pilote doit être utilisé avec batteryplus; sinon, le niveau de batterie s'affichera anormalement pendant la charge).",
-		BatteryVersionFix:      "2. pilote de batterie arkos4clone (capable d'afficher correctement le niveau de batterie pendant la charge et la décharge, et doté d'une fonction d'adaptation au vieillissement)",
+		AvailableConsolesFor: "Consoles disponibles pour: ",
+		NoConsolesFound:      "Aucune console trouvée.",
+		Copying:              "Copie: ",
+		CopyingFmt:           "  Copie: %s\n",
+		SelectKernel:         "Sélectionnez le noyau:",
 		CloneR36sNote: "NOTE:\n" +
 			"• 'Avec Amplificateur' et 'Sans Amplificateur' ne diffèrent que par la sortie audio.\n" +
 			"  Si l'une n'a pas de son, essayez l'autre.\n" +
@@ -93,7 +87,7 @@ var French = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Max",
 		BootFreq:           "Dém",
-		ApplyOverclock:     "Application des paramètres d'overclocking à boot.ini...",
+		ApplyOverclock:     "Application des paramètres d'overclocking à extlinux.conf...",
 		OverclockApplied:   "Paramètres d'overclocking appliqués avec succès!",
 		UsingDefaults:      "Utilisation des paramètres d'overclocking par défaut (1296/520/666).",
 		DDRCloneDefault:    "Par défaut clone",

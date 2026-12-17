@@ -66,20 +66,14 @@ type Menu2Strings struct {
 
 // Menu3Strings holds console selection and copy strings.
 type Menu3Strings struct {
-	AvailableConsolesFor   string
-	NoConsolesFound        string
-	Copying                string
-	CopyingExtra           string
-	CopyingFmt             string
-	SelectKernel           string
-	Kernel44               string
-	Kernel510              string
-	SelectBatteryVersion   string
-	BatteryVersionOriginal string
-	BatteryVersionFix      string
-	CloneR36sNote          string
-	SoySauceNote           string
-	GameConsoleNote        string
+	AvailableConsolesFor string
+	NoConsolesFound      string
+	Copying              string
+	CopyingFmt           string
+	SelectKernel         string
+	CloneR36sNote        string
+	SoySauceNote         string
+	GameConsoleNote      string
 }
 
 // Menu4Strings holds language selection strings.

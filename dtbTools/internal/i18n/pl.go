@@ -35,17 +35,11 @@ var Polish = Language{
 		SearchHint:        "Wskazówka: Nie wiesz, jaka marka jest twoim urządzeniem? Wybierz Szukaj i po prostu wpisz nazwę modelu.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Dostępne konsole dla: ",
-		NoConsolesFound:        "Nie znaleziono konsol.",
-		Copying:                "Kopiowanie: ",
-		CopyingExtra:           "Kopiowanie dodatkowych zasobów...",
-		CopyingFmt:             "  Kopiowanie: %s\n",
-		SelectKernel:           "Wybierz jądro:",
-		Kernel44:               "1. Jądro 4.4 (zalecane)",
-		Kernel510:              "2. Jądro 5.10 (eksperymentalne: nowy sterownik GPU Mali, obsługa Vulkan)",
-		SelectBatteryVersion:   "Wybierz wersję sterownika baterii:",
-		BatteryVersionOriginal: "1. oryginalny sterownik arkos (ten sterownik musi być używany razem z batteryplus; w przeciwnym razie poziom baterii będzie wyświetlany nieprawidłowo podczas ładowania).",
-		BatteryVersionFix:      "2. sterownik baterii arkos4clone (zdolny do prawidłowego wyświetlania poziomu baterii zarówno podczas ładowania, jak i rozładowania, i z funkcją adaptacji do starzenia)",
+		AvailableConsolesFor: "Dostępne konsole dla: ",
+		NoConsolesFound:      "Nie znaleziono konsol.",
+		Copying:              "Kopiowanie: ",
+		CopyingFmt:           "  Kopiowanie: %s\n",
+		SelectKernel:         "Wybierz jądro:",
 		CloneR36sNote: "UWAGA:\n" +
 			"• 'Z Wzmacniaczem' i 'Bez Wzmacniacza' różnią się tylko wyjściem audio.\n" +
 			"  Jeśli jedno nie ma dźwięku, spróbuj drugie.\n" +
@@ -93,7 +87,7 @@ var Polish = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Maks",
 		BootFreq:           "Rozr",
-		ApplyOverclock:     "Stosowanie parametrów overclockingu do boot.ini...",
+		ApplyOverclock:     "Stosowanie parametrów overclockingu do extlinux.conf...",
 		OverclockApplied:   "Parametry overclockingu zastosowane pomyślnie!",
 		UsingDefaults:      "Używanie domyślnych parametrów overclockingu (1296/520/666).",
 		DDRCloneDefault:    "Domyślne klona",

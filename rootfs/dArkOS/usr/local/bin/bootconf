@@ -1,0 +1,110 @@
+#!/bin/bash
+# The boot settings that dtb_selector chose and the other tools carry over
+# from one set of boot files to the next: the console's DTB, the overclock and
+# the DTB overlays. They sit in extlinux/extlinux.conf, the file U-Boot boots.
+# The DTBs stay in the boot partition, in consoles/dtb/<release>/
+# (4.4.189 for the 4.4 kernel, 5.10.252 for the 5.10 kernel; on a card
+# written before the layout changed, consoles/dtb/<console>/ with the one of
+# the 5.10 kernel in its 5.10 folder): only the menu and the kernel Image are
+# written to the root of the boot partition.
+#
+# Usage: bootconf get BOOTDIR dtb|oc|voltage|overlay
+#          Print the DTB, the frequency arguments, 1 when the voltage overlay
+#          is applied, or the overlays one per line. The DTB is the path of
+#          the "fdt" line from the root of the boot partition, e.g.
+#          consoles/dtb/4.4.189/rk3326-go2-linux.dtb. What is not set
+#          prints nothing.
+#        bootconf fix BOOTDIR [oc=ARGS] [root=mmcblk2] [fdt=PATH] [overlay=PATH]...
+#          oc: put the frequency arguments on the kernel command line; an
+#            empty value removes them.
+#          root: the root partitions are /dev/<root>p* instead of /dev/mmcblk0p*
+#            (the eMMC is mmcblk2).
+#          fdt: make the "fdt" line name PATH; the keyword keeps its case.
+#          overlay: U-Boot applies each one to the DTB before starting the
+#            kernel. PATH starts at the root of the boot partition, e.g.
+#            /consoles/dtb/4.4.189/dtbo/rk3326-emmc.dtbo.
+set -e
+
+usage() {
+  echo "Usage: ${0##*/} get BOOTDIR dtb|oc|voltage|overlay" \
+       "       ${0##*/} fix BOOTDIR [oc=ARGS] [root=mmcblk2] [fdt=PATH] [overlay=PATH]..." >&2
+  exit 1
+}
+
+[ $# -ge 2 ] && [ -d "$2" ] || usage
+conf=$2/extlinux/extlinux.conf
+[ -f $conf ] || { echo "${0##*/}: no $conf" >&2; exit 1; }
+
+# Set the frequency arguments on the kernel command line: the "append" line,
+# its keyword in any case, as U-Boot takes it. The old ones go, the new ones
+# come at the end.
+set_oc() {
+  awk -v oc="$oc" '
+    tolower($0) ~ /^[ \t]*append[ \t]+/ {
+      line = $0; cr = line ~ /\r$/; sub(/\r$/, "", line)
+      s = line; sub(/^[ \t]+/, "", s); s = substr(s, 7); sub(/^[ \t]+/, "", s)
+      print "  APPEND " edit(s) (cr ? "\r" : ""); next
+    }
+    { print }
+    function edit(s) {
+      gsub(/[ \t]+(max|boot)_(cpu|gpu|ddr)freq=[0-9]+/, "", s)
+      if (oc != "") s = s " " oc
+      return s
+    }' $conf > $conf.bootconf
+  mv $conf.bootconf $conf
+}
+
+# Point the "fdt" line at another DTB: "fdt" or "devicetree" keeps its case.
+set_fdt() {
+  sed -i -E 's~^([ \t]*(fdt|devicetree)[ \t]+)[^ \t\r]+~\1'"$fdt"'~I' $conf
+  tr -d '\r' < $conf | grep -qiE "^[ \t]*(fdt|devicetree)[ \t]+$fdt[ \t]*$" ||
+    { echo "${0##*/}: no fdt line in $conf" >&2; exit 1; }
+}
+
+# Add an overlay: "fdtoverlays" names the files that U-Boot applies to the DTB
+# after loading it. They share one line, after the "fdt" line.
+add_overlay() {
+  local overlay=$1
+  tr -d '\r' < $conf > $conf.bootconf
+  if tr ' ' '\n' < $conf.bootconf | grep -qxF "$overlay"; then
+    :  # already there
+  elif grep -qi '^[ \t]*fdtoverlays' $conf.bootconf; then
+    sed -i -E '/^[ \t]*fdtoverlays/I s|$| '"$overlay"'|' $conf.bootconf
+  else
+    sed -i -E '/^[ \t]*(fdt|devicetree) /Ia\  FDTOVERLAYS '"$overlay" $conf.bootconf
+  fi
+  mv $conf.bootconf $conf
+}
+
+if [ "$1" = get ]; then
+  text=$(tr -d '\r' < $conf)
+  cmdline=$(sed -n 's/^[ \t]*append[ \t]*//Ip' <<< "$text")
+  case $3 in
+    dtb)      sed -n -E 's~^[ \t]*(fdt|devicetree)[ \t][ \t]*/~~Ip' <<< "$text" | head -n 1 ;;
+    oc)       grep -oE '(max|boot)_(cpu|gpu|ddr)freq=[0-9]+' <<< "$cmdline" | xargs ;;
+    voltage)  grep -q rk3326-oc-voltage.dtbo <<< "$text" && echo 1 || echo 0 ;;
+    overlay)  sed -n 's/^[ \t]*fdtoverlays[ \t]*//Ip' <<< "$text" | tr ' ' '\n' | grep . ;;
+    *)        usage ;;
+  esac
+  exit 0
+fi
+
+[ "$1" = fix ] || usage
+shift 2
+oc= root= fdt= oc_set=
+for arg; do
+  case $arg in
+    oc=*) oc=${arg#oc=}; oc_set=1 ;;
+    root=*) root=${arg#root=} ;;
+    fdt=*) fdt=${arg#fdt=} ;;
+    overlay=*) overlays+=("${arg#overlay=}") ;;
+    *) echo "${0##*/}: unknown argument $arg" >&2; usage ;;
+  esac
+done
+
+if [ -n "$root" ]; then
+  sed -i "s|/dev/mmcblk0p|/dev/${root}p|g" $conf
+fi
+[ -z "$oc_set" ] || set_oc
+[ -z "$fdt" ] || set_fdt
+for o in ${overlays[@]+"${overlays[@]}"}; do add_overlay "$o"; done

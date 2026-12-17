@@ -3,7 +3,7 @@
 #
 # eMMC layout: p1 256M FAT BOOT_EMMC, p2 root (same filesystem as the SD),
 # p3 1G exFAT ROMS_EMMC (tools, bios, themes; ROMs stay on SD2).
-# The kernel always names the eMMC mmcblk2, so boot.ini and fstab use it.
+# The kernel always names the eMMC mmcblk2, so the boot files and fstab use it.
 
 [ "$(id -u)" = 0 ] || exec sudo "$0" "$@"
 . /usr/local/bin/buttonmon.sh
@@ -32,26 +32,38 @@ same() { for f in "$@"; do cmp -s "$1" "$f" || return 1; done; }
 [ "$(findmnt -no SOURCE /)" = ${SD}p2 ] || quit "Run this from the system on the SD card."
 
 if [ ! -b $EMMC ]; then
-  grep -q rk3326-emmc.dtbo $B/boot.ini && quit "No eMMC found on this device."
+  grep -q rk3326-emmc.dtbo $B/extlinux/extlinux.conf 2>/dev/null &&
+    quit "No eMMC found on this device."
   ask "The eMMC is not enabled. Enable it and reboot? Run this again afterwards."
-  sed -i -e '/^setenv dtb_loadaddr/a setenv dtbo_loadaddr "0x01f30000"' \
-    -e '/^load .*\.dtb$/a load mmc 1:1 ${dtbo_loadaddr} consoles/dtbo/rk3326-emmc.dtbo\nfdt addr ${dtb_loadaddr}\nfdt resize 8192\nfdt apply ${dtbo_loadaddr}' $B/boot.ini
+  # The overlay is in consoles/dtb/4.4.189/dtbo/; on a card with the layout
+  # from before in consoles/dtb/dtbo/
+  EMMC_OV=/consoles/dtb/dtbo/rk3326-emmc.dtbo
+  [ -d $B/consoles/dtb/5.10.252 ] && EMMC_OV=/consoles/dtb/4.4.189/dtbo/rk3326-emmc.dtbo
+  /usr/local/bin/bootconf fix $B overlay=$EMMC_OV ||
+    quit "Enabling the eMMC failed."
   sync; reboot
 fi
 
-dd if=$SD bs=512 skip=16384 count=8192 status=none | grep -qaF 'fatload ${devtype} ${devnum}:1' ||
-  quit "The U-Boot on this card cannot boot from eMMC. Update the system first."
+# The U-Boot that boots extlinux.conf ("distro_bootcmd" in its image) is needed:
+# the boot files are made for it
+dd if=$SD bs=512 skip=16384 count=8192 status=none | grep -qaF distro_bootcmd ||
+  quit "The U-Boot on this card is too old. Update the system first."
 
-# Remember the console selection so the boot files can be rebuilt after an OTA update
-dtb=$(tr -d '\r' < $B/boot.ini | awk '/^load .*\.dtb$/ {print $NF; exit}')
-for d in $B/consoles/*/; do
-  { same $B/$dtb "$d$dtb" || same $B/$dtb "${d}5.10/$dtb"; } 2>/dev/null && CONSOLE=$(basename "$d")
-done
+# Remember the console selection so the boot files can be rebuilt after an OTA update.
+# Read the console from the filename or the directory on older cards.
+dtb=$(/usr/local/bin/bootconf get $B dtb)
+case $dtb in
+  consoles/dtb/4.4.189/*/*|consoles/dtb/5.10.252/*/*)
+    CONSOLE=${dtb#consoles/dtb/*/}; CONSOLE=${CONSOLE%%/*} ;;
+  consoles/dtb/4.4.189/rk3326-*-linux.dtb|consoles/dtb/5.10.252/rk3326-*-linux.dtb)
+    CONSOLE=${dtb##*/rk3326-}; CONSOLE=${CONSOLE%-linux.dtb} ;;
+  consoles/dtb/*/*) CONSOLE=${dtb#consoles/dtb/}; CONSOLE=${CONSOLE%%/*} ;;
+  *) CONSOLE= ;;
+esac
 for k in $B/consoles/kernel/*/Image; do same $B/Image "$k" && KERNEL=$(basename "$(dirname "$k")"); done
-for l in $B/consoles/logo/*/logo.bmp; do same $B/logo.bmp "$l" && LOGO=${l#$B/consoles/}; done
 [ -n "$CONSOLE" ] && [ -n "$KERNEL" ] || quit "Select the console with dtb_selector first."
-OC=$(grep -oE '(max|boot)_(cpu|gpu|ddr)freq=[0-9]+' $B/boot.ini | xargs)
-grep -q rk3326-oc-voltage.dtbo $B/boot.ini && VOLTAGE=1
+OC=$(/usr/local/bin/bootconf get $B oc)
+VOLTAGE=$(/usr/local/bin/bootconf get $B voltage); [ $VOLTAGE = 1 ] || VOLTAGE=
 
 EMMC_MIB=$(( $(cat /sys/block/mmcblk2/size) / 2048 ))
 ROOT_MIB=$(( EMMC_MIB - 16 - 256 - ROMS_MIB ))
@@ -94,9 +106,9 @@ mount ${EMMC}p1 $EB && mount -o $OPT ${EMMC}p2 $ER && mount ${EMMC}p3 $EM || qui
 
 msg "Copying the boot partition..."
 rsync -rt $B/ $EB/ --exclude='/dtb_selector_*' --exclude='/*.log' --exclude='/*.txt' \
-  --exclude=/boot.ini --exclude='/*.dtb' --exclude=/Image --exclude=/logo.bmp
-printf 'CONSOLE="%s"\nKERNEL="%s"\nLOGO="%s"\nOC="%s"\nVOLTAGE="%s"\n' \
-  "$CONSOLE" "$KERNEL" "$LOGO" "$OC" "$VOLTAGE" > $EB/emmc.conf
+  --exclude=/boot.ini --exclude=/extlinux --exclude='/*.dtb' --exclude=/Image
+printf 'CONSOLE="%s"\nKERNEL="%s"\nOC="%s"\nVOLTAGE="%s"\n' \
+  "$CONSOLE" "$KERNEL" "$OC" "$VOLTAGE" > $EB/emmc.conf
 /usr/local/bin/emmc-boot-files.sh $EB || quit "Creating the boot files failed."
 
 msg "Copying the system, this takes a while..."

@@ -146,7 +146,7 @@ cleanup_stock() {
   # 删除镜像里保留的原厂文件
   safe sudo rm -rf "$MOUNT_DIR/boot/BMPs" "$MOUNT_DIR/boot/ScreenFiles"
   safe sudo rm -rf "$MOUNT_DIR/boot/boot.ini" "$MOUNT_DIR"/boot/*.dtb "$MOUNT_DIR"/boot/*.orig \
-    "$MOUNT_DIR"/boot/*.tony "$MOUNT_DIR"/boot/Image "$MOUNT_DIR"/boot/*.bmp \
+    "$MOUNT_DIR"/boot/*.tony "$MOUNT_DIR"/boot/Image \
     "$MOUNT_DIR/boot/WHERE_ARE_MY_ROMS.txt"
   safe sudo rm -f "$MOUNT_DIR/boot/DTB Change Tool.exe"
   safe sudo rm -rf "$MOUNT_DIR/root/opt/system/DeviceType"

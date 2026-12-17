@@ -40,17 +40,11 @@ var ChineseTraditional = Language{
 		SearchHint:        "提示：不知道設備屬於哪個品牌？選擇搜尋，直接輸入型號即可。",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "該品牌可用機型: ",
-		NoConsolesFound:        "該品牌下沒有機型.",
-		Copying:                "開始複製: ",
-		CopyingExtra:           "正在複製額外資源...",
-		CopyingFmt:             "  開始複製: %s\n",
-		SelectKernel:           "請選擇核心:",
-		Kernel44:               "1. 4.4 核心（推薦）",
-		Kernel510:              "2. 5.10 核心（實驗性：新版 Mali GPU 驅動，支援 Vulkan）",
-		SelectBatteryVersion:   "請選擇電池驅動版本:",
-		BatteryVersionOriginal: "1. arkos 原始驅動（該驅動需要搭配batteryplus來使用否則會在充電時電量顯示異常）",
-		BatteryVersionFix:      "2. arkos4clone 電池驅動（該版本驅動能够在充電和用電時正確顯示電池電量，並且具備老化自適應功能）",
+		AvailableConsolesFor: "該品牌可用機型: ",
+		NoConsolesFound:      "該品牌下沒有機型.",
+		Copying:              "開始複製: ",
+		CopyingFmt:           "  開始複製: %s\n",
+		SelectKernel:         "請選擇核心:",
 		CloneR36sNote: "說明：\n" +
 			"• 'With Amplifier' 和 'Without Amplifier' 僅在聲音輸出上有區別。\n" +
 			"  如果其中一個沒有聲音，請嘗試另一個。\n" +
@@ -97,7 +91,7 @@ var ChineseTraditional = Language{
 		ConfigDDR:          "記憶體",
 		MaxFreq:            "最大",
 		BootFreq:           "啟動",
-		ApplyOverclock:     "正在將超頻參數寫入 boot.ini...",
+		ApplyOverclock:     "正在將超頻參數寫入 extlinux.conf...",
 		OverclockApplied:   "超頻參數已成功套用！",
 		UsingDefaults:      "使用默認超頻參數 (1296/520/666)。",
 		UsingDefaultsPX30S: "使用默認超頻參數 (1296/520/1440)。",

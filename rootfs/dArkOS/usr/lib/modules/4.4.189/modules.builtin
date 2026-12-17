@@ -104,6 +104,7 @@ kernel/drivers/char/hw_random/tpm-rng.ko
 kernel/drivers/char/tpm/tpm.ko
 kernel/drivers/char/tpm/tpm_i2c_infineon.ko
 kernel/drivers/clk/clk-rk808.ko
+kernel/drivers/clk/clk-scmi.ko
 kernel/drivers/connector/cn.ko
 kernel/drivers/cpufreq/cpufreq_stats.ko
 kernel/drivers/cpufreq/cpufreq_performance.ko

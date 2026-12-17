@@ -40,17 +40,11 @@ var English = Language{
 		SearchHint:        "Tip: Don't know which brand your device is? Choose Search and just type the model name.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Available consoles for: ",
-		NoConsolesFound:        "No consoles found.",
-		Copying:                "Copying: ",
-		CopyingExtra:           "Copying extra resources...",
-		CopyingFmt:             "  Copying: %s\n",
-		SelectKernel:           "Select kernel:",
-		Kernel44:               "1. 4.4 kernel (recommended)",
-		Kernel510:              "2. 5.10 kernel (experimental: new Mali GPU driver, Vulkan support)",
-		SelectBatteryVersion:   "Select battery driver version:",
-		BatteryVersionOriginal: "1. arkos original driver (this driver must be used together with batteryplus; otherwise, the battery level will display abnormally during charging).",
-		BatteryVersionFix:      "2. arkos4clone battery driver (capable of correctly displaying battery level during both charging and discharging, and featuring an aging‑adaptive function)",
+		AvailableConsolesFor: "Available consoles for: ",
+		NoConsolesFound:      "No consoles found.",
+		Copying:              "Copying: ",
+		CopyingFmt:           "  Copying: %s\n",
+		SelectKernel:         "Select kernel:",
 		CloneR36sNote: "NOTE:\n" +
 			"• 'With Amplifier' and 'Without Amplifier' differ only in audio output.\n" +
 			"  If one has no sound, try the other.\n" +
@@ -98,7 +92,7 @@ var English = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Max",
 		BootFreq:           "Boot",
-		ApplyOverclock:     "Applying overclocking parameters to boot.ini...",
+		ApplyOverclock:     "Applying overclocking parameters to extlinux.conf...",
 		OverclockApplied:   "Overclocking parameters applied successfully!",
 		UsingDefaults:      "Using default overclocking parameters (1296/520/666).",
 		UsingDefaultsPX30S: "Using default overclocking parameters (1296/520/1440).",

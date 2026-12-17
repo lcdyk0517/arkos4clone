@@ -40,17 +40,11 @@ var Chinese = Language{
 		SearchHint:        "提示：不知道设备属于哪个品牌？选择搜索，直接输入型号即可。",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "该品牌可用机型: ",
-		NoConsolesFound:        "该品牌下没有机型.",
-		Copying:                "开始复制: ",
-		CopyingExtra:           "正在复制额外资源...",
-		CopyingFmt:             "  开始复制: %s\n",
-		SelectKernel:           "请选择内核:",
-		Kernel44:               "1. 4.4 内核（推荐）",
-		Kernel510:              "2. 5.10 内核（实验性：新版 Mali GPU 驱动，支持 Vulkan）",
-		SelectBatteryVersion:   "请选择电池驱动版本:",
-		BatteryVersionOriginal: "1. arkos 原始驱动（该驱动需要搭配batteryplus来使用否则会在充电时电量显示异常）",
-		BatteryVersionFix:      "2. arkos4clone 电池驱动（该版本驱动能够在充电和用电时正确显示电池电量，并且具备老化自适应功能）",
+		AvailableConsolesFor: "该品牌可用机型: ",
+		NoConsolesFound:      "该品牌下没有机型.",
+		Copying:              "开始复制: ",
+		CopyingFmt:           "  开始复制: %s\n",
+		SelectKernel:         "请选择内核:",
 		CloneR36sNote: "说明：\n" +
 			"• 'With Amplifier' 和 'Without Amplifier' 仅在声音输出上有区别。\n" +
 			"  如果其中一个没有声音，请尝试另一个。\n" +
@@ -97,7 +91,7 @@ var Chinese = Language{
 		ConfigDDR:          "内存",
 		MaxFreq:            "最大",
 		BootFreq:           "启动",
-		ApplyOverclock:     "正在将超频参数写入 boot.ini...",
+		ApplyOverclock:     "正在将超频参数写入 extlinux.conf...",
 		OverclockApplied:   "超频参数已成功应用！",
 		UsingDefaults:      "使用默认超频参数 (1296/520/666)。",
 		UsingDefaultsPX30S: "使用默认超频参数 (1296/520/1440)。",

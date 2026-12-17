@@ -35,17 +35,11 @@ var Swedish = Language{
 		SearchHint:        "Tips: Vet du inte vilket märke din enhet är? Välj Sök och skriv bara in modellnamnet.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Tillgängliga konsoler för: ",
-		NoConsolesFound:        "Inga konsoler hittades.",
-		Copying:                "Kopierar: ",
-		CopyingExtra:           "Kopierar extra resurser...",
-		CopyingFmt:             "  Kopierar: %s\n",
-		SelectKernel:           "Välj kärna:",
-		Kernel44:               "1. Kärna 4.4 (rekommenderas)",
-		Kernel510:              "2. Kärna 5.10 (experimentell: ny Mali GPU-drivrutin, stöd för Vulkan)",
-		SelectBatteryVersion:   "Välj batteridrivrutinsversion:",
-		BatteryVersionOriginal: "1. arkos originaldrivrutin (denna drivrutin måste användas tillsammans med batteryplus; annars kommer batterinivån att visas onormalt under laddning).",
-		BatteryVersionFix:      "2. arkos4clone batteridrivrutin (kan korrekt visa batterinivån både under laddning och urladdning, och med en åldringsanpassningsfunktion)",
+		AvailableConsolesFor: "Tillgängliga konsoler för: ",
+		NoConsolesFound:      "Inga konsoler hittades.",
+		Copying:              "Kopierar: ",
+		CopyingFmt:           "  Kopierar: %s\n",
+		SelectKernel:         "Välj kärna:",
 		CloneR36sNote: "OBS:\n" +
 			"• 'Med Förstärkare' och 'Utan Förstärkare' skiljer sig endast i ljudutgång.\n" +
 			"  Om den ena inte har ljud, prova den andra.\n" +
@@ -93,7 +87,7 @@ var Swedish = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Max",
 		BootFreq:           "Boot",
-		ApplyOverclock:     "Tillämpar överklockningsparametrar på boot.ini...",
+		ApplyOverclock:     "Tillämpar överklockningsparametrar på extlinux.conf...",
 		OverclockApplied:   "Överklockningsparametrar tillämpade framgångsrikt!",
 		UsingDefaults:      "Använder standardöverklockningsparametrar (1296/520/666).",
 		DDRCloneDefault:    "Klondstandard",

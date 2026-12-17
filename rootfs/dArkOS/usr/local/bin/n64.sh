@@ -1,6 +1,15 @@
 #!/bin/bash
 
-if [ -f "/boot/rk3326-rg351v-linux.dtb" ] || [ -f "/boot/rk3326-rg351mp-linux.dtb" ] || [ -f "/boot/rk3326-r33s-linux.dtb" ] || [ -f "/boot/rk3326-r35s-linux.dtb" ] || [ -f "/boot/rk3326-r36s-linux.dtb" ] || [ -f "/boot/rk3326-gameforce-linux.dtb" ] || [ -f "/boot/rk3566.dtb" ] || [ -f "/boot/rk3566-OC.dtb" ] || [ -f "/boot/.console" ] ; then
+# The DTB of the console in use is the one that the boot menu names: the DTBs
+# of every console are in the boot partition, so a file alone does not tell
+# the device.
+dtb=$(/usr/local/bin/bootconf get /boot dtb 2>/dev/null)
+landscape=
+case ${dtb##*/} in
+  rk3326-rg351v-*|rk3326-rg351mp-linux.dtb|rk3326-r33s-linux.dtb|rk3326-r35s-linux.dtb|rk3326-r36s-linux.dtb|rk3326-gameforce-linux.dtb|rk3566.dtb|rk3566-OC.dtb) landscape=1 ;;
+esac
+
+if [ -n "$landscape" ] || [ -f "/boot/.console" ] ; then
   xres="$(cat /sys/class/graphics/fb0/modes | grep -o -P '(?<=:).*(?=p-)' | cut -dx -f1)"
   yres="$(cat /sys/class/graphics/fb0/modes | grep -o -P '(?<=:).*(?=p-)' | cut -dx -f2)"
 else

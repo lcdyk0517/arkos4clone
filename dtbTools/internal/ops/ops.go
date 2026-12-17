@@ -3,7 +3,6 @@ package ops
 import (
 	"fmt"
 	"io"
-	"io/fs"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -42,6 +41,10 @@ func CleanTargetDirectory(lang *i18n.Language, baseDir string) error {
 			ui.Printf(cleanup.DirDeletionFailedFmt, bmpPath, err)
 		}
 	}
+	// U-Boot reads its boot menu from extlinux/extlinux.conf
+	if err := os.RemoveAll(filepath.Join(baseDir, extlinuxDirName)); err != nil {
+		return err
+	}
 	return nil
 }
 
@@ -68,35 +71,6 @@ func CopyFile(src, dst string) error {
 		return err
 	}
 	return nil
-}
-
-// CopyDirectory recursively copies a directory tree.
-func CopyDirectory(src, dst string) error {
-	info, err := os.Stat(src)
-	if err != nil {
-		return err
-	}
-	if !info.IsDir() {
-		return fmt.Errorf("source is not a directory: %s", src)
-	}
-
-	return filepath.WalkDir(src, func(path string, d fs.DirEntry, walkErr error) error {
-		if walkErr != nil {
-			return walkErr
-		}
-		rel, err := filepath.Rel(src, path)
-		if err != nil {
-			return err
-		}
-		targetPath := filepath.Join(dst, rel)
-		if d.IsDir() {
-			if err := os.MkdirAll(targetPath, 0o755); err != nil {
-				return err
-			}
-			return nil
-		}
-		return CopyFile(path, targetPath)
-	})
 }
 
 // OverclockConfig holds selected overclocking values.
@@ -131,13 +105,23 @@ var ddrFreqOptions = []FreqOption{
 	{194}, {328}, {450}, {528}, {666}, {786}, {924}, {1040},
 }
 
-// The kernels the OS ships: 4.4 in consoles/kernel/<battery version>/,
-// 5.10 in consoles/kernel/5.10/, with its DTBs and overlay in a 5.10 folder
-// next to the 4.4 files.
+// Kernel is one of the kernels the OS ships, one entry of the menu each.
+type Kernel struct {
+	Line    string // Kernel44 or Kernel510: what is special to the 5.10 kernel
+	Release string // Shared directory name under consoles/kernel and consoles/dtb
+}
+
+// The two lines of kernels. The 5.10 kernel has its own OPPs and overlays.
 const (
 	Kernel44  = "4.4"
 	Kernel510 = "5.10"
 )
+
+// Kernels are listed in menu order.
+var Kernels = []Kernel{
+	{Line: Kernel44, Release: "4.4.189"},
+	{Line: Kernel510, Release: "5.10.252"},
+}
 
 // GPU and DDR options of the 5.10 kernel are its OPPs: the kernel removes
 // every OPP above max_gpufreq/max_ddrfreq, so a value between two OPPs would
@@ -150,9 +134,14 @@ var ddrFreqOptions510 = []FreqOption{
 	{194}, {328}, {450}, {666}, {786}, {924}, {1032},
 }
 
-// PX30S trains a fixed FSP set in U-Boot: only these four rates exist.
+// PX30S only changes between the rates U-Boot trained it on, and those are
+// the ones of its DRAM type: the LPDDR4 set (Pixel2S) or the LPDDR3 set.
 var ddrFreqOptions3326S = []FreqOption{
 	{192}, {786}, {1056}, {1440},
+}
+
+var ddrFreqOptions3326SLPDDR3 = []FreqOption{
+	{194}, {328}, {666},
 }
 
 // PX30S OPPs: CPU tops out at 1512 MHz, GPU gains a 600 MHz OC point.
@@ -164,52 +153,25 @@ var gpuFreqOptions3326S = []FreqOption{
 	{200}, {300}, {400}, {480}, {520}, {600},
 }
 
-// SelectKernel asks the user which kernel to boot.
-func SelectKernel(lang *i18n.Language) (string, error) {
+// SelectKernel asks the user which kernel to boot: one entry of the menu for
+// each kernel, in the order of Kernels.
+func SelectKernel(lang *i18n.Language) (Kernel, error) {
 	ui.ClearScreen()
 	ui.Println("")
 	ui.BoxHeader(lang.Menu3.SelectKernel)
-	ui.Println(lang.Menu3.Kernel44)
-	ui.Println(lang.Menu3.Kernel510)
-
-	for {
-		choice, err := ui.ReadIntChoice(lang, lang.Common.SelectNumber)
-		if err != nil {
-			return "", err
-		}
-		switch choice {
-		case 1:
-			return Kernel44, nil
-		case 2:
-			return Kernel510, nil
-		default:
-			ui.Println(ui.ColorWrap(lang.Common.InvalidSelection, ui.StyleRed))
-		}
+	for i, kernel := range Kernels {
+		ui.Printf("%d. %s\n", i+1, kernel.Release)
 	}
-}
-
-// SelectBatteryVersion asks the user which battery driver of the 4.4 kernel
-// to use.
-func SelectBatteryVersion(lang *i18n.Language) (string, error) {
-	ui.ClearScreen()
-	ui.Println("")
-	ui.BoxHeader(lang.Menu3.SelectBatteryVersion)
-	ui.Println(lang.Menu3.BatteryVersionOriginal)
-	ui.Println(lang.Menu3.BatteryVersionFix)
 
 	for {
 		choice, err := ui.ReadIntChoice(lang, lang.Common.SelectNumber)
 		if err != nil {
-			return "", err
+			return Kernel{}, err
 		}
-		switch choice {
-		case 1:
-			return "original", nil
-		case 2:
-			return "arkos4clone_fix", nil
-		default:
-			ui.Println(ui.ColorWrap(lang.Common.InvalidSelection, ui.StyleRed))
+		if choice >= 1 && choice <= len(Kernels) {
+			return Kernels[choice-1], nil
 		}
+		ui.Println(ui.ColorWrap(lang.Common.InvalidSelection, ui.StyleRed))
 	}
 }
 
@@ -245,8 +207,9 @@ func SelectFrequency(lang *i18n.Language, label string, options []FreqOption, de
 	}
 }
 
-// SelectOverclocking runs the overclocking configuration flow.
-func SelectOverclocking(lang *i18n.Language, kernel, chip string) (*OverclockConfig, error) {
+// SelectOverclocking runs the overclocking configuration flow. memory is
+// the DRAM type of the console (console.MemoryLPDDR3 or empty).
+func SelectOverclocking(lang *i18n.Language, kernel, chip, memory string) (*OverclockConfig, error) {
 	ui.ClearScreen()
 	ui.Println("")
 	ui.BoxHeader(lang.Overclock.OverclockTitle)
@@ -278,8 +241,12 @@ func SelectOverclocking(lang *i18n.Language, kernel, chip string) (*OverclockCon
 		GPU: FreqSelection{MaxFreq: 520, BootFreq: 520},
 		DDR: FreqSelection{MaxFreq: 666, BootFreq: 666},
 	}
+	ddrSet, ddrMax := ddrFreqOptions3326S, 1440
+	if memory == console.MemoryLPDDR3 {
+		ddrSet, ddrMax = ddrFreqOptions3326SLPDDR3, 666
+	}
 	if chip == console.ChipRK3326S {
-		cfg.DDR = FreqSelection{MaxFreq: 1056, BootFreq: 1056}
+		cfg.DDR = FreqSelection{MaxFreq: ddrMax, BootFreq: ddrMax}
 	}
 
 	ddrLabels := map[int]string{666: lang.Overclock.DDRCloneDefault, 786: lang.Overclock.DDROriginalDefault}
@@ -309,11 +276,11 @@ func SelectOverclocking(lang *i18n.Language, kernel, chip string) (*OverclockCon
 		ddrOptions, ddrExtreme = ddrFreqOptions510, 1032
 	}
 	if chip == console.ChipRK3326S {
-		/* PX30S keeps the LPDDR4 FSP set trained by U-Boot */
+		/* PX30S keeps the FSP set trained by U-Boot */
 		gpuOptions, gpuExtreme = gpuFreqOptions3326S, 600
-		ddrOptions = ddrFreqOptions3326S
-		ddrExtreme = 1440
-		ddrDefault = 1056
+		ddrOptions = ddrSet
+		ddrExtreme = ddrMax
+		ddrDefault = ddrMax
 		ddrLabels = nil
 	}
 
@@ -397,80 +364,109 @@ func SelectVoltage(lang *i18n.Language) (bool, error) {
 	return true, nil
 }
 
-// ApplyOverclockingToBootIni writes overclocking parameters into boot.ini.
-func ApplyOverclockingToBootIni(baseDir string, oc *OverclockConfig, kernel string) error {
-	bootIni := filepath.Join(baseDir, "boot.ini")
-	data, err := os.ReadFile(bootIni)
+const (
+	extlinuxDirName  = "extlinux"
+	extlinuxConfName = "extlinux.conf"
+	voltageOverlay   = "consoles/dtb/4.4.189/dtbo/rk3326-oc-voltage.dtbo"
+	voltageOverlay51 = "consoles/dtb/5.10.252/dtbo/rk3326-oc-voltage.dtbo"
+)
+
+var (
+	extlinuxArgsRe = regexp.MustCompile(`(?im)^([ \t]*append[ \t]+)([^\r\n]*)$`)
+	freqArgsRe     = regexp.MustCompile(`(?:\s+(?:max_cpufreq|boot_cpufreq|max_gpufreq|boot_gpufreq|max_ddrfreq|boot_ddrfreq)=\d+)+$`)
+)
+
+// ApplyOverclockingToExtlinux writes the overclocking parameters into
+// extlinux/extlinux.conf, the file U-Boot boots: the frequencies at the end
+// of its "append" line and, with the voltage overlay, an "fdtoverlays" line
+// after its "fdt" line; U-Boot applies the overlay to the DTB before it
+// starts the kernel. The keywords are taken in any case, as U-Boot does.
+func ApplyOverclockingToExtlinux(baseDir string, oc *OverclockConfig, kernel string) error {
+	path := filepath.Join(baseDir, extlinuxDirName, extlinuxConfName)
+	data, err := os.ReadFile(path)
 	if err != nil {
 		return err
 	}
 
-	content := string(data)
-
+	loc := extlinuxArgsRe.FindSubmatchIndex(data)
+	if loc == nil {
+		return fmt.Errorf("no append line in %s", path)
+	}
 	ocArgs := fmt.Sprintf("max_cpufreq=%d boot_cpufreq=%d max_gpufreq=%d max_ddrfreq=%d",
 		oc.CPU.MaxFreq, oc.CPU.BootFreq, oc.GPU.MaxFreq, oc.DDR.MaxFreq)
-	re := regexp.MustCompile(`(setenv\s+bootargs\s+"[^"]*?)((?:\s+(?:max_cpufreq|boot_cpufreq|max_gpufreq|boot_gpufreq|max_ddrfreq|boot_ddrfreq)=\d+)*)\s*"`)
-	if re.MatchString(content) {
-		content = re.ReplaceAllString(content, "${1} "+ocArgs+"\"")
-	}
+	args := freqArgsRe.ReplaceAllString(string(data[loc[4]:loc[5]]), "") + " " + ocArgs
+	content := string(data[:loc[4]]) + args + string(data[loc[5]:])
 
 	if oc.Voltage {
-		voltageOverlay := "consoles/dtbo/rk3326-oc-voltage.dtbo"
+		overlay := "/" + voltageOverlay
 		if kernel == Kernel510 {
-			voltageOverlay = "consoles/dtbo/5.10/rk3326-oc-voltage.dtbo"
+			overlay = "/" + voltageOverlay51
 		}
-		content = strings.Replace(content,
-			`setenv dtb_loadaddr "0x01f00000"`,
-			"setenv dtb_loadaddr \"0x01f00000\"\nsetenv dtbo_loadaddr \"0x01f30000\"", 1)
-
 		lines := strings.Split(content, "\n")
-		var newLines []string
-		for _, line := range lines {
-			newLines = append(newLines, line)
-			if strings.Contains(line, "load mmc 1:1 ${dtb_loadaddr}") {
-				newLines = append(newLines, "load mmc 1:1 ${dtbo_loadaddr} "+voltageOverlay)
-				newLines = append(newLines, "")
-				newLines = append(newLines, "fdt addr ${dtb_loadaddr}")
-				newLines = append(newLines, "fdt resize 8192")
-				newLines = append(newLines, "fdt apply ${dtbo_loadaddr}")
+		lineOf := func(prefix string) int {
+			for i, line := range lines {
+				if strings.HasPrefix(strings.ToLower(strings.TrimSpace(line)), prefix) {
+					return i
+				}
 			}
+			return -1
 		}
-		content = strings.Join(newLines, "\n")
+		if i := lineOf("fdtoverlays"); i >= 0 {
+			if !strings.Contains(" "+lines[i]+" ", " "+overlay+" ") {
+				lines[i] += " " + overlay
+			}
+		} else if i := lineOf("fdt "); i >= 0 {
+			lines = append(lines[:i+1], append([]string{"  FDTOVERLAYS " + overlay}, lines[i+1:]...)...)
+		} else if i := lineOf("devicetree "); i >= 0 {
+			lines = append(lines[:i+1], append([]string{"  FDTOVERLAYS " + overlay}, lines[i+1:]...)...)
+		} else {
+			return fmt.Errorf("no fdt line in %s", path)
+		}
+		content = strings.Join(lines, "\n")
 	}
 
-	return os.WriteFile(bootIni, []byte(content), 0644)
+	return os.WriteFile(path, []byte(content), 0644)
 }
 
-// copyConsoleFiles copies a console folder to the boot partition. The
-// folder holds the 4.4 DTB, with the 5.10 DTB of the same name in its 5.10
-// folder: for the 5.10 kernel that one is copied instead.
-func copyConsoleFiles(srcPath, baseDir, kernel string) error {
-	entries, err := os.ReadDir(srcPath)
+var fdtLineRe = regexp.MustCompile(`(?im)^([ \t]*(?:fdt|devicetree)[ \t]+)(\S+)([^\n]*)$`)
+
+// writeExtlinuxConf writes the boot menu of a console to extlinux/extlinux.conf
+// with its "fdt" line pointing at the DTB of the kernel to boot. The DTBs stay
+// where they are: consoles/dtb/<release>/ holds the one of that
+// kernel release (4.4.189 or 5.10.252), of the same name.
+func writeExtlinuxConf(baseDir, name, release string) error {
+	data, err := os.ReadFile(filepath.Join(baseDir, "consoles", "conf", name, extlinuxConfName))
 	if err != nil {
 		return err
 	}
-	for _, e := range entries {
-		src := filepath.Join(srcPath, e.Name())
-		dst := filepath.Join(baseDir, e.Name())
-		switch {
-		case e.IsDir() && e.Name() == Kernel510:
-			continue
-		case e.IsDir():
-			err = CopyDirectory(src, dst)
-		case kernel == Kernel510 && strings.HasSuffix(e.Name(), ".dtb"):
-			src = filepath.Join(srcPath, Kernel510, e.Name())
-			if _, statErr := os.Stat(src); statErr != nil {
-				return fmt.Errorf("5.10 DTB not found: %s", src)
-			}
-			err = CopyFile(src, dst)
-		default:
-			err = CopyFile(src, dst)
-		}
-		if err != nil {
-			return err
-		}
+
+	loc := fdtLineRe.FindSubmatchIndex(data)
+	if loc == nil {
+		return fmt.Errorf("no fdt line in the boot menu of %s", name)
 	}
-	return nil
+	dtb := data[loc[4]:loc[5]]
+	if i := strings.LastIndexByte(string(dtb), '/'); i >= 0 {
+		dtb = dtb[i+1:]
+	}
+	dir := filepath.Join("consoles", "dtb", release)
+	dtbPath := filepath.Join(baseDir, dir, string(dtb))
+	if _, err := os.Stat(dtbPath); err != nil {
+		return fmt.Errorf("%s kernel DTB not found: %s", release, dtbPath)
+	}
+
+	line := append([]byte{}, data[loc[2]:loc[3]]...)
+	line = append(line, '/')
+	line = append(line, filepath.ToSlash(filepath.Join(dir, string(dtb)))...)
+	line = append(line, data[loc[6]:loc[7]]...)
+	content := append([]byte{}, data[:loc[2]]...)
+	content = append(content, line...)
+	content = append(content, data[loc[1]:]...)
+
+	confDir := filepath.Join(baseDir, extlinuxDirName)
+	if err := os.MkdirAll(confDir, 0o755); err != nil {
+		return err
+	}
+	return os.WriteFile(filepath.Join(confDir, extlinuxConfName), content, 0o644)
 }
 
 // CopySelectedConsole performs the full copy flow for a selected console.
@@ -482,9 +478,10 @@ func CopySelectedConsole(lang *i18n.Language, selected *ui.ConsoleOption, baseDi
 	ui.Println("")
 	ui.Println(ui.ColorWrap(lang.Menu3.Copying+selected.DisplayName, ui.StyleCyan))
 
-	srcPath := filepath.Join(baseDir, "consoles", selected.Config.RealName)
+	name := selected.Config.RealName
+	srcPath := filepath.Join(baseDir, "consoles", "conf", name, extlinuxConfName)
 	if _, err := os.Stat(srcPath); os.IsNotExist(err) {
-		return fmt.Errorf("source directory not found: %s", srcPath)
+		return fmt.Errorf("source file not found: %s", srcPath)
 	}
 
 	kernel, err := SelectKernel(lang)
@@ -492,58 +489,39 @@ func CopySelectedConsole(lang *i18n.Language, selected *ui.ConsoleOption, baseDi
 		return fmt.Errorf("failed to select kernel: %v", err)
 	}
 
-	if err := copyConsoleFiles(srcPath, baseDir, kernel); err != nil {
-		return fmt.Errorf("failed to copy console: %v", err)
+	if err := writeExtlinuxConf(baseDir, name, kernel.Release); err != nil {
+		return fmt.Errorf("failed to write the boot menu: %v", err)
 	}
 
-	// The 4.4 kernel has one Image per battery driver; the 5.10 kernel has
-	// only the Rockchip one.
-	imageDir := Kernel510
-	if kernel != Kernel510 {
-		imageDir, err = SelectBatteryVersion(lang)
-		if err != nil {
-			return fmt.Errorf("failed to select battery version: %v", err)
-		}
-	}
-	kernelSrc := filepath.Join(baseDir, "consoles", "kernel", imageDir, "Image")
+	kernelSrc := filepath.Join(baseDir, "consoles", "kernel", kernel.Release, "Image")
 	if _, err := os.Stat(kernelSrc); err != nil {
 		return fmt.Errorf("kernel Image not found: %s", kernelSrc)
 	}
-	ui.Printf(lang.Menu3.CopyingFmt, "kernel/"+imageDir+"/Image")
+	ui.Printf(lang.Menu3.CopyingFmt, "kernel/"+kernel.Release+"/Image")
 	if err := CopyFile(kernelSrc, filepath.Join(baseDir, "Image")); err != nil {
 		return fmt.Errorf("failed to copy kernel Image: %v", err)
 	}
 
 	chip := console.ChipOf(selected.Config)
-	ocCfg, err := SelectOverclocking(lang, kernel, chip)
+	memory := selected.Config.Memory
+	ocCfg, err := SelectOverclocking(lang, kernel.Line, chip, memory)
 	if err != nil {
 		return fmt.Errorf("failed to select overclocking: %v", err)
 	}
 	if ocCfg != nil {
 		ui.Println(ui.ColorWrap(lang.Overclock.ApplyOverclock, ui.StyleCyan))
-		if err := ApplyOverclockingToBootIni(baseDir, ocCfg, kernel); err != nil {
+		if err := ApplyOverclockingToExtlinux(baseDir, ocCfg, kernel.Line); err != nil {
 			return fmt.Errorf("failed to apply overclocking: %v", err)
 		}
 		ui.Println(ui.ColorWrap(lang.Overclock.OverclockApplied, ui.StyleBoldGreen))
 	} else {
 		defaults := lang.Overclock.UsingDefaults
-		if chip == console.ChipRK3326S && lang.Overclock.UsingDefaultsPX30S != "" {
+		/* the E6 ships 1296/520/666, which is what this one says */
+		if chip == console.ChipRK3326S && memory != console.MemoryLPDDR3 &&
+			lang.Overclock.UsingDefaultsPX30S != "" {
 			defaults = lang.Overclock.UsingDefaultsPX30S
 		}
 		ui.Println(ui.ColorWrap(defaults, ui.StyleCyan))
-	}
-
-	ui.Println(ui.ColorWrap(lang.Menu3.CopyingExtra, ui.StyleCyan))
-	for _, extra := range selected.Config.ExtraSources {
-		extraSrc := filepath.Join(baseDir, "consoles", extra)
-		if _, err := os.Stat(extraSrc); err == nil {
-			ui.Printf(lang.Menu3.CopyingFmt, extra)
-			if err := CopyDirectory(extraSrc, baseDir); err != nil {
-				return fmt.Errorf("failed to copy extra source %s: %v", extra, err)
-			}
-		} else {
-			ui.Printf("  Warning: Extra source not found: %s\n", extra)
-		}
 	}
 
 	return nil

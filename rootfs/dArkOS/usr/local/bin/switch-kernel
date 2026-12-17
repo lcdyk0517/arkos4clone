@@ -1,52 +1,112 @@
 #!/bin/bash
-# Switch the boot files between the 4.4 and the 5.10 kernel, without dtb_selector.
-# The console, overclock and voltage selected in dtb_selector are kept. The 5.10
-# kernel has only the Rockchip battery driver; from it, 4.4 starts with its
-# original (Rockchip) battery driver.
+# Switch the boot files between the 4.4.189 and the 5.10.252 kernel, without
+# dtb_selector. The console, overclock and voltage selected in dtb_selector are
+# kept. The 4.4.189 image uses the fixed battery driver.
 #
-# Usage: switch-kernel status   print the kernel the boot files start: original,
-#                               arkos4clone_fix (4.4, by battery driver) or 5.10
-#        switch-kernel 4.4|5.10 switch the boot files; reboot to start the kernel
+# Each release has a consoles/dtb/<release>/ directory with overlays in
+# its dtbo subdirectory. A card that was not
+# written again since the layout changed has consoles/dtb/<console>/ with the
+# DTB of the 5.10 kernel in its 5.10 folder, and the overlays in
+# consoles/dtb/dtbo/; both layouts are found. Switching replaces the kernel
+# Image and the "fdt" line of extlinux/extlinux.conf.
+#
+# Usage: switch-kernel status   print the active kernel directory name
+#        switch-kernel 4.4|5.10 switch the boot files (4.4.189 and 5.10.252 are
+#                               taken too); reboot to start the kernel
 #
 # On an eMMC system (/boot/emmc.conf) the choice is stored in emmc.conf and the
 # boot files are rebuilt from it, as after an OTA update.
 B=${BOOT_DIR:-/boot}
 C="$B/consoles"
+CONF=/usr/local/bin/bootconf
+V44=4.4.189
+V510=5.10.252
 
 quit() { echo "$*" >&2; exit 1; }
 same() { cmp -s "$1" "$2"; }
 
+# The DTB of a kernel for the console on this card: its path from the root of
+# the boot partition, in the layout the card has.
+dtb_of() {   # dtb_of KERNEL CONSOLE NAME
+	if [ -d "$C/dtb/$V510" ]; then
+		local v=$V44
+		[ "$1" = $V510 ] && v=$V510
+		if [ -f "$C/dtb/$v/$3" ]; then
+			echo "consoles/dtb/$v/$3"
+		else
+			echo "consoles/dtb/$v/$2/$3"
+		fi
+	elif [ "$1" = $V510 ]; then
+		echo consoles/dtb/$2/5.10/$3
+	else
+		echo consoles/dtb/$2/$3
+	fi
+}
+
+# The voltage overlay of a kernel on this card
+overlay_of() {   # overlay_of KERNEL
+	local v=$V44
+	[ "$1" = $V510 ] && v=$V510
+	if [ -d "$C/dtb/$V510" ]; then
+		echo /consoles/dtb/$v/dtbo/rk3326-oc-voltage.dtbo
+	elif [ "$1" = $V510 ]; then
+		echo /consoles/dtb/dtbo/5.10/rk3326-oc-voltage.dtbo
+	else
+		echo /consoles/dtb/dtbo/rk3326-oc-voltage.dtbo
+	fi
+}
+
 [ -d "$C/kernel" ] || quit "No $C/kernel: this system has no kernel to switch to."
 
-dtb=$(tr -d '\r' < $B/boot.ini | awk '/^load .*\.dtb$/ {print $NF; exit}')
-[ -n "$dtb" ] || quit "No DTB in boot.ini. Select the console with dtb_selector first."
+dtb=$($CONF get $B dtb)
+[ -n "$dtb" ] || quit "No DTB in the boot files. Select the console with dtb_selector first."
 
 # The kernel in the boot files: its Image is one of the shipped ones
 KERNEL=
 for k in "$C"/kernel/*/Image; do same $B/Image "$k" && KERNEL=$(basename "$(dirname "$k")"); done
 [ -n "$KERNEL" ] || quit "The kernel in $B is not one of the shipped kernels."
 
-# The 4.4 kernel has one Image per battery driver
 case $1 in
   status) echo "$KERNEL"; exit 0 ;;
-  4.4) [ $KERNEL = 5.10 ] && NEW=original || NEW=$KERNEL ;;
-  5.10) NEW=5.10 ;;
+  4.4|4.4.189) NEW=$V44
+    # Older cards can still have the previous image directories.
+    for legacy in arkos4clone_fixed arkos4clone_fix original; do
+      [ -f "$C/kernel/$NEW/Image" ] && break
+      NEW=$legacy
+    done ;;
+  5.10|5.10.252) NEW=$V510 ;;
   *) quit "Usage: ${0##*/} status|4.4|5.10" ;;
 esac
-[ $NEW = $KERNEL ] && { echo "Already using the $1 kernel."; exit 0; }
+[ "$NEW" = "$KERNEL" ] && { echo "Already using the $1 kernel."; exit 0; }
 [ -w $B ] || quit "Run as root."
 
 if [ -f $B/emmc.conf ]; then
   . $B/emmc.conf
 else
-  for d in "$C"/*/; do
-    { same $B/$dtb "$d$dtb" || same $B/$dtb "${d}5.10/$dtb"; } 2>/dev/null && CONSOLE=$(basename "$d")
-  done
+  # Current DTBs encode the console in the filename. Older cards use
+  # console directories or a copy in the boot root matched by content.
+  CONSOLE=
+  case $dtb in
+    consoles/dtb/$V44/*/*|consoles/dtb/$V510/*/*)
+      CONSOLE=${dtb#consoles/dtb/*/}; CONSOLE=${CONSOLE%%/*} ;;
+    consoles/dtb/$V44/rk3326-*-linux.dtb|consoles/dtb/$V510/rk3326-*-linux.dtb)
+      CONSOLE=${dtb##*/rk3326-}; CONSOLE=${CONSOLE%-linux.dtb} ;;
+    consoles/dtb/*/*) CONSOLE=${dtb#consoles/dtb/}; CONSOLE=${CONSOLE%%/*} ;;
+    *) for d in "$C"/dtb/*/*/ "$C"/dtb/*/; do
+         { same $B/$dtb "${d}$dtb" || same $B/$dtb "${d}5.10/$dtb"; } 2>/dev/null || continue
+         case "$d" in
+           "$C/dtb/$V44/"|"$C/dtb/$V510/") CONSOLE=${dtb#rk3326-}; CONSOLE=${CONSOLE%-linux.dtb} ;;
+           *) CONSOLE=$(basename "$d") ;;
+         esac
+         break
+       done ;;
+  esac
 fi
 [ -n "$CONSOLE" ] || quit "Select the console with dtb_selector first."
 
-k=; [ $NEW = 5.10 ] && k=5.10/
-src="$C/$CONSOLE/$k$dtb"
+name=${dtb##*/}
+rel=$(dtb_of "$NEW" "$CONSOLE" "$name")
+src="$B/$rel"
 [ -f "$src" ] || quit "No $1 DTB for this console: $src"
 [ -f "$C/kernel/$NEW/Image" ] || quit "No $1 kernel Image."
 
@@ -59,25 +119,30 @@ if [ -f $B/emmc.conf ]; then
 fi
 
 # SD card: build the new files next to the old ones, then move them into place.
-# The overclock is the one in the current boot.ini.
-OC=$(grep -oE '(max|boot)_(cpu|gpu|ddr)freq=[0-9]+' $B/boot.ini | xargs)
-grep -q rk3326-oc-voltage.dtbo $B/boot.ini && VOLTAGE=1
+# The overclock and the voltage overlay are the ones in the current boot files.
+OC=$($CONF get $B oc)
+VOLTAGE=
+[ $($CONF get $B voltage) = 1 ] && VOLTAGE=$(overlay_of "$NEW")
+menu=$C/conf/$CONSOLE/extlinux.conf
+[ -f "$menu" ] || quit "No extlinux.conf for this console: $menu"
 
-need=$(( $(stat -c %s "$C/kernel/$NEW/Image") + $(stat -c %s "$src") + 65536 ))
+need=$(( $(stat -c %s "$C/kernel/$NEW/Image") + 65536 ))
 [ $(( $(df -B1 --output=avail $B | tail -1) )) -gt $need ] || quit "Not enough free space in $B."
 
 new=$B/.kernel-switch
 rm -rf $new; mkdir $new || quit "Cannot write to $B."
 trap 'rm -rf $new' EXIT
-cp "$src" $new/dtb && cp "$C/kernel/$NEW/Image" $new/Image && cp "$C/$CONSOLE/boot.ini" $new/boot.ini ||
-  quit "Copying the boot files failed."
-[ -z "$OC" ] || sed -E -i -e 's/ (max|boot)_(cpu|gpu|ddr)freq=[0-9]+//g' \
-  -e "s/^(setenv bootargs \"[^\"]*)\"/\1 $OC\"/" $new/boot.ini
-[ -z "$VOLTAGE" ] || sed -i -e '/^setenv dtb_loadaddr/a setenv dtbo_loadaddr "0x01f30000"' \
-  -e '/^load .*\.dtb$/a load mmc 1:1 ${dtbo_loadaddr} consoles/dtbo/'"$k"'rk3326-oc-voltage.dtbo\nfdt addr ${dtb_loadaddr}\nfdt resize 8192\nfdt apply ${dtbo_loadaddr}' $new/boot.ini
+cp "$C/kernel/$NEW/Image" $new/Image &&
+  { mkdir $new/extlinux && cp "$menu" $new/extlinux/; } || quit "Copying the boot files failed."
+args=(fdt=/$rel)
+[ -n "$OC" ] && args+=(oc="$OC")
+[ -n "$VOLTAGE" ] && args+=(overlay=$VOLTAGE)
+$CONF fix $new "${args[@]}" || quit "Setting the boot options failed."
 sync
 same $new/Image "$C/kernel/$NEW/Image" || quit "Copying the kernel failed."
 
-mv $new/dtb "$B/$dtb" && mv $new/Image $B/Image && mv $new/boot.ini $B/boot.ini || quit "Replacing the boot files failed."
+mkdir -p $B/extlinux
+mv $new/Image $B/Image && mv $new/extlinux/extlinux.conf $B/extlinux/extlinux.conf ||
+  quit "Replacing the boot files failed."
 sync
 echo "Switched to the $1 kernel."

@@ -35,17 +35,11 @@ var Korean = Language{
 		SearchHint:        "팁: 브랜드를 모르겠나요? 검색을 선택하고 모델명을 입력하세요.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "선택 가능한 기기: ",
-		NoConsolesFound:        "기기를 찾을 수 없어요.",
-		Copying:                "복사중",
-		CopyingExtra:           "기타 리소스 복사중...",
-		CopyingFmt:             "  복사중: %s\n",
-		SelectKernel:           "커널을 선택하세요:",
-		Kernel44:               "1. 4.4 커널 (권장)",
-		Kernel510:              "2. 5.10 커널 (실험적: 새 Mali GPU 드라이버, Vulkan 지원)",
-		SelectBatteryVersion:   "배터리 드라이버 버전을 선택하세요:",
-		BatteryVersionOriginal: "1. arkos 오리지널 드라이버 (이 드라이버는 batteryplus와 함께 사용해야 하며, 그렇지 않으면 충전 시 배터리 잔량이 비정상적으로 표시됩니다.)",
-		BatteryVersionFix:      "2. arkos4clone 배터리 드라이버 (충전 및 사용 중에 배터리 잔량을 정확하게 표시할 수 있으며, 노화 적응 기능을 갖추고 있습니다.)",
+		AvailableConsolesFor: "선택 가능한 기기: ",
+		NoConsolesFound:      "기기를 찾을 수 없어요.",
+		Copying:              "복사중",
+		CopyingFmt:           "  복사중: %s\n",
+		SelectKernel:         "커널을 선택하세요:",
 		CloneR36sNote: "참고:\n" +
 			"• 'With Amplifier'와 'Without Amplifier'는 오디오 출력만 다릅니다.\n" +
 			"  하나에서 소리가 나지 않으면 다른 것을 시도하세요.\n" +
@@ -93,7 +87,7 @@ var Korean = Language{
 		ConfigDDR:          "메모리",
 		MaxFreq:            "최대",
 		BootFreq:           "부팅",
-		ApplyOverclock:     "boot.ini에 오버클럭 매개변수를 적용 중...",
+		ApplyOverclock:     "extlinux.conf에 오버클럭 매개변수를 적용 중...",
 		OverclockApplied:   "오버클럭 매개변수가 성공적으로 적용되었습니다!",
 		UsingDefaults:      "기본 오버클럭 매개변수 사용 (1296/520/666).",
 		DDRCloneDefault:    "클론 기본",

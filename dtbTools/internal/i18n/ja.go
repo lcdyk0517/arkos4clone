@@ -35,17 +35,11 @@ var Japanese = Language{
 		SearchHint:        "ヒント: お使いのデバイスのブランドがわからないですか？検索を選択してモデル名を入力してください。",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "利用可能なコンソール: ",
-		NoConsolesFound:        "コンソールが見つかりませんでした。",
-		Copying:                "コピー中: ",
-		CopyingExtra:           "追加リソースをコピー中...",
-		CopyingFmt:             "  コピー中: %s\n",
-		SelectKernel:           "カーネルを選択:",
-		Kernel44:               "1. 4.4 カーネル（推奨）",
-		Kernel510:              "2. 5.10 カーネル（実験的：新しい Mali GPU ドライバ、Vulkan 対応）",
-		SelectBatteryVersion:   "バッテリドライババージョンを選択:",
-		BatteryVersionOriginal: "1. arkosオリジナルドライバ (このドライバはbatteryplusと一緒に使用する必要があります。そうしないと、充電中にバッテリーレベルが異常に表示されます)。",
-		BatteryVersionFix:      "2. arkos4cloneバッテリードライバ (充電と放電の両方でバッテリーレベルを正しく表示でき、エージング適応機能を備えています)",
+		AvailableConsolesFor: "利用可能なコンソール: ",
+		NoConsolesFound:      "コンソールが見つかりませんでした。",
+		Copying:              "コピー中: ",
+		CopyingFmt:           "  コピー中: %s\n",
+		SelectKernel:         "カーネルを選択:",
 		CloneR36sNote: "注記:\n" +
 			"• 'アンプあり'と'アンプなし'はオーディオ出力のみが異なります。\n" +
 			"  一方に音がない場合は、もう一方を試してください。\n" +
@@ -93,7 +87,7 @@ var Japanese = Language{
 		ConfigDDR:          "メモリ",
 		MaxFreq:            "最大",
 		BootFreq:           "起動",
-		ApplyOverclock:     "オーバークロックパラメータをboot.iniに適用中...",
+		ApplyOverclock:     "オーバークロックパラメータをextlinux.confに適用中...",
 		OverclockApplied:   "オーバークロックパラメータが正常に適用されました！",
 		UsingDefaults:      "デフォルトのオーバークロックパラメータを使用 (1296/520/666)。",
 		DDRCloneDefault:    "クローンデフォルト",

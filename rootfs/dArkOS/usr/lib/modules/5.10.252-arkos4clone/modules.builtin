@@ -254,6 +254,7 @@ kernel/drivers/input/input-leds.ko
 kernel/drivers/input/joydev.ko
 kernel/drivers/input/evdev.ko
 kernel/drivers/input/keyboard/adc-keys.ko
+kernel/drivers/input/keyboard/rk_keys.ko
 kernel/drivers/input/keyboard/gpio_keys_polled.ko
 kernel/drivers/input/joystick/odroidgo3-joypad.ko
 kernel/drivers/input/misc/rk805-pwrkey.ko
@@ -277,7 +278,6 @@ kernel/drivers/power/reset/syscon-reboot-mode.ko
 kernel/drivers/power/supply/power_supply.ko
 kernel/drivers/power/supply/gpio-charger.ko
 kernel/drivers/power/supply/rk817_battery.ko
-kernel/drivers/power/supply/rk817_battery_arkos4clone.ko
 kernel/drivers/power/supply/rk817_charger.ko
 kernel/drivers/hwmon/hwmon.ko
 kernel/drivers/thermal/rockchip_thermal.ko

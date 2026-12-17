@@ -35,17 +35,11 @@ var Vietnamese = Language{
 		SearchHint:        "Mẹo: Không biết thương hiệu của thiết bị bạn là gì? Chọn Tìm kiếm và chỉ cần nhập tên mô hình.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Console có sẵn cho: ",
-		NoConsolesFound:        "Không tìm thấy console.",
-		Copying:                "Đang sao chép: ",
-		CopyingExtra:           "Đang sao chép tài nguyên bổ sung...",
-		CopyingFmt:             "  Đang sao chép: %s\n",
-		SelectKernel:           "Chọn nhân (kernel):",
-		Kernel44:               "1. Nhân 4.4 (khuyên dùng)",
-		Kernel510:              "2. Nhân 5.10 (thử nghiệm: trình điều khiển GPU Mali mới, hỗ trợ Vulkan)",
-		SelectBatteryVersion:   "Chọn phiên bản trình điều khiển pin:",
-		BatteryVersionOriginal: "1. trình điều khiển gốc arkos (trình điều khiển này phải được sử dụng cùng với batteryplus; nếu không, mức pin sẽ hiển thị bất thường trong quá trình sạc).",
-		BatteryVersionFix:      "2. trình điều khiển pin arkos4clone (có thể hiển thị chính xác mức pin trong cả quá trình sạc và xả, và có chức năng thích ứng với lão hóa)",
+		AvailableConsolesFor: "Console có sẵn cho: ",
+		NoConsolesFound:      "Không tìm thấy console.",
+		Copying:              "Đang sao chép: ",
+		CopyingFmt:           "  Đang sao chép: %s\n",
+		SelectKernel:         "Chọn nhân (kernel):",
 		CloneR36sNote: "LƯU Ý:\n" +
 			"• 'Có Bộ Khuếch Đại' và 'Không Có Bộ Khuếch Đại' chỉ khác nhau về đầu ra âm thanh.\n" +
 			"  Nếu một trong số đó không có âm thanh, hãy thử cái kia.\n" +
@@ -93,7 +87,7 @@ var Vietnamese = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Tối đa",
 		BootFreq:           "Khởi động",
-		ApplyOverclock:     "Đang áp dụng tham số ép xung vào boot.ini...",
+		ApplyOverclock:     "Đang áp dụng tham số ép xung vào extlinux.conf...",
 		OverclockApplied:   "Tham số ép xung đã được áp dụng thành công!",
 		UsingDefaults:      "Sử dụng tham số ép xung mặc định (1296/520/666).",
 		DDRCloneDefault:    "Mặc định bản sao",

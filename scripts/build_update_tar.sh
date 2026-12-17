@@ -286,6 +286,9 @@ rm -rf "$BOOT_MP/BMPs" "$BOOT_MP/ScreenFiles" 2>/dev/null || true
 rm -f  "$BOOT_MP/boot.ini" "$BOOT_MP"/*.dtb "$BOOT_MP"/*.orig "$BOOT_MP"/*.tony \
       "$BOOT_MP/Image" "$BOOT_MP"/*.bmp "$BOOT_MP/WHERE_ARE_MY_ROMS.txt" 2>/dev/null || true
 rm -f  "$BOOT_MP/DTB Change Tool.exe" 2>/dev/null || true
+# dtb_selector is run again after the update (USE_DTB_SELECT_TO_SELECT_DEVICE):
+# its boot menu of the previous selection goes with boot.ini
+rm -rf "$BOOT_MP/extlinux" 2>/dev/null || true
 
 log "Remounting boot as rw"
 mount -o remount,rw "$BOOT_MP" 2>/dev/null || true

@@ -35,17 +35,11 @@ var BrazilianPortuguese = Language{
 		SearchHint:        "Dica: Não sabe qual marca é seu dispositivo? Escolha Pesquisar e apenas digite o nome do modelo.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Consoles disponíveis para: ",
-		NoConsolesFound:        "Nenhum console encontrado.",
-		Copying:                "Copiando: ",
-		CopyingExtra:           "Copiando recursos extras...",
-		CopyingFmt:             "  Copiando: %s\n",
-		SelectKernel:           "Selecione o kernel:",
-		Kernel44:               "1. Kernel 4.4 (recomendado)",
-		Kernel510:              "2. Kernel 5.10 (experimental: novo driver de GPU Mali, suporte a Vulkan)",
-		SelectBatteryVersion:   "Selecione a versão do driver de bateria:",
-		BatteryVersionOriginal: "1. driver original do arkos (este driver deve ser usado junto com batteryplus; caso contrário, o nível da bateria será exibido anormalmente durante o carregamento).",
-		BatteryVersionFix:      "2. driver de bateria arkos4clone (capaz de exibir corretamente o nível da bateria durante o carregamento e o descarregamento, e apresentando uma função de adaptação ao envelhecimento)",
+		AvailableConsolesFor: "Consoles disponíveis para: ",
+		NoConsolesFound:      "Nenhum console encontrado.",
+		Copying:              "Copiando: ",
+		CopyingFmt:           "  Copiando: %s\n",
+		SelectKernel:         "Selecione o kernel:",
 		CloneR36sNote: "NOTA:\n" +
 			"• 'Com Amplificador' e 'Sem Amplificador' diferem apenas na saída de áudio.\n" +
 			"  Se um não tiver som, tente o outro.\n" +
@@ -93,7 +87,7 @@ var BrazilianPortuguese = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Max",
 		BootFreq:           "Boot",
-		ApplyOverclock:     "Aplicando parâmetros de overclocking ao boot.ini...",
+		ApplyOverclock:     "Aplicando parâmetros de overclocking ao extlinux.conf...",
 		OverclockApplied:   "Parâmetros de overclocking aplicados com sucesso!",
 		UsingDefaults:      "Usando parâmetros de overclocking padrão (1296/520/666).",
 		DDRCloneDefault:    "Padrão clone",

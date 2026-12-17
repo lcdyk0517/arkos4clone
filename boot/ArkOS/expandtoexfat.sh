@@ -46,12 +46,17 @@ export TERM=linux
 height="15"
 width="55"
 
-if [ -f "/boot/rk3326-rg351v-linux.dtb" ] || [ -f "/boot/rk3326-rg351mp-linux.dtb" ] || [ -f "/boot/rk3326-gameforce-linux.dtb" ] || [ -f "/boot/rk3326-odroidgo3-linux.dtb" ] || [ -f "/boot/rk3566.dtb" ]; then
-  log "Detected RK3326/RK3566 device, setting larger font"
-  sudo setfont /usr/share/consolefonts/Lat7-Terminus20x10.psf.gz
-  height="20"
-  width="60"
-fi
+# The DTB of the console in use is the one that the boot menu names: the DTBs
+# of every console are in the boot partition, so a file alone does not tell
+# the device.
+dtb=$(/usr/local/bin/bootconf get /boot dtb 2>/dev/null)
+case ${dtb##*/} in
+  rk3326-rg351v-*|rk3326-rg351mp-linux.dtb|rk3326-gameforce-linux.dtb|rk3326-odroidgo3-linux.dtb|rk3566.dtb|rk3566-OC.dtb)
+    log "Detected RK3326/RK3566 device, setting larger font"
+    sudo setfont /usr/share/consolefonts/Lat7-Terminus20x10.psf.gz
+    height="20"
+    width="60" ;;
+esac
 
 # ==================== Step 2: 首次分区扩展 ====================
 # p2 构建时已扩到 11G，首启不再扩容 p2，仅把 p3 扩到盘尾
@@ -131,14 +136,16 @@ sudo rm -f /boot/doneit*
 log "Removed /boot/doneit marker"
 
 # 删除 roms.tar (非特定设备; 解包失败则保留供诊断与手动重试)
-if [ ! -f "/boot/rk3326-rg351v-linux.dtb" ] && [ ! -f "/boot/rk3326-rg351mp-linux.dtb" ]; then
-  if [ "$rc" -eq 0 ]; then
-    sudo rm -f /roms.tar
-    log "Removed /roms.tar"
-  else
-    log "Keeping /roms.tar (extraction failed) - manual retry: sudo tar -xf /roms.tar -C /"
-  fi
-fi
+case ${dtb##*/} in
+  rk3326-rg351v-*|rk3326-rg351mp-linux.dtb) ;;
+  *)
+    if [ "$rc" -eq 0 ]; then
+      sudo rm -f /roms.tar
+      log "Removed /roms.tar"
+    else
+      log "Keeping /roms.tar (extraction failed) - manual retry: sudo tar -xf /roms.tar -C /"
+    fi ;;
+esac
 
 sudo rm -f /boot/fstab.exfat
 log "Removed /boot/fstab.exfat"

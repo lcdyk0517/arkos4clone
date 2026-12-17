@@ -35,17 +35,11 @@ var German = Language{
 		SearchHint:        "Tipp: Sie wissen nicht, welche Marke Ihr Gerät hat? Wählen Sie Suche und geben Sie einfach den Modellnamen ein.",
 	},
 	Menu3: Menu3Strings{
-		AvailableConsolesFor:   "Verfügbare Konsolen für: ",
-		NoConsolesFound:        "Keine Konsolen gefunden.",
-		Copying:                "Kopieren: ",
-		CopyingExtra:           "Zusätzliche Ressourcen kopieren...",
-		CopyingFmt:             "  Kopieren: %s\n",
-		SelectKernel:           "Wählen Sie den Kernel:",
-		Kernel44:               "1. Kernel 4.4 (empfohlen)",
-		Kernel510:              "2. Kernel 5.10 (experimentell: neuer Mali-GPU-Treiber, Vulkan-Unterstützung)",
-		SelectBatteryVersion:   "Wählen Sie die Batterie-Treiberversion:",
-		BatteryVersionOriginal: "1. arkos Original-Treiber (dieser Treiber muss zusammen mit batteryplus verwendet werden; andernfalls wird der Batteriestand während des Ladens abnormal angezeigt).",
-		BatteryVersionFix:      "2. arkos4clone Batterie-Treiber (kann den Batteriestand sowohl beim Laden als auch beim Entladen korrekt anzeigen und verfügt über eine alterungsadaptive Funktion)",
+		AvailableConsolesFor: "Verfügbare Konsolen für: ",
+		NoConsolesFound:      "Keine Konsolen gefunden.",
+		Copying:              "Kopieren: ",
+		CopyingFmt:           "  Kopieren: %s\n",
+		SelectKernel:         "Wählen Sie den Kernel:",
 		CloneR36sNote: "HINWEIS:\n" +
 			"• 'Mit Verstärker' und 'Ohne Verstärker' unterscheiden sich nur im Audioausgang.\n" +
 			"  Wenn eines keinen Ton hat, versuchen Sie das andere.\n" +
@@ -93,7 +87,7 @@ var German = Language{
 		ConfigDDR:          "DDR",
 		MaxFreq:            "Max",
 		BootFreq:           "Boot",
-		ApplyOverclock:     "Übertaktungsparameter auf boot.ini anwenden...",
+		ApplyOverclock:     "Übertaktungsparameter auf extlinux.conf anwenden...",
 		OverclockApplied:   "Übertaktungsparameter erfolgreich angewendet!",
 		UsingDefaults:      "Standard-Übertaktungsparameter verwenden (1296/520/666).",
 		DDRCloneDefault:    "Klone-Standard",
