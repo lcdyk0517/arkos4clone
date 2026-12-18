@@ -38,6 +38,10 @@ LED_TYPE="unsupported"
 # ==================== 常量设置 ====================
 SDL2_VERSION="libSDL2-2.0.so.0.3200.10"
 SDL3_VERSION="libSDL3.so.0.4.20"
+# SDL 旋转方案:
+#   "variants" - 按角度选 .rotate<角度> / .norotate 文件, 每个角度一份库
+#   "auto"     - 统一用 .auto 文件, 库在初始化时自己读 console_detect -o 决定旋转
+SDL_ROTATION_MODE="auto"
 
 detect_device() {
   if [[ -x "$CONSOLE_DETECT" ]]; then
@@ -235,8 +239,16 @@ apply_sdl_rotation() {
   local sdl3_32="/usr/lib/arm-linux-gnueabihf/$SDL3_VERSION"
   local sdl3_64="/usr/lib/aarch64-linux-gnu/$SDL3_VERSION"
   
+  # auto 模式: 一份库覆盖所有角度, 库在初始化时自己读 console_detect -o 决定旋转
+  if [[ "$SDL_ROTATION_MODE" == "auto" ]]; then
+    msg "SDL rotation mode: auto (one library for every angle)"
+    local src2_32="$QUIRKS_DIR/rotate/sdl2/32/$SDL2_VERSION.auto"
+    local src2_64="$QUIRKS_DIR/rotate/sdl2/64/$SDL2_VERSION.auto"
+    local src3_32="$QUIRKS_DIR/rotate/sdl3/32/$SDL3_VERSION.auto"
+    local src3_64="$QUIRKS_DIR/rotate/sdl3/64/$SDL3_VERSION.auto"
+    local ra_suffix="auto"
   # 角度为 0 时使用 norotate 文件恢复原始库
-  if [[ "$angle" == "0" ]]; then
+  elif [[ "$angle" == "0" ]]; then
     msg "Restoring original SDL (no rotation)"
     local src2_32="$QUIRKS_DIR/rotate/sdl2/32/$SDL2_VERSION.norotate"
     local src2_64="$QUIRKS_DIR/rotate/sdl2/64/$SDL2_VERSION.norotate"
