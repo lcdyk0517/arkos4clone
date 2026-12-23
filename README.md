@@ -1,6 +1,6 @@
-# (d)ArkOS 4.4 Kernel Porting for Unsupported Devices
+# (d)ArkOS 4.4 and rockchip-kernel 5.10 Kernel Porting for Unsupported Devices
 
-Bringing **(d)ArkOS 4.4 kernel** porting to unsupported devices. Contributions via PRs are always welcome.
+Bringing **(d)ArkOS 4.4 and rockchip-kernel 5.10 kernels** porting to unsupported devices. Contributions via PRs are always welcome.
 
 > 💡 Use the [DTB Analysis Tool](https://lcdyk0517.github.io/dtbTools.html) to identify your clone type or request support for unsupported devices.
 
@@ -11,6 +11,14 @@ Bringing **(d)ArkOS 4.4 kernel** porting to unsupported devices. Contributions v
 > 📝 **[View Changelog](Changelog.md)**
 
 ---
+
+## Sources
+
+- [4.4 kernel](https://github.com/lcdyk0517/arkos.bsp.4.4)
+- [5.10 kernel](https://github.com/jokubasver/rockchip-kernel)
+- [Core builds](https://github.com/lcdyk0517/3326_cores_builds)
+- [EmulationStation](https://github.com/lcdyk0517/EmulationStation-fcamod)
+- [u-boot](https://github.com/lcdyk0517/rk-u-boot)
 
 ## Collaborators
 
