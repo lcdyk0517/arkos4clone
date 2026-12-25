@@ -4,22 +4,43 @@
         "name": "VK_LAYER_window_system_integration",
         "type": "GLOBAL",
         "library_path": "libVkLayer_window_system_integration.so",
-        "api_version": "1.4.299",
+        "api_version": "1.4.356",
         "implementation_version": "1",
         "description": "Window system integration layer",
         "functions": {
             "vkNegotiateLoaderLayerInterfaceVersion": "wsi_layer_vkNegotiateLoaderLayerInterfaceVersion"
         },
         "instance_extensions": [
-            {"name" : "VK_KHR_wayland_surface", "spec_version" : "6"},
-            {"name" : "VK_KHR_xcb_surface", "spec_version" : "6"},
-            {"name" : "VK_KHR_xlib_surface", "spec_version" : "6"},
-            {"name" : "VK_KHR_surface", "spec_version" : "25"},
-            {"name" : "VK_KHR_get_surface_capabilities2", "spec_version" : "1"},
-            {"name" : "VK_EXT_surface_maintenance1", "spec_version" : "1"}
+            {
+                "name": "VK_KHR_wayland_surface",
+                "spec_version": "6"
+            },
+            {
+                "name": "VK_KHR_surface",
+                "spec_version": "25"
+            },
+            {
+                "name": "VK_KHR_display",
+                "spec_version": "23"
+            },
+            {
+                "name": "VK_KHR_get_surface_capabilities2",
+                "spec_version": "1"
+            },
+            {
+                "name": "VK_EXT_surface_maintenance1",
+                "spec_version": "1"
+            }
         ],
         "device_extensions": [
-            {"name": "VK_EXT_image_compression_control_swapchain", "spec_version": "1"},
+            {
+                "name": "VK_EXT_multisampled_render_to_swapchain",
+                "spec_version": "1"
+            },
+            {
+                "name": "VK_EXT_image_compression_control_swapchain",
+                "spec_version": "1"
+            },
             {
                 "name": "VK_KHR_swapchain",
                 "spec_version": "70",
@@ -35,12 +56,29 @@
                     "vkGetPhysicalDevicePresentRectanglesKHR"
                 ]
             },
-            {"name": "VK_KHR_present_id", "spec_version": "1"},
+            {
+                "name": "VK_KHR_present_id",
+                "spec_version": "1"
+            },
+            {
+                "name": "VK_KHR_present_id2",
+                "spec_version": "1"
+            },
             {
                 "name": "VK_EXT_swapchain_maintenance1",
                 "spec_version": "1",
                 "entrypoints": [
                     "vkReleaseSwapchainImagesEXT"
+                ]
+            },
+            {
+                "name": "VK_EXT_present_timing",
+                "spec_version": "1",
+                "entrypoints": [
+                    "vkSetSwapchainPresentTimingQueueSizeEXT",
+                    "vkGetSwapchainTimingPropertiesEXT",
+                    "vkGetSwapchainTimeDomainPropertiesEXT",
+                    "vkGetPastPresentationTimingEXT"
                 ]
             },
             {
@@ -51,7 +89,22 @@
                 ]
             },
             {
+                "name": "VK_KHR_present_wait2",
+                "spec_version": "1",
+                "entrypoints": [
+                    "vkWaitForPresent2KHR"
+                ]
+            },
+            {
                 "name": "VK_EXT_present_mode_fifo_latest_ready",
+                "spec_version": "1"
+            },
+            {
+                "name": "VK_KHR_present_mode_fifo_latest_ready",
+                "spec_version": "1"
+            },
+            {
+                "name": "VK_KHR_swapchain_mutable_format",
                 "spec_version": "1"
             }
         ],
