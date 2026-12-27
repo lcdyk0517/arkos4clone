@@ -386,7 +386,7 @@
     <system>
         <name>makecode</name>
         <fullname>MakeCode Arcade</fullname>
-        <path>/roms/makecode/</path>
+        <path>/roms2/makecode/</path>
         <extension>.pxt64 .PXT64</extension>
         <command>sudo perfmax %GOVERNOR% %ROM%; nice -n -19 /usr/local/bin/retroarch -L /home/ark/.config/retroarch/cores/makecode_arcade_libretro.so %ROM%; sudo perfnorm</command>
         <platform>makecode</platform>
@@ -1729,9 +1729,9 @@
         <extension>.7z .7Z .gdi .GDI .cdi .CDI .cue .CUE .chd .CHD .m3u .M3U</extension>
         <command>sudo perfmax %GOVERNOR% %ROM%; nice -n -19 /usr/local/bin/dreamcast.sh %EMULATOR% %CORE% %ROM%; sudo perfnorm</command>
         <emulators>
+            <emulator name="standalone"></emulator>
             <emulator name="standalone-r7"></emulator>
             <emulator name="standalone-2022"></emulator>
-            <emulator name="standalone"></emulator>
             <emulator name="retroarch32">
                 <cores>
                     <core>flycast32_rumble</core>
@@ -2834,7 +2834,7 @@
     <system>
         <name>ps2</name>
         <fullname>Sony PlayStation 2</fullname>
-        <path>/roms/ps2/</path>
+        <path>/roms2/ps2/</path>
         <extension>.iso .ISO .chd .CHD .bin .BIN .elf .ELF .7z .7Z .zip .ZIP</extension>
         <command>sudo perfmax %GOVERNOR% %ROM%; nice -n -19 /usr/local/bin/armsx2.sh %ROM%; sudo perfnorm</command>
         <platform>ps2</platform>
@@ -2846,7 +2846,7 @@
     <system>
         <name>3ds</name>
         <fullname>Nintendo 3DS</fullname>
-        <path>/roms/3ds/</path>
+        <path>/roms2/3ds/</path>
         <extension>.3ds .3DS .cci .CCI .cxi .CXI .app .APP .cia .CIA .3dsx .3DSX .zip .ZIP .7z .7Z</extension>
         <command>sudo perfmax %GOVERNOR% %ROM%; nice -n -19 /usr/local/bin/azahar-dec.sh %ROM%; sudo perfnorm</command>
         <emulators>

@@ -22,6 +22,7 @@ DebuggerSettings = debuggersettings
 
 
 [EmuCore/GS]
+GSSplitChoice = 2
 Renderer = 14
 Vsync = false
 OsdShowSpeed = false
@@ -175,7 +176,6 @@ UserHacks_GPUTargetCLUTMode = 0
 TriFilter = -1
 OverrideTextureBarriers = -1
 DepthFeedbackMode = 1
-GSBackThreadMode = 0
 ShadeBoost_Brightness = 50
 ShadeBoost_Contrast = 50
 ShadeBoost_Saturation = 50
@@ -253,8 +253,9 @@ BlockDumpSaveDirectory =
 Language = en-US
 SettingsVersion = 1
 IopThreadLagMigrated = true
-IopThreadNarrowTierMigrated = true
+ThreadChoicesMigrated = true
 StartBigPictureMode = true
+FullscreenUIGlyphStyle = nintendo
 
 
 [Filenames]
@@ -262,18 +263,18 @@ BIOS =
 
 
 [EmuCore/Speedhacks]
-EECycleRate = 3
+EECycleRate = 0
+VU1ThreadChoice = 0
+IOPThreadChoice = 0
 EECycleSkip = 0
 fastCDVD = true
 IntcStat = true
 WaitLoop = true
 vuFlagHack = true
-vuThread = true
 vu1Instant = true
-iopThread = false
 iopThreadLockstep = false
 iopThreadDeferSif = false
-iopThreadLag = 4915200
+iopThreadLag = 24576
 DynamicEECycleRate = false
 DynamicEECycleRateTrace = 
 

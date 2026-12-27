@@ -14,6 +14,7 @@
 #define VS_EXPAND_SPRITE 3
 #define VS_EXPAND_LINE_AA1 4
 #define VS_EXPAND_TRIANGLE_AA1 5
+#define VS_EXPAND_LINE_RULE 6
 #endif
 
 layout(std140, set = 0, binding = 0) uniform cb0
@@ -41,6 +42,14 @@ layout(location = 0) out VSOutput
 	float inv_cov; // We use the inverse to make it simpler to interpolate.
 	flat uint interior; // 1 for triangle interior; 0 for edge;
 } vsOut;
+
+#if VS_EXPAND == VS_EXPAND_LINE_RULE
+// For the pixel program's line rule (PS_LINE_RULE): the line's record, and the pixel's major and
+// minor coordinate relative to the line's first pixel.
+layout(location = 5) flat out uvec4 vsLineRec0;
+layout(location = 6) flat out uvec4 vsLineRec1;
+layout(location = 7) out vec2 vsLinePixel;
+#endif
 
 #if VS_EXPAND == VS_EXPAND_NONE
 
@@ -133,6 +142,13 @@ layout(std140, set = 0, binding = 2) readonly buffer VertexBuffer {
 	RawVertex vertex_buffer[];
 };
 
+#if VS_EXPAND == VS_EXPAND_LINE_RULE
+// The same buffer as words, for the line rule's record, which is not floats.
+layout(std430, set = 0, binding = 2) readonly buffer VertexWords {
+	uvec4 vertex_words[];
+};
+#endif
+
 // Warning: use std430 instead of std140 so that the ints are tightly packed.
 layout(std430, set = 0, binding = 3) readonly buffer IndexBuffer {
 	uint index_buffer[];
@@ -155,23 +171,12 @@ uint load_index(uint _i)
 	return (index_buffer[i >> 1u] >> shift) & 0xFFFFu;
 }
 
-ProcessedVertex load_vertex(uint index)
+// a_z is the GS's integer depth, already clamped to MaxDepth, as a float.
+ProcessedVertex process_vertex(vec2 a_st, uvec4 a_c, float a_q, uvec2 a_p, float a_z, vec2 a_uv, vec4 a_f)
 {
-	RawVertex rvtx = vertex_buffer[BaseVertex + index];
-
-	vec2 a_st = rvtx.ST;
-	uvec4 a_c = uvec4(bitfieldExtract(rvtx.RGBA, 0, 8), bitfieldExtract(rvtx.RGBA, 8, 8),
-	                  bitfieldExtract(rvtx.RGBA, 16, 8), bitfieldExtract(rvtx.RGBA, 24, 8));
-	float a_q = rvtx.Q;
-	uvec2 a_p = uvec2(bitfieldExtract(rvtx.XY, 0, 16), bitfieldExtract(rvtx.XY, 16, 16));
-	uint a_z = rvtx.Z;
-	uvec2 a_uv = uvec2(bitfieldExtract(rvtx.UV, 0, 16), bitfieldExtract(rvtx.UV, 16, 16));
-	vec4 a_f = unpackUnorm4x8(rvtx.FOG);
-
 	ProcessedVertex vtx;
 
-	uint z = min(a_z, MaxDepth);
-	vtx.p = vec4(a_p, float(z), 1.0f) - vec4(0.05f, 0.05f, 0, 0);
+	vtx.p = vec4(a_p, a_z, 1.0f) - vec4(0.05f, 0.05f, 0, 0);
 	vtx.p.xy = vtx.p.xy * vec2(VertexScale.x, -VertexScale.y) - vec2(VertexOffset.x, -VertexOffset.y);
 	vtx.p.z *= exp2(-32.0f);		// integer->float depth
 	vtx.p.y = -vtx.p.y;
@@ -201,6 +206,22 @@ ProcessedVertex load_vertex(uint index)
 	vtx.t.z = a_f.r;
 
 	return vtx;
+}
+
+ProcessedVertex load_vertex(uint index)
+{
+	RawVertex rvtx = vertex_buffer[BaseVertex + index];
+
+	vec2 a_st = rvtx.ST;
+	uvec4 a_c = uvec4(bitfieldExtract(rvtx.RGBA, 0, 8), bitfieldExtract(rvtx.RGBA, 8, 8),
+	                  bitfieldExtract(rvtx.RGBA, 16, 8), bitfieldExtract(rvtx.RGBA, 24, 8));
+	float a_q = rvtx.Q;
+	uvec2 a_p = uvec2(bitfieldExtract(rvtx.XY, 0, 16), bitfieldExtract(rvtx.XY, 16, 16));
+	uint a_z = min(rvtx.Z, MaxDepth);
+	uvec2 a_uv = uvec2(bitfieldExtract(rvtx.UV, 0, 16), bitfieldExtract(rvtx.UV, 16, 16));
+	vec4 a_f = unpackUnorm4x8(rvtx.FOG);
+
+	return process_vertex(a_st, a_c, a_q, a_p, float(a_z), vec2(a_uv), a_f);
 }
 
 // Convert XY from NDC to GS pixel coordinates (i.e. 1.0 = 1 GS pixel).
@@ -424,6 +445,31 @@ void main()
 		}
 	#endif
 
+#elif VS_EXPAND == VS_EXPAND_LINE_RULE
+
+	// One quad a line, three slots a line (GSLineRuns::ConvertQuads): the line's values at the quad's
+	// low and high major-axis edge, then the record. Bit 0 of the corner takes the high X, bit 1 the
+	// high Y; the values come from the major-axis edge the corner is on.
+	uint slot = BaseVertex + (vid >> 2) * 3u;
+	RawVertex lo = vertex_buffer[slot];
+	RawVertex hi = vertex_buffer[slot + 1u];
+	vsLineRec0 = vertex_words[(slot + 2u) * 2u];
+	vsLineRec1 = vertex_words[(slot + 2u) * 2u + 1u];
+
+	bool high_x = (vid & 1u) != 0u;
+	bool high_y = (vid & 2u) != 0u;
+	bool x_major = (vsLineRec0.y & 0x10000u) != 0u;
+	bool major_hi = x_major ? high_x : high_y;
+	bool minor_hi = x_major ? high_y : high_x;
+	RawVertex e = major_hi ? hi : lo;
+	uvec2 a_p = uvec2(bitfieldExtract(high_x ? hi.XY : lo.XY, 0, 16), bitfieldExtract(high_y ? hi.XY : lo.XY, 16, 16));
+	// Z, U and V ride unclamped as floats in the Z, RGBA and FOG words. Z can leave the depth range
+	// past the line's ends, where the pipeline clamps it rather than clipping the quad.
+	float a_z = min(uintBitsToFloat(e.Z), float(MaxDepth));
+	vtx = process_vertex(e.ST, uvec4(0u), e.Q, a_p, a_z, uintBitsToFloat(uvec2(e.RGBA, e.FOG)), vec4(0.0f));
+	vsLinePixel = vec2(float(bitfieldExtract(int(major_hi ? hi.UV : lo.UV), 0, 16)),
+	                   float(bitfieldExtract(int(minor_hi ? hi.UV : lo.UV), 16, 16)));
+
 #elif VS_EXPAND == VS_EXPAND_TRIANGLE_AA1
 
 	// Triangles with AA1 are expanded as follows:
@@ -628,6 +674,7 @@ void main()
 #define PS_READ16_SRC 0
 #define PS_DST_FMT 0
 #define PS_DEPTH_FMT 0
+#define PS_DEPTH_AT_PIXEL 0
 #define PS_PAL_FMT 0
 #define PS_CHANNEL_FETCH 0
 #define PS_TALES_OF_ABYSS_HLE 0
@@ -718,6 +765,16 @@ layout(location = 0) in VSOutput
 	float inv_cov; // We use the inverse to make it simpler to interpolate.
 	flat uint interior; // 1 for triangle interior; 0 for edge;
 } vsIn;
+
+#if PS_LINE_RULE
+layout(location = 5) flat in uvec4 vsLineRec0;
+layout(location = 6) flat in uvec4 vsLineRec1;
+layout(location = 7) in vec2 vsLinePixel;
+
+// The pixel's colour (0 to 255) and fog (0 to 255) by the line rule, set by line_rule().
+vec4 line_c;
+float line_f;
+#endif
 
 #if PS_RETURN_COLOR
 	#if !PS_NO_COLOR1
@@ -1214,7 +1271,10 @@ vec4 sample_depth(vec2 st, ivec2 pos)
 		uv_f = clamp(uv_f + STRange.xy, STRange.xy, STRange.zw);
 	#endif
 
-	ivec2 uv = ivec2(uv_f);
+	ivec2 uv = (PS_DEPTH_AT_PIXEL != 0) ? pos : ivec2(uv_f);
+	#if PS_DEPTH_AT_PIXEL && PS_REGION_RECT
+		uv += ivec2(STRange.xy);
+	#endif
 	vec4 t = vec4(0.0f);
 
 	#if (PS_TALES_OF_ABYSS_HLE == 1)
@@ -1492,13 +1552,19 @@ bool atst(vec4 C)
 #endif
 }
 
-vec4 fog(vec4 c, float f)
+// f255 is the GS's 8-bit fog value.
+vec4 fog255(vec4 c, float f255)
 {
 	#if PS_FOG
-		c.rgb = trunc(mix(FogColor, c.rgb, (f * 255.0f) / 256.0f));
+		c.rgb = trunc(mix(FogColor, c.rgb, f255 / 256.0f));
 	#endif
 
 	return c;
+}
+
+vec4 fog(vec4 c, float f)
+{
+	return fog255(c, f * 255.0f);
 }
 
 vec4 ps_color()
@@ -1586,9 +1652,15 @@ vec4 ps_color()
 		T.a = ((T.a >= 127.5f) ? TA.y : ((PS_AEM == 0 || any(bvec3(gpu_bitwise_and(ivec3(T.rgb), ivec3(0xF8))))) ? TA.x : 0.0f)) * 255.0f;
 	#endif
 
+#if PS_LINE_RULE
+	vec4 C = tfx(T, line_c);
+
+	C = fog255(C, line_f);
+#else
 	vec4 C = tfx(T, vsIn.c);
 
 	C = fog(C, vsIn.t.z);
+#endif
 
 	return C;
 }
@@ -1897,6 +1969,128 @@ layout(pixel_interlock_ordered) in;
 layout(early_fragment_tests) in;
 #endif
 
+#if PS_LINE_RULE
+// The GS line rule (GSLineRuns::ConvertQuads, which writes the record, and GSLineWalk.h): whether
+// the walk lights this pixel of the line's quad, and the colour, fog and AA1 coverage GSLineRuns
+// gives it, in 32-bit integers.
+//
+// At step n along the major axis (n = 0 at the first pixel) after j moves along the minor axis the
+// walk's decision value is D0 + 32 (n dmin - j den), and the walk keeps it in [-16 den, 16 den). So
+// the pixel (n, j) is lit when 0 <= n <= N and 0 <= n dmin - j den - Plo < den. |n dmin - j den|
+// stays under 2^30 for any line with 16-bit GS coordinates, so nothing overflows.
+//
+// Colour and fog: c0 + floor((c1 - c0) k / den), clamped, k = kf + 16 n the pixel's offset from
+// the first vertex along the major axis in 1/16 pixel, the sign of the delta folded in. The
+// numerator stays under 2^24 in magnitude, so the float quotient is within one of the true one and
+// one correction step makes it exact.
+//
+// AA1 (GSLineWalk::WalkAA1): each step lights its own pixel and the neighbour on the side its
+// decision value D = D0 + 32 (n dmin - j den) leans to, D >= 0 the + side. The coverage is the
+// software renderer's float arithmetic, 0xffff * |D / (32 den)| truncated; the own pixel carries
+// 0xffff minus it. It replaces the alpha with ABE off, or with ABE on where the alpha is 128.
+
+int line_floor_div(int num, int den, float rcp)
+{
+	int q = int(floor(float(num) * rcp));
+	int r = num - q * den;
+	if (r < 0)
+		q -= 1;
+	else if (r >= den)
+		q += 1;
+	return q;
+}
+
+// fl(65535 * fl(a / b)) truncated, 0 <= a <= b / 2, b < 2^21. fl(a / b) must be correctly
+// rounded, and the GPU's float division need not be (Vulkan allows 2.5 ULP). So the float
+// quotient gives a 24-bit mantissa m at scale 2^-k, and the residual r = a 2^k - m b corrects m
+// to floor(a 2^k / b): both products are near 2^45, but r is a few b at most, well inside 32 bits,
+// so the wrapping 32-bit arithmetic gives it exactly. Then m is rounded to nearest, ties to even,
+// by comparing 2r with b. With b < 2^21, a / b is a power of two or more than 8 ULP from one, so a
+// quotient a few ULP off is in the right binade, or just under an exact power of two, where m
+// comes out 2^24 with no remainder: m never needs renormalising.
+int line_aa1_cov(uint a, uint b)
+{
+	if (a == 0u)
+		return 0;
+	int ib = int(b);
+	float rb = 1.0f / float(b);
+	int ex;
+	float f = frexp(float(a) * rb, ex);
+	int k = 24 - ex;
+	uint m = uint(ldexp(f, 24));
+	int r = int(((k < 32) ? (a << uint(k)) : 0u) - m * b);
+	int c = int(floor(float(r) * rb));
+	m += uint(c);
+	r -= c * ib;
+	if (r < 0)
+	{
+		m -= 1u;
+		r += ib;
+	}
+	else if (r >= ib)
+	{
+		m += 1u;
+		r -= ib;
+	}
+	if (2 * r > ib || (2 * r == ib && (m & 1u) != 0u))
+		m += 1u;
+	return clamp(int(65535.0f * ldexp(float(m), -k)), 0, 65535);
+}
+
+bool line_rule()
+{
+	uvec4 r0 = vsLineRec0;
+	uvec4 r1 = vsLineRec1;
+	ivec2 rel = ivec2(floor(vsLinePixel + 0.5f)); // major, minor from the first pixel
+	uint w1 = r0.y;
+	int n = ((w1 & 0x20000u) != 0u) ? -rel.x : rel.x;
+	if (uint(n) > (w1 & 0xffffu))
+		return false;
+	int den = int(r1.x & 0xffffu);
+	int plo = int(r0.z);
+	int base = n * int(r0.w) - rel.y * den - plo;
+	int cov = -1;
+	if ((w1 & 0x40000u) != 0u)
+	{
+		int d0 = int(r1.w);
+		bool own = uint(base) < uint(den);
+		if (!own)
+		{
+			if (uint(base + den) < uint(den) && d0 + 32 * (base + den + plo) >= 0)
+				base += den;
+			else if (uint(base - den) < uint(den) && d0 + 32 * (base - den + plo) < 0)
+				base -= den;
+			else
+				return false;
+		}
+		int D = d0 + 32 * (base + plo);
+		int c = line_aa1_cov(uint(abs(D)), uint(32 * den));
+		cov = own ? 0xffff - c : c;
+	}
+	else if (uint(base) >= uint(den))
+	{
+		return false;
+	}
+
+	int K = (int(w1) >> 24) + 16 * n;
+	float rcp = 1.0f / float(den);
+	uint rgba = 0u;
+	for (int c = 0; c < 32; c += 8)
+	{
+		int a = int((r1.y >> c) & 255u);
+		int b = int((r1.z >> c) & 255u);
+		rgba |= uint(clamp(a + line_floor_div((b - a) * K, den, rcp), 0, 255)) << c;
+	}
+	if (cov >= 0 && ((w1 & 0x80000u) == 0u || (rgba >> 24) == 128u))
+		rgba = (rgba & 0x00ffffffu) | (uint(cov >> 9) << 24);
+	int fa = int((r1.x >> 16) & 255u);
+	int fb = int(r1.x >> 24);
+	line_c = vec4(uvec4(rgba & 255u, (rgba >> 8) & 255u, (rgba >> 16) & 255u, rgba >> 24));
+	line_f = float(clamp(fa + line_floor_div((fb - fa) * K, den, rcp), 0, 255));
+	return true;
+}
+#endif
+
 #if PS_ROV_COLOR || PS_ROV_DEPTH
 	#define DISCARD { rov_discard_color = true; rov_discard_depth = true; }
 	#define DISCARD_COLOR rov_discard_color = true
@@ -1909,6 +2103,18 @@ layout(early_fragment_tests) in;
 
 void main()
 {
+#if PS_LINE_RULE
+	// A pixel the rule does not light is discarded at once, unless the texture sample takes implicit
+	// derivatives (PS_AUTOMATIC_LOD): they are undefined once a neighbour in the 2x2 block has been
+	// discarded, and most of a line's quad is not lit. Then it is discarded after the sample.
+	#if PS_AUTOMATIC_LOD == 1
+		bool line_lit = line_rule();
+	#else
+		if (!line_rule())
+			discard;
+	#endif
+#endif
+
 	float input_z = gl_FragCoord.z;
 
 	// Must floor before depth testing.
@@ -1995,6 +2201,11 @@ void main()
 #endif
 
 	vec4 C = ps_color();
+
+#if PS_LINE_RULE && PS_AUTOMATIC_LOD == 1
+	if (!line_lit)
+		DISCARD;
+#endif
 
 #if PS_AA1
 	#if PS_AA1 == PS_AA1_LINE
