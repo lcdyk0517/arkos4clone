@@ -229,6 +229,7 @@ alias symbol:lowpan_unregister_netdevice 6lowpan
 alias symbol:nat_rtp_rtcp_hook nf_conntrack_h323
 alias symbol:vb2_fop_mmap videobuf2_v4l2
 alias symbol:mt76x02_config_mac_addr_list mt76x02_lib
+alias symbol:__SCK__tp_func_mac_txdone mt76
 alias symbol:cfg80211_mgmt_tx_status cfg80211
 alias symbol:ip_tunnel_encap_del_ops ip_tunnel
 alias symbol:xt_check_target x_tables
@@ -344,6 +345,7 @@ alias symbol:vsock_assign_transport vsock
 alias symbol:tcp_vegas_get_info tcp_vegas
 alias symbol:nf_nat_icmpv6_reply_translation nf_nat
 alias symbol:xt_unregister_matches x_tables
+alias symbol:__tracepoint_fib6_table_lookup ipv6
 alias symbol:mt76x02_phy_set_txpower mt76x02_lib
 alias symbol:nf_send_reset6 nf_reject_ipv6
 alias symbol:virtio_transport_free_pkt vmw_vsock_virtio_transport_common
@@ -373,6 +375,7 @@ alias symbol:cw1200_can_suspend cw1200_core
 alias symbol:rds_inc_path_init rds
 alias symbol:rndis_get_next_response usb_f_rndis
 alias symbol:ath9k_hw_set_sta_beacon_timers ath9k_hw
+alias symbol:__traceiter_mac_txdone mt76
 alias symbol:cfg80211_ft_event cfg80211
 alias symbol:mt76_put_txwi mt76
 alias symbol:ppp_input ppp_generic
@@ -827,6 +830,7 @@ alias symbol:rtl_action_proc rtlwifi
 alias symbol:ip6_flush_pending_frames ipv6
 alias symbol:__lbtf_cmd libertas_tf
 alias symbol:nft_register_obj nf_tables
+alias symbol:__tracepoint_dev_irq mt76
 alias symbol:fsg_show_inquiry_string usb_f_mass_storage
 alias symbol:mt76x02u_tx_complete_skb mt76x02_usb
 alias symbol:nf_synproxy_ipv6_init nf_synproxy_core
@@ -1199,6 +1203,7 @@ alias symbol:nf_ct_set_timeout nf_conntrack
 alias symbol:nf_l4proto_log_invalid nf_conntrack
 alias symbol:wpan_phy_free ieee802154
 alias symbol:ip_set_extensions ip_set
+alias symbol:__SCK__tp_func_vb2_buf_done videobuf2_common
 alias symbol:mt76x02_phy_dfs_adjust_agc mt76x02_lib
 alias symbol:ath9k_hw_numtxpending ath9k_hw
 alias symbol:hostap_set_multicast_list_queue hostap
@@ -1220,6 +1225,7 @@ alias symbol:brcmu_pktq_mdeq brcmutil
 alias symbol:mt76_update_survey mt76
 alias symbol:mwifiex_deauthenticate_all mwifiex
 alias symbol:ieee80211_iterate_active_interfaces_rtnl mac80211
+alias symbol:__tracepoint_vb2_buf_done videobuf2_common
 alias symbol:ipv6_sock_mc_join ipv6
 alias symbol:rtl92c_set_fw_joinbss_report_cmd rtl8192c_common
 alias symbol:rtl_deinit_rfkill rtlwifi
@@ -1277,6 +1283,7 @@ alias symbol:brcmu_pktq_flush brcmutil
 alias symbol:dsa_register_switch dsa_core
 alias symbol:rndis_register usb_f_rndis
 alias symbol:ieee80211_rts_duration mac80211
+alias symbol:__traceiter_fib6_table_lookup ipv6
 alias symbol:cfg80211_wext_giwname cfg80211
 alias symbol:mt76_rx_poll_complete mt76
 alias symbol:rds_info_deregister_func rds
@@ -1391,6 +1398,7 @@ alias symbol:cfg80211_send_layer2_update cfg80211
 alias symbol:ip_set_hostmask_map ip_set
 alias symbol:ipcomp_output xfrm_ipcomp
 alias symbol:__nft_release_basechain nf_tables
+alias symbol:__tracepoint_vb2_dqbuf videobuf2_common
 alias symbol:gs_alloc_req u_serial
 alias symbol:rtw_phy_cfg_rf rtw_core
 alias symbol:mt76x02u_init_mcu mt76x02_usb
@@ -1402,6 +1410,7 @@ alias symbol:cfg80211_conn_failed cfg80211
 alias symbol:ip6_tnl_rcv ip6_tunnel
 alias symbol:ath9k_hw_gpio_get ath9k_hw
 alias symbol:rt2x00queue_map_txskb rt2x00lib
+alias symbol:__SCK__tp_func_fib6_table_lookup ipv6
 alias symbol:usb_wwan_dtr_rts usb_wwan
 alias symbol:btbcm_set_bdaddr btbcm
 alias symbol:__cfg80211_alloc_reply_skb cfg80211
@@ -1424,6 +1433,7 @@ alias symbol:xt_find_jump_offset x_tables
 alias symbol:rtl_signal_scale_mapping rtlwifi
 alias symbol:mwifiex_init_shutdown_fw mwifiex
 alias symbol:rt2x00usb_vendor_request_buff rt2x00usb
+alias symbol:__traceiter_dev_irq mt76
 alias symbol:nft_meta_get_dump nf_tables
 alias symbol:rt2x00lib_beacondone rt2x00lib
 alias symbol:rtw8821a_hw_spec rtw_8821a
@@ -1603,6 +1613,7 @@ alias symbol:rtl_cmd_send_packet rtlwifi
 alias symbol:ip6_frag_init ipv6
 alias symbol:ath9k_hw_write_associd ath9k_hw
 alias symbol:rds_trans_register rds
+alias symbol:__tracepoint_vb2_buf_queue videobuf2_common
 alias symbol:mt76x02_add_rate_power_offset mt76x02_lib
 alias symbol:vb2_plane_cookie videobuf2_common
 alias symbol:ar9003_mci_get_next_gpm_offset ath9k_hw
@@ -1710,6 +1721,7 @@ alias symbol:gether_set_gadget u_ether
 alias symbol:register_dsa_notifier dsa_core
 alias symbol:ath9k_hw_enable_interrupts ath9k_hw
 alias symbol:mt76x02_mac_shared_key_setup mt76x02_lib
+alias symbol:__tracepoint_mac_txdone mt76
 alias symbol:nf_nat_ipv4_unregister_fn nf_nat
 alias symbol:nf_confirm nf_conntrack
 alias symbol:nf_ct_alloc_hashtable nf_conntrack
@@ -1790,6 +1802,7 @@ alias symbol:ip6_tnl_xmit ip6_tunnel
 alias symbol:vhost_signal vhost
 alias symbol:vsock_find_cid vsock
 alias symbol:cfg80211_wext_giwmode cfg80211
+alias symbol:__traceiter_vb2_buf_done videobuf2_common
 alias symbol:ieee80211_iter_keys mac80211
 alias symbol:ip6_tnl_get_link_net ip6_tunnel
 alias symbol:ip_tunnel_xmit ip_tunnel
@@ -1893,6 +1906,7 @@ alias symbol:fsg_intf_desc usb_f_mass_storage
 alias symbol:mt76x02_mac_write_txwi mt76x02_lib
 alias symbol:rtl_fw_cb rtlwifi
 alias symbol:p54_read_eeprom p54common
+alias symbol:__traceiter_vb2_buf_queue videobuf2_common
 alias symbol:rds_message_put rds
 alias symbol:ieee80211_hdrlen cfg80211
 alias symbol:nft_unregister_expr nf_tables
@@ -1907,6 +1921,7 @@ alias symbol:ath9k_hw_btcoex_init_scheme ath9k_hw
 alias symbol:ath9k_hw_btcoex_deinit ath9k_hw
 alias symbol:cfg80211_chandef_create cfg80211
 alias symbol:rtl_cam_get_free_entry rtlwifi
+alias symbol:__SCK__tp_func_vb2_buf_queue videobuf2_common
 alias symbol:cfg80211_rx_mgmt_khz cfg80211
 alias symbol:fsg_store_cdrom usb_f_mass_storage
 alias symbol:nf_tproxy_laddr6 nf_tproxy_ipv6
@@ -1947,6 +1962,7 @@ alias symbol:ip_md_tunnel_xmit ip_tunnel
 alias symbol:ps2_cmd_aborted libps2
 alias symbol:ipt_unregister_table_exit ip_tables
 alias symbol:rt2800_set_rts_threshold rt2800lib
+alias symbol:__traceiter_vb2_qbuf videobuf2_common
 alias symbol:cfg80211_rx_unprot_mlme_mgmt cfg80211
 alias symbol:nf_conncount_list_init nf_conncount
 alias symbol:ffs_lock usb_f_fs
@@ -1960,6 +1976,7 @@ alias symbol:rt2x00usb_kick_queue rt2x00usb
 alias symbol:rtl92c_set_p2p_ps_offload_cmd rtl8192c_common
 alias symbol:rtl92c_bt_rssi_state_change rtl8192c_common
 alias symbol:ath9k_cmn_reload_chainmask ath9k_common
+alias symbol:__traceiter_vb2_dqbuf videobuf2_common
 alias symbol:efuse_read_1byte rtlwifi
 alias symbol:fib6_rule_default ipv6
 alias symbol:ppp_register_compressor ppp_generic
@@ -2008,6 +2025,7 @@ alias symbol:nf_osf_match nfnetlink_osf
 alias symbol:ipv6_flowlabel_exclusive ipv6
 alias symbol:ip_set_type_unregister ip_set
 alias symbol:nft_register_flowtable_type nf_tables
+alias symbol:__tracepoint_vb2_qbuf videobuf2_common
 alias symbol:nfnl_acct_update nfnetlink_acct
 alias symbol:usb_composite_probe libcomposite
 alias symbol:ath9k_hw_set_rx_bufsize ath9k_hw
@@ -2039,6 +2057,7 @@ alias symbol:ipv6_setsockopt ipv6
 alias symbol:usb_composite_overwrite_options libcomposite
 alias symbol:ip_vs_tcp_conn_listen ip_vs
 alias symbol:nft_reject_icmpv6_code nft_reject
+alias symbol:__SCK__tp_func_dev_irq mt76
 alias symbol:nft_meta_get_init nf_tables
 alias symbol:vhost_add_used_n vhost
 alias symbol:cfg80211_vendor_cmd_reply cfg80211
@@ -2135,6 +2154,7 @@ alias symbol:fib6_info_destroy_rcu ipv6
 alias symbol:phylink_ethtool_set_eee phylink
 alias symbol:rt2800_txdone_nostatus rt2800lib
 alias symbol:cfg80211_inform_bss_frame_data cfg80211
+alias symbol:__SCK__tp_func_vb2_qbuf videobuf2_common
 alias symbol:rtw_coex_init_hw_config rtw_core
 alias symbol:nf_nat_mangle_udp_packet nf_nat
 alias symbol:mt76x02_init_debugfs mt76x02_lib
@@ -2282,6 +2302,7 @@ alias symbol:xfrm6_protocol_register ipv6
 alias symbol:serio_rescan serio
 alias symbol:usb_validate_langid libcomposite
 alias symbol:ip6_sk_update_pmtu ipv6
+alias symbol:__SCK__tp_func_vb2_dqbuf videobuf2_common
 alias symbol:dm_writepowerindex rtl8192c_common
 alias symbol:ip_set_nfnl_put ip_set
 alias symbol:ieee80211_vif_to_wdev mac80211
